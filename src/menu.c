@@ -21,6 +21,7 @@
 #include "weather.h"
 #include "npr.h"
 #include "lan_gateway.h"
+#include "applications.h"
 
 void splash_screen(void);
 void main_menu(void);
@@ -33,7 +34,7 @@ int main (void)
 {
 
     //sourcebooks_lookup();
-    splash_screen();
+    //splash_screen();
     main_menu();
     return 0;
 }
@@ -140,12 +141,12 @@ static const char *forecast_condition_name(WeatherCondition condition)
                 "|                    |   \\ | _\\ / \\ | _| | __  \\ /-_\\ | _\\                    |\n"
                 "|                    | O | | | | O || |_ | | | | ||__ | |                     |\n"
                 "|                    \\___/ |_|  \\_/ \\__| |_| |_| \\__/ |_|                     |\n"
-                "|_______________________________PowerTools v1.0_______________________________|\n"
+                "|_______________________________PowerTools v1.2_______________________________|\n"
                 "| +---------------+  +---------------+  +---------------+  +---------------+  |\n"
-                "| |               |  |               |  |  <E>    *     |  | 10 PRINT \'HI\' |  |\n"
-                "| | <-------      |  |   010011010   |  |    .          |  | 20 GOTO 10    |  |\n"
-                "| |     ------->  |  |               |  |        *!*    |  |               |  |\n"
-                "| |  1. Transfer  |  |  2. Internet  |  |   3. Games    |  |   4. BASIC    |  |\n"
+                "| |  |  /\\        |  |               |  |  <E>    *     |  | 10 PRINT \'HI\' |  |\n"
+                "| |  | /  \\__/\\   |  |   010011010   |  |    .          |  | 20 GOTO 10    |  |\n"
+                "| |  |/_________  |  |               |  |        *!*    |  |               |  |\n"
+                "| |1. Applications|  |  2. Internet  |  |   3. Games    |  |   4. BASIC    |  |\n"
                 "| +---------------+  +---------------+  +---------------+  +---------------+  |\n"
                 "| +---------------+  +---------------+  +---------------+  +---------------+  |\n"
                 );
@@ -209,7 +210,7 @@ printf("|\n");
     lan_gateway();
     break;
             case 1:
-                transfer_menu();
+                applications_menu();
                 break;
             case 2:
                 printf("You selected Internet\n");
@@ -266,17 +267,16 @@ void weather_menu(void)
     while (1) {
         printf(
             "\f"
-            "_______________________________________________________________________________\n"
-            "|                                                                             |\n"
-            "|                              WEATHER                                       |\n"
-            "|                                                                             |\n"
-            "|   1. Current Conditions                                                    |\n"
-            "|   2. Extended Forecast                                                     |\n"
-            "|   3. Change Location                                                       |\n"
-            "|   4. Refresh                                                               |\n"
-            "|   5. Return                                                                |\n"
-            "|                                                                             |\n"
-            "|_____________________________________________________________________________|\n"
+            "========================================\n"
+            "           brother PowerTools\n"
+            "                Weather\n"
+            "========================================\n"
+            "\n"
+            "  1. Current Conditions\n"
+            "  2. Extended Forecast\n"
+            "  3. Change Location\n"
+            "  4. Refresh\n"
+            "  5. Return\n"
             "\n"
             "Choice: "
         );
@@ -293,8 +293,11 @@ void weather_menu(void)
         switch (choice) {
                
             case 1:
-                printf("\nCurrent Conditions\n");
-                printf("------------------\n");
+                printf("========================================\n");
+                printf("           brother PowerTools\n");
+                printf("             Current Weather\n");
+                printf("========================================\n");
+
                 printf("%s, %s\n\n", weather.city, weather.state);
 
                 printf("%s\n", weather.description);
@@ -312,28 +315,30 @@ case 2:
 {
     WeatherForecast forecast;
 
-    printf("\nExtended Forecast\n");
-    printf("------------------\n");
-
+    printf("========================================\n");
+    printf("           brother PowerTools\n");
+    printf("      Weather > Extended Forecast\n");
+    printf("========================================\n");
+    
     if (weather_get_forecast(&forecast)) {
 
-printf("%s, %s\n\n",
+    printf("%s, %s\n\n",
        forecast.city,
        forecast.state);
 
-for (int i = 0; i < forecast.count; i++) {
+    for (int i = 0; i < forecast.count; i++) {
 
-    char weekday[4];
-    const char *condition;
+        char weekday[4];
+        const char *condition;
 
-    forecast_weekday(forecast.days[i].day,
+        forecast_weekday(forecast.days[i].day,
                      weekday,
                      sizeof(weekday));
 
-    condition = forecast_condition_name(
+        condition = forecast_condition_name(
                     forecast.days[i].condition);
 
-    printf("%s  %-10s %2d / %2d   Rain %2d%%\n",
+        printf("%s  %-10s %2d / %2d   Rain %2d%%\n",
            weekday,
            condition,
            forecast.days[i].high,
@@ -355,9 +360,11 @@ case 3:
     char state[32];
     char country[8];
 
-    printf("\nChange Location\n");
-    printf("---------------\n");
-
+    printf("========================================\n");
+    printf("           brother PowerTools\n");
+    printf("       Weather > Change Location\n");
+    printf("========================================\n");
+    printf("\n");
     printf("City: ");
     if (fgets(city, sizeof(city), stdin) == NULL)
         break;

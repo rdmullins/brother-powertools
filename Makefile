@@ -1,6 +1,6 @@
 CC = gcc
-CFLAGS = -Wall -Wextra -std=c17 -Iinclude $(shell pkg-config --cflags libcurl json-c)
-LDLIBS = $(shell pkg-config --libs libcurl json-c)
+CFLAGS = -Wall -Wextra -std=c17 -Iinclude $(shell pkg-config --cflags libcurl json-c sqlite3)
+LDLIBS = $(shell pkg-config --libs libcurl json-c sqlite3)
 
 SOURCES = $(wildcard src/*.c)
 

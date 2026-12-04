@@ -17,14 +17,16 @@ int split_file(const char *input_filename,
                size_t max_size)
 {
     FILE *input;
-    FILE *output;
+    FILE *output = NULL;
     char output_filename[512];
     char line[4096];
     size_t part_size = 0;
-    int part_number = 1;
+    int part_number = 0;
 
-    if (max_size == 0) {
-        fprintf(stderr, "Maximum part size must be greater than zero.\n");
+    if (input_filename == NULL ||
+        output_prefix == NULL ||
+        max_size == 0) {
+        fprintf(stderr, "Invalid split_file arguments.\n");
         return -1;
     }
 
@@ -35,42 +37,28 @@ int split_file(const char *input_filename,
         return -1;
     }
 
-    output = NULL;
-
     while (fgets(line, sizeof(line), input) != NULL) {
         size_t line_size = strlen(line);
 
         /*
-         * If this line would exceed the maximum and we already
-         * have content in the current part, start a new part.
-         *
-         * This means we prefer breaking at line/paragraph
-         * boundaries rather than cutting text in half.
-         */
-        if (output != NULL &&
-            part_size > 0 &&
-            part_size + line_size > max_size) {
-
-            fclose(output);
-            output = NULL;
-
-            part_number++;
-            part_size = 0;
-        }
-
-        /*
-         * If the line itself is larger than the requested
-         * maximum, we have to split it. This is our last-resort
-         * boundary.
+         * Handle lines larger than the maximum part size.
          */
         if (line_size > max_size) {
+
+            if (output != NULL) {
+                fclose(output);
+                output = NULL;
+                part_size = 0;
+            }
+
             size_t offset = 0;
 
             while (offset < line_size) {
                 size_t remaining = line_size - offset;
                 size_t amount = remaining < max_size
-                              ? remaining
-                              : max_size;
+                              ? remaining : max_size;
+
+                part_number++;
 
                 snprintf(output_filename,
                          sizeof(output_filename),
@@ -86,11 +74,17 @@ int split_file(const char *input_filename,
                     return -1;
                 }
 
-                fwrite(line + offset, 1, amount, output);
-                fclose(output);
+                if (fwrite(line + offset, 1, amount, output)
+                    != amount) {
+                    perror("Unable to write output file");
+                    fclose(output);
+                    fclose(input);
+                    return -1;
+                }
 
+                fclose(output);
                 output = NULL;
-                part_number++;
+
                 offset += amount;
             }
 
@@ -98,7 +92,24 @@ int split_file(const char *input_filename,
             continue;
         }
 
+        /*
+         * Start a new part if this line won't fit.
+         */
+        if (output != NULL &&
+            part_size > 0 &&
+            part_size + line_size > max_size) {
+
+            fclose(output);
+            output = NULL;
+            part_size = 0;
+        }
+
+        /*
+         * Open the current part if necessary.
+         */
         if (output == NULL) {
+            part_number++;
+
             snprintf(output_filename,
                      sizeof(output_filename),
                      "%s_%02d.txt",
@@ -114,12 +125,23 @@ int split_file(const char *input_filename,
             }
         }
 
-        fwrite(line, 1, line_size, output);
+        if (fwrite(line, 1, line_size, output) != line_size) {
+            perror("Unable to write output file");
+            fclose(output);
+            fclose(input);
+            return -1;
+        }
+
         part_size += line_size;
     }
 
-    if (output != NULL) {
+    if (output != NULL)
         fclose(output);
+
+    if (ferror(input)) {
+        perror("Error reading input file");
+        fclose(input);
+        return -1;
     }
 
     fclose(input);
@@ -132,13 +154,13 @@ int send_transfer_part(const char *filename,
                               int total_parts)
 {
     printf("\n");
-    printf("+---------------------------------------------+\n");
-    printf("|              brother PowerTools             |\n");
-    printf("|                File Transfer                |\n"); 
-    printf("+---------------------------------------------+\n");
-    printf("| Part %d of %d                                |\n",
+    printf("========================================\n");
+    printf("            brother PowerTools\n");
+    printf("               File Transfer\n"); 
+    printf("========================================\n");
+    printf("  Part %d of %d\n",
            part_number, total_parts);
-    printf("+---------------------------------------------+\n");
+    printf("========================================\n");
     printf("\n");
 
     printf("\n");
@@ -173,6 +195,10 @@ int send_ascii_file(const char *filename)
     }
 
     printf("\n");
+    printf("========================================\n");
+    printf("            brother PowerTools\n");
+    printf("          File Transfer > Receive\n"); 
+    printf("========================================\n");
     printf("Prepare the Brother to receive an ASCII file:\n");
     printf("\n");
     printf("  Communications\n");
@@ -325,12 +351,13 @@ void transfer_menu(void)
     while (1) {
         printf(
             "\n"
-            "+---------------------------------------------+\n"
-            "|               Transfer Text                 |\n"
-            "+---------------------------------------------+\n"
-            "|  1. Receive file on PowerNote               |\n"
-            "|  2. Back                                    |\n"
-            "+---------------------------------------------+\n"
+            "========================================\n"
+            "           brother PowerTools\n"
+            "          Transfer Text > Send\n"
+            "========================================\n"
+            "  1. Send file from PowerNote\n"
+            "  2. Back\n"
+            "========================================\n"
             "\n"
             "Enter your choice: "
         );

@@ -27,8 +27,8 @@ while (1) {
         "| 16. Business & Econ.    17. Math & Measure.  |\n"
         "| 18. Technology          19. Transportation   |\n"
         "| 20. General Knowledge                        |\n"
-        "|                                              |\n"
-        "| 21. Return to Quiz Menu                      |\n"
+        "| 21. Frequently Asked - Top 250               |\n"
+        "| 22. Return to Quiz Menu                      |\n"
         "+----------------------------------------------+\n"
         "\n"
         "Enter your choice: "
@@ -128,6 +128,12 @@ while (1) {
             break;
 
         case 21:
+            system("quiz -i $HOME/brother-powertools/data/quiz/subjects.index -n 30 clue response");
+        break;
+
+
+
+        case 22:
             return;
 
         default:

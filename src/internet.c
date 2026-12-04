@@ -9,6 +9,7 @@
 #include "npr.h"
 #include "gopher.h"
 #include "infokat.h"
+#include "ai_chat.h"
 
 
 /* ---------------------------------------------------------
@@ -22,16 +23,15 @@ static void bbs_menu(void)
     while (1) {
         printf(
             "\n"
-            "+---------------------------------------------+\n"
-            "|             brother PowerTools              |\n"
-            "|                    BBSes                    |\n"
-            "+---------------------------------------------+\n"
-            "|  1. Private Heaven II BBS                   |\n"
-            "|  2. Level29 BBS                             |\n"
-            "|  3. Particles! BBS                          |\n"
-            "|  4. CompuServe                              |\n"
-            "|  5. Quit                                    |\n"
-            "+---------------------------------------------+\n"
+            "========================================\n"
+            "           brother PowerTools\n"
+            "                  BBSes\n"
+            "========================================\n"
+            "  1. Private Heaven II BBS\n"
+            "  2. Level29 BBS\n"
+            "  3. Particles! BBS\n"
+            "  4. CompuServe\n"
+            "  5. Quit\n"
             "\n"
             "Enter your choice: "
         );
@@ -88,20 +88,20 @@ void internet_menu(void)
     while (1) {
         printf(
             "\n"
-            "+---------------------------------------------+\n"
-            "|             brother PowerTools              |\n"
-            "|                  Internet                   |\n"
-            "+---------------------------------------------+\n"
-            "|  1. Wikipedia                               |\n"
-            "|  2. Wiktionary                              |\n"
-            "|  3. Project Gutenberg                       |\n"
-            "|  4. Internet History Sourcebooks            |\n"
-            "|  5. NPR News                                |\n"
-            "|  6. InfoKat (UK Library Catalog)             |\n"
-            "|  7. Gopher                                   |\n"
-            "|  8. BBSes                                    |\n"
-            "|  9. Back                                     |\n"
-            "+---------------------------------------------+\n"
+            "========================================\n"
+            "           brother PowerTools\n"
+            "                Internet\n"
+            "========================================\n"
+            "  1. Wikipedia\n"
+            "  2. Wiktionary\n"
+            "  3. Project Gutenberg\n"
+            "  4. Internet History Sourcebooks\n"
+            "  5. NPR News\n"
+            "  6. InfoKat (UK Library Catalog)\n"
+            "  7. Gopher\n"
+            "  8. BBSes\n"
+            "  9. AI Chat\n"
+            " 10. Back\n"
             "\n"
             "Enter your choice: "
         );
@@ -153,6 +153,10 @@ void internet_menu(void)
                 break;
 
             case 9:
+                ai_chat_run();
+                break;
+
+            case 10:
                 return;
 
             default:

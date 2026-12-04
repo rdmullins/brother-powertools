@@ -1,7 +1,7 @@
 BUSINESS & ECONOMICS / THE COMPANY LINE / $200 / In 1963, live on "The Art Linkletter Show", this company served its billionth burger:McDonald's
 BUSINESS & ECONOMICS / THE COMPANY LINE / $400 / This housewares store was named for the packaging its merchandise came in & was first displayed on:Crate & Barrel
 BUSINESS & ECONOMICS / THE COMPANY LINE / $600 / This company's Accutron watch, introduced in 1960, had a guarantee of accuracy to within one minute a month:Bulova
-BUSINESS & ECONOMICS / THE COMPANY LINE / $800 / Edward Teller & this man partnered in 1898 to sell high fashions to women:(Paul) Bonwit
+BUSINESS & ECONOMICS / THE COMPANY LINE / $800 / Edward Teller & this man partnered in 1898 to sell high fashions to women:(Paul) Bonwit|Bonwit|Paul Bonwit
 BUSINESS & ECONOMICS / THE COMPANY LINE / $1,000 / The Kirschner brothers, Don & Bill, named this ski company for themselves & the second-highest mountain:K2
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / It has over 9,700 tax preparation offices worldwide:H&R Block
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / In 1961 this firm introduced its Selectric typewriter, which used a spherical typing element:IBM
@@ -10,15 +10,15 @@ BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $800 / Only Philip Morris & this Ci
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $600 / In 1811 this German family began its steel-making business by constructing a plant in Essen:Krupp
 BUSINESS & ECONOMICS / MONEY SLANG / $200 / We'll give you $200, not $1,000, for this five letter word meaning stately or majestic:grand
 BUSINESS & ECONOMICS / MONEY SLANG / $400 / Proverbially, you can "break" this food, or "take (it) out of someone's mouth"; earn some dough:bread
-BUSINESS & ECONOMICS / MONEY SLANG / $2,200 / The shell of this mollusk is composed chiefly of calcium carbonate:a clam
-BUSINESS & ECONOMICS / MONEY SLANG / $800 / You don't get 5 guesses at this winglike appendage to the underwater portion of a hull:a fin
-BUSINESS & ECONOMICS / MONEY SLANG / $1,000 / When speaking of Messrs. Netanyahu or Britten, it's all about the first name, pluralized:the Benjamins
+BUSINESS & ECONOMICS / MONEY SLANG / $2,200 / The shell of this mollusk is composed chiefly of calcium carbonate:a clam|clam
+BUSINESS & ECONOMICS / MONEY SLANG / $800 / You don't get 5 guesses at this winglike appendage to the underwater portion of a hull:a fin|fin
+BUSINESS & ECONOMICS / MONEY SLANG / $1,000 / When speaking of Messrs. Netanyahu or Britten, it's all about the first name, pluralized:the Benjamins|Benjamins
 BUSINESS & ECONOMICS / MONEY SLANG / $100 / Cheap way off a rodeo bronco:Buck
 BUSINESS & ECONOMICS / MONEY SLANG / $200 / No "Wonder" you're on a "roll" -- you're not a "loaf"er & you're earning a lot of this:Bread/dough
 BUSINESS & ECONOMICS / MONEY SLANG / $300 / If you have the itch to start a business "from" it, you'll certainly need some of it:Scratch
 BUSINESS & ECONOMICS / MONEY SLANG / $400 / Bank notes that sing before fa-so-la:Do-re-mi
 BUSINESS & ECONOMICS / MONEY SLANG / $500 / 2-word phrase for Henny Penny's lunch:Chicken feed
-BUSINESS & ECONOMICS / THAT'S BUSINESS / $200 / He started a book business from his home in 1873; his son William joined forces with G. Clifford Noble in 1917:(Charles M.) Barnes
+BUSINESS & ECONOMICS / THAT'S BUSINESS / $200 / He started a book business from his home in 1873; his son William joined forces with G. Clifford Noble in 1917:(Charles M.) Barnes|Barnes|Charles M. Barnes
 BUSINESS & ECONOMICS / THAT'S BUSINESS / $400 / In 1997 Tyco International moved to this U.K. territory in the Atlantic for tax purposes:Bermuda
 BUSINESS & ECONOMICS / THAT'S BUSINESS / $600 / An Italian clothier is known as the United Colors of this:Benetton
 BUSINESS & ECONOMICS / THAT'S BUSINESS / $800 / In 1851 this company started using a logo with a man in the moon & 13 stars; now it uses its initials:Proctor & Gamble
@@ -33,14 +33,14 @@ BUSINESS & ECONOMICS / DOW JONES INDUSTRIAL AVERAGE COMPANIES / $800 / It has a 
 BUSINESS & ECONOMICS / DOW JONES INDUSTRIAL AVERAGE COMPANIES / $1,200 / Roy E., the son of its co-founder, died in December 2009:Disney
 BUSINESS & ECONOMICS / DOW JONES INDUSTRIAL AVERAGE COMPANIES / $1,600 / Pfounded in 18P49:Pfizer
 BUSINESS & ECONOMICS / DOW JONES INDUSTRIAL AVERAGE COMPANIES / $7,000 / Its original purpose was to insure people on journeys:Travelers
-BUSINESS & ECONOMICS / BUSINESS LEADERS / $400 / His business card bore the Golden Arches & the titles "Founder" & "Senior Chairman of the Board":(Ray) Kroc
+BUSINESS & ECONOMICS / BUSINESS LEADERS / $400 / His business card bore the Golden Arches & the titles "Founder" & "Senior Chairman of the Board":(Ray) Kroc|Kroc|Ray Kroc
 BUSINESS & ECONOMICS / BUSINESS LEADERS / $800 / In 1886 he started his first successful business, the Lancaster Caramel Co.; the chocolate came later:Hershey
-BUSINESS & ECONOMICS / BUSINESS LEADERS / $1,200 / In the 1880s he built a town in Illinois to house employees of his sleeping car company:(George) Pullman
+BUSINESS & ECONOMICS / BUSINESS LEADERS / $1,200 / In the 1880s he built a town in Illinois to house employees of his sleeping car company:(George) Pullman|Pullman|George Pullman
 BUSINESS & ECONOMICS / BUSINESS LEADERS / $1,600 / Before founding his own corp., John K. Northrop was chief engineer for this company & designed its Vega airplane:Lockheed
 BUSINESS & ECONOMICS / BUSINESS LEADERS / $2,000 / Since founding Amazon.com in 1994, he's tried to make it "The Earth's most customer-centric company":Jeff Bezos
-BUSINESS & ECONOMICS / FINANCE / $600 / Not a fraud scheme, the risk type of <a href="http—//www.j-archive.com/media/2007-11-15_J_28.jpg" target="_blank">this</a> puts more of your assets into the low-risk than the high-risk area:a pyramid
-BUSINESS & ECONOMICS / FINANCE / $800 / It's often set up by the wealthy for their kids, but California has a state children's one for poor folks:a trust fund
-BUSINESS & ECONOMICS / FINANCE / $1,000 / (<a href="http—//www.j-archive.com/media/2007-11-15_J_25.jpg" target="_blank">Cheryl of the Clue Crew shows an upward-tending graph with a deviant dip between March and May on the monitor.</a>) Named for the implication that it brought some rationality to an exuberant market, it's a downward move by generally rising prices:a correction
+BUSINESS & ECONOMICS / FINANCE / $600 / Not a fraud scheme, the risk type of <a href="http—//www.j-archive.com/media/2007-11-15_J_28.jpg" target="_blank">this</a> puts more of your assets into the low-risk than the high-risk area:a pyramid|pyramid
+BUSINESS & ECONOMICS / FINANCE / $800 / It's often set up by the wealthy for their kids, but California has a state children's one for poor folks:a trust fund|trust fund
+BUSINESS & ECONOMICS / FINANCE / $1,000 / (<a href="http—//www.j-archive.com/media/2007-11-15_J_25.jpg" target="_blank">Cheryl of the Clue Crew shows an upward-tending graph with a deviant dip between March and May on the monitor.</a>) Named for the implication that it brought some rationality to an exuberant market, it's a downward move by generally rising prices:a correction|correction
 BUSINESS & ECONOMICS / BUSINESS / $100 / The tires on Lindbergh's "Spirit of St. Louis" were made by this former competitor of Goodyear:B.F. Goodrich
 BUSINESS & ECONOMICS / BUSINESS / $200 / In 1866, William A. Breyer started the company that's now the oldest national producer of this:ice cream
 BUSINESS & ECONOMICS / BUSINESS / $300 / This San Francisco-based clothing company's full name includes "De Corps":Esprit
@@ -48,8 +48,8 @@ BUSINESS & ECONOMICS / BUSINESS / $400 / From 1875 to 1989, this New York compan
 BUSINESS & ECONOMICS / BUSINESS / $500 / This Warner-Lambert product contains retsyn, a finely homogenized vegetable oil:Certs
 BUSINESS & ECONOMICS / BUSINESS BUDDIES / $200 / S. Duncan Black & this partner filed a patent for a drill in 1914:Decker
 BUSINESS & ECONOMICS / BUSINESS BUDDIES / $400 / This maker of optical products borrowed money from his good friend Henry Lomb, but it turned out okay:Bausch
-BUSINESS & ECONOMICS / BUSINESS BUDDIES / $600 / Book publisher Henry Houghton made this guy his partner:(George) Mifflin
-BUSINESS & ECONOMICS / BUSINESS BUDDIES / $800 / Postage meter inventor Arthur Pitney merged his company with that of this entrepreneur:(Walter) Bowes
+BUSINESS & ECONOMICS / BUSINESS BUDDIES / $600 / Book publisher Henry Houghton made this guy his partner:(George) Mifflin|Mifflin|George Mifflin
+BUSINESS & ECONOMICS / BUSINESS BUDDIES / $800 / Postage meter inventor Arthur Pitney merged his company with that of this entrepreneur:(Walter) Bowes|Bowes|Walter Bowes
 BUSINESS & ECONOMICS / BUSINESS BUDDIES / $1,000 / A crossword puzzle book started it all for Richard L. Simon & this publishing partner:Schuster
 BUSINESS & ECONOMICS / BRAND NAMES / VALUE N/A / Formulated in 1953, its first purpose was "water displacement" to prevent corrosion on missiles:WD-40
 BUSINESS & ECONOMICS / BRAND NAMES / $100 / Mass production of these in the U.S. can be traced back to Donald F. Duncan in the 1920s:Yo-yos
@@ -70,7 +70,7 @@ BUSINESS & ECONOMICS / THE ENTERTAINMENT BUSINESS / $500 / When you buy a Sunset
 BUSINESS & ECONOMICS / STOCK SYMBOLS / $200 / We'll never tire of telling you its symbol is GR, not B.F.:Goodrich
 BUSINESS & ECONOMICS / STOCK SYMBOLS / $400 / The annual report of this company, PRD, is as pretty as an instant picture:Polaroid
 BUSINESS & ECONOMICS / STOCK SYMBOLS / $600 / Add "YBOY" to this 3-letter symbol to get the full name of a big media company:PLA
-BUSINESS & ECONOMICS / STOCK SYMBOLS / $800 / In the mall you may fall into this store, GPS:The Gap
+BUSINESS & ECONOMICS / STOCK SYMBOLS / $800 / In the mall you may fall into this store, GPS:The Gap|Gap
 BUSINESS & ECONOMICS / STOCK SYMBOLS / $1,000 / You don't need a Visa to visit this bank's stock symbol, CMB:Chase Manhattan Bank
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / In January 1970 Boeing introduced this first wide-bodied jumbo jet; it could seat up to 452 passengers:747
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / BUD is the New York Stock Exchange symbol for this brewing company:Anheuser-Busch
@@ -83,13 +83,13 @@ BUSINESS & ECONOMICS / BRAND NAMES / $600 / "Share Moments, Share Life" is a slo
 BUSINESS & ECONOMICS / BRAND NAMES / $800 / This athletic brand is named for the Greek goddess of victory:Nike
 BUSINESS & ECONOMICS / BRAND NAMES / $1,000 / The bird's nest logo of this chocolate brand comes from its founder's coat of arms:Nestle
 BUSINESS & ECONOMICS / THAT'S MY BUSINESS / $400 / Meg Whitman heads up this Internet company where you can bid on items & sell them, too:eBay
-BUSINESS & ECONOMICS / THAT'S MY BUSINESS / $800 / Henry's great-grandson William runs this car company which was started in 1903:the Ford Motor Company
+BUSINESS & ECONOMICS / THAT'S MY BUSINESS / $800 / Henry's great-grandson William runs this car company which was started in 1903:the Ford Motor Company|Ford Motor Company
 BUSINESS & ECONOMICS / THAT'S MY BUSINESS / $1,200 / (<a href="http—//www.j-archive.com/media/2006-02-27_DJ_28.wmv" target="_blank">One of television's most recognizable commercial spokespersons delivers the clue.</a>) Oh, no--I lost another one to this mortgage company:Ditech
 BUSINESS & ECONOMICS / THAT'S MY BUSINESS / $1,600 / With a "familial" English name, this Japanese maker of office equipment started out selling sewing machines:Brother
 BUSINESS & ECONOMICS / THAT'S MY BUSINESS / $2,000 / A brother of one of the rappers in Run-DMC, this entrepreneur runs Phat Farm:Russell Simmons
-BUSINESS & ECONOMICS / THE HOLLYWOOD STOCK EXCHANGE / $100 / One of the hottest stocks of summer 2000 was for this nautical action film starring George Clooney:The Perfect Storm
+BUSINESS & ECONOMICS / THE HOLLYWOOD STOCK EXCHANGE / $100 / One of the hottest stocks of summer 2000 was for this nautical action film starring George Clooney:The Perfect Storm|Perfect Storm
 BUSINESS & ECONOMICS / THE HOLLYWOOD STOCK EXCHANGE / $200 / With the release of "Me, Myself, and Irene", this actor's HSX stock shot up $125:Jim Carrey
-BUSINESS & ECONOMICS / THE HOLLYWOOD STOCK EXCHANGE / $300 / Millions of HSX shares of this scary movie "project" were traded a full year before it was released:The Blair Witch Project
+BUSINESS & ECONOMICS / THE HOLLYWOOD STOCK EXCHANGE / $300 / Millions of HSX shares of this scary movie "project" were traded a full year before it was released:The Blair Witch Project|Blair Witch Project
 BUSINESS & ECONOMICS / THE HOLLYWOOD STOCK EXCHANGE / $400 / "RBRIDE" was the HSX designation for this hot-performing stock & movie:Runaway Bride
 BUSINESS & ECONOMICS / THE HOLLYWOOD STOCK EXCHANGE / $500 / At $4,147 a share, this star of "Firestarter" is one of the highest-valued actresses listed on HSX:Drew Barrymore
 BUSINESS & ECONOMICS / BUSINESS PARTNERS / $100 / In dessert— Burton Baskin &...:Irv Robbins
@@ -105,7 +105,7 @@ BUSINESS & ECONOMICS / BRAND NAMES / $500 / This sleek swimsuit brand got its st
 BUSINESS & ECONOMICS / 1980s BUSINESS / VALUE N/A / In his job since 1984, this man has been called "the Prince who awakened Sleeping Beauty":Michael Eisner
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / In the 1940s Borden's came up with this companion for Elsie to be the symbol for its new white glue:Elmer
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / His first appearance on the cover of Mad was in 1956 as a write-in candidate for president:Alfred E. Neuman
-BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $600 / In 1957 the New York Evening Enquirer expanded its scope & renamed itself this:the National Enquirer
+BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $600 / In 1957 the New York Evening Enquirer expanded its scope & renamed itself this:the National Enquirer|National Enquirer
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $800 / Unhappy with the quality of these, Dr. Amar Bose designed his own & formed a company to sell them:speakers
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $1,000 / Milan company known for its tires & sexy calendars:Pirelli
 BUSINESS & ECONOMICS / STOCK UP / $200 / KO the competition with this "Classic" soft drink company, symbol KO:Coca-Cola
@@ -135,13 +135,13 @@ BUSINESS & ECONOMICS / STOCK SYMBOLS / $800 / Its symbol is VO, a brand of Canad
 BUSINESS & ECONOMICS / STOCK SYMBOLS / $1,000 / This storage container maker is stored under RBD:Rubbermaid
 BUSINESS & ECONOMICS / THE STOCK MARKET / VALUE N/A / In 2006 this Milwaukee-based co. announced its new stock symbol, "HOG", at a gathering in Sturgis, S.D.:Harley-Davidson
 BUSINESS & ECONOMICS / CURRENT AMERICAN BUSINESS / VALUE N/A / This co.'s name is a variation on a word coined by Milton Sirotta & used in the book "Mathematics and the Imagination":Google, Inc.
-BUSINESS & ECONOMICS / SHOW BUSINESS / VALUE N/A / The wings on this, created in 1948, represent the "muse of art"; the atom represents the "electron of science":the Emmy Award
+BUSINESS & ECONOMICS / SHOW BUSINESS / VALUE N/A / The wings on this, created in 1948, represent the "muse of art"; the atom represents the "electron of science":the Emmy Award|Emmy Award
 BUSINESS & ECONOMICS / BRAND NAMES / $400 / Hungry? Grab this candy bar that's "Packed with Peanuts":Snickers
 BUSINESS & ECONOMICS / BRAND NAMES / $800 / A classic model from this company is seen here:Fender
 BUSINESS & ECONOMICS / BRAND NAMES / $1,200 / In TV ads in the '60s, Josephine the Plumber used this "out of this world" cleanser:Comet
 BUSINESS & ECONOMICS / BRAND NAMES / $1,600 / John Lloyd Wright, Frank's son, invented this classic toy, notched lengths of wood:Lincoln Logs
 BUSINESS & ECONOMICS / BRAND NAMES / $2,000 / The name of this brand comes from the Greek for "all" & the Latin for "sound":Panasonic
-BUSINESS & ECONOMICS / MONEY TALKS / $100 / One "saved is" one "earned":A penny
+BUSINESS & ECONOMICS / MONEY TALKS / $100 / One "saved is" one "earned":A penny|penny
 BUSINESS & ECONOMICS / MONEY TALKS / $200 / It's an old warning said on parting about not accepting false five-cent pieces:"Don't take any wooden nickels"
 BUSINESS & ECONOMICS / MONEY TALKS / $300 / Term for the money used to "germinate" a new business, like maybe a flower shop:Seed money
 BUSINESS & ECONOMICS / MONEY TALKS / $400 / It was an old translation of the Bible that turned "money obtained dishonestly" into "filthy" this:Lucre
@@ -154,7 +154,7 @@ BUSINESS & ECONOMICS / ATLANTA BUSINESS & INDUSTRY / $500 / This papermaker owns
 BUSINESS & ECONOMICS / AMERICAN BUSINESS / $200 / Johnson & Johnson has been "stuck on" this product for 85 years:Band-Aids
 BUSINESS & ECONOMICS / AMERICAN BUSINESS / $400 / In 1962 the Dayton Company hit the bull's-eye when it opened the first of these discount stores:Target
 BUSINESS & ECONOMICS / AMERICAN BUSINESS / $600 / The first brand of frozen orange juice concentrate undoubtedly took more than 60 seconds to develop:Minute Maid
-BUSINESS & ECONOMICS / AMERICAN BUSINESS / $800 / In 2006 Research In Motion settled its patent lawsuit with NTP over this portable wireless communications device:a BlackBerry
+BUSINESS & ECONOMICS / AMERICAN BUSINESS / $800 / In 2006 Research In Motion settled its patent lawsuit with NTP over this portable wireless communications device:a BlackBerry|BlackBerry
 BUSINESS & ECONOMICS / AMERICAN BUSINESS / $800 / Once known for its bib overalls, this 2-word Wisconsin firm is now a leader in casual clothes for kids:OshKosh B'Gosh
 BUSINESS & ECONOMICS / BRAND NAMES / $200 / It's a "Nighttime, Sniffling, Sneezing, Coughing, Aching, Stuffy Head" medicine:NyQuil
 BUSINESS & ECONOMICS / BRAND NAMES / $400 / The logo seen here represents this brand named for an Italian-born baron:Bic
@@ -206,33 +206,33 @@ BUSINESS & ECONOMICS / THAT'S NONE OF YOUR BUSINESS / $400 / This fish-canning b
 BUSINESS & ECONOMICS / THAT'S NONE OF YOUR BUSINESS / $600 / Enhancing business ventures, the first money transfers by telegraph were done by this company in 1871:Western Union
 BUSINESS & ECONOMICS / THAT'S NONE OF YOUR BUSINESS / $800 / Last name of a businessman George, who bought the rights to a game called Monopoly in the 1930s:Parker
 BUSINESS & ECONOMICS / THAT'S NONE OF YOUR BUSINESS / $1,000 / The first practical typewriter was manufactured in the 1870s by this famous gun-making company:Remington
-BUSINESS & ECONOMICS / MONEY / $100 / Currency where you'll find Lincoln's name on front & back:the five-dollar bill
+BUSINESS & ECONOMICS / MONEY / $100 / Currency where you'll find Lincoln's name on front & back:the five-dollar bill|five-dollar bill
 BUSINESS & ECONOMICS / MONEY / $200 / 4 little words carried on all U.S. currency:In God We Trust
 BUSINESS & ECONOMICS / MONEY / $300 / Replaced Adams in the presidency & the Indian on the nickel:Thomas Jefferson
-BUSINESS & ECONOMICS / MONEY / $400 / The only U.S. coin with the Presidential Seal:the fifty-cent piece
+BUSINESS & ECONOMICS / MONEY / $400 / The only U.S. coin with the Presidential Seal:the fifty-cent piece|fifty-cent piece
 BUSINESS & ECONOMICS / STOCK SYMBOLS / $400 / Here's the skinny on this diet plan— WTW:Weight Watchers
 BUSINESS & ECONOMICS / STOCK SYMBOLS / $800 / Get the door, it's this company that really delivers— DPZ:Domino's Pizza
 BUSINESS & ECONOMICS / STOCK SYMBOLS / $1,200 / A large breakfast cereal producer— GIS:General Mills
 BUSINESS & ECONOMICS / STOCK SYMBOLS / $1,600 / It's been on the NYSE in some form since 1824— ED:Con Edison (Consolidated Edison)
 BUSINESS & ECONOMICS / STOCK SYMBOLS / $2,000 / A maker of fancy watches— MOV:Movado
-BUSINESS & ECONOMICS / BUSINESS & FINANCE / $200 / The term for regular payments you get from your employer after retiring:a pension
+BUSINESS & ECONOMICS / BUSINESS & FINANCE / $200 / The term for regular payments you get from your employer after retiring:a pension|pension
 BUSINESS & ECONOMICS / BUSINESS & FINANCE / $400 / NASDAQ deals in OTC stocks, OTC standing for this:over the counter
 BUSINESS & ECONOMICS / BUSINESS & FINANCE / $600 / It provides transportation & utility stock averages as well as its famous industrial:(the) Dow (Jones)
 BUSINESS & ECONOMICS / BUSINESS & FINANCE / $800 / "Geographic" term for corporations registered in places where taxes are less, like the Caymans or Bahamas:offshore
-BUSINESS & ECONOMICS / BUSINESS & FINANCE / $1,000 / A strike is a stoppage of work by the workers & this is a stoppage decided by management:a lockout
+BUSINESS & ECONOMICS / BUSINESS & FINANCE / $1,000 / A strike is a stoppage of work by the workers & this is a stoppage decided by management:a lockout|lockout
 BUSINESS & ECONOMICS / TAKING STOCK / $200 / Very taxing— HRB:H&R Block
 BUSINESS & ECONOMICS / TAKING STOCK / $400 / Athletically, it's a shoe-in— FL:Foot Locker
 BUSINESS & ECONOMICS / TAKING STOCK / $600 / More than makeup— EL:Estee Lauder
 BUSINESS & ECONOMICS / TAKING STOCK / $800 / For upscale handbags— COH:Coach
 BUSINESS & ECONOMICS / TAKING STOCK / $1,000 / The casino went boom, but the corporation endures— LVS:Las Vegas Sands
-BUSINESS & ECONOMICS / MARKETING / $400 / An attention-grabbing type of ad seen on a website, or an attention-grabbing type of news headline:a banner
-BUSINESS & ECONOMICS / MARKETING / $800 / Way back in the Model T days, Ford offered these, a few bucks of the purchase price back:a rebate
+BUSINESS & ECONOMICS / MARKETING / $400 / An attention-grabbing type of ad seen on a website, or an attention-grabbing type of news headline:a banner|banner
+BUSINESS & ECONOMICS / MARKETING / $800 / Way back in the Model T days, Ford offered these, a few bucks of the purchase price back:a rebate|rebate
 BUSINESS & ECONOMICS / MARKETING / $1,200 / (<a href="http—//www.j-archive.com/media/2007-04-13_DJ_23.jpg" target="_blank">Kelly of the Clue Crew explains a graph shown on a screen</a>) The maturity stage of the product life cycle is often when this is reached, the condition of consumers having as much of the gizmo as the market will bear:saturation
-BUSINESS & ECONOMICS / MARKETING / $1,600 / Consumer panel hired to say what they think of a product (especially telescopes & cameras?):a focus group
+BUSINESS & ECONOMICS / MARKETING / $1,600 / Consumer panel hired to say what they think of a product (especially telescopes & cameras?):a focus group|focus group
 BUSINESS & ECONOMICS / MARKETING / $2,000 / (<a href="http—//www.j-archive.com/media/2007-04-13_DJ_25.jpg" target="_blank">Kelly of the Clue Crew explains a diagram on a screen</a>) If an assembly company buys up part of its distribution chain, it's called vertical this, and it can happen backward and forward:integration
 BUSINESS & ECONOMICS / BANK ON IT / $200 / In a 2008 weekend fire sale, this red, white & blue bank snapped up Merrill Lynch:Bank of America
 BUSINESS & ECONOMICS / BANK ON IT / $400 / This British bank bought the banking & capital market operations from the bankrupt Lehman Brothers:Barclays
-BUSINESS & ECONOMICS / BANK ON IT / $600 / This name precedes "Chase" in the name of the bank that gobbled up Bear Stearns:(J.P.) Morgan
+BUSINESS & ECONOMICS / BANK ON IT / $600 / This name precedes "Chase" in the name of the bank that gobbled up Bear Stearns:(J.P.) Morgan|Morgan|J.P. Morgan
 BUSINESS & ECONOMICS / BANK ON IT / $1,200 / This company was incorporated to help those in need after a fire blackened the Seattle business district in 1889:Washington Mutual (WaMu)
 BUSINESS & ECONOMICS / BANK ON IT / $1,000 / The unusual name of this bank honors the setters of North Carolina who came from a Danube valley:Wachovia
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / VALUE N/A / Most of this firm's 70,000 seasonal white-collar employees work only 4 months a year:H&R Block
@@ -243,7 +243,7 @@ BUSINESS & ECONOMICS / AT THE BUSINESS' WEBSITE / $800 / "It's in the game" at t
 BUSINESS & ECONOMICS / AT THE BUSINESS' WEBSITE / $1,000 / In November 2009 the website of this Texas co. bragged it was "awarded integrated turnkey drilling contract for South Ghawar":Halliburton
 BUSINESS & ECONOMICS / AUSTRALIAN BUSINESS / $200 / For over 100 years the Arnott's biscuit company has made special editions of these"metallic" containers:biscuit tins
 BUSINESS & ECONOMICS / AUSTRALIAN BUSINESS / $400 / The Australian Aircraft & Engineering Co. assembled the AVRO 504K, sent to this fledgling company in 1921:Qantas
-BUSINESS & ECONOMICS / AUSTRALIAN BUSINESS / $600 / What was built as the centerpiece of this big event has since gotten the corporate name Telstra Stadium:the Summer Olympics
+BUSINESS & ECONOMICS / AUSTRALIAN BUSINESS / $600 / What was built as the centerpiece of this big event has since gotten the corporate name Telstra Stadium:the Summer Olympics|Summer Olympics
 BUSINESS & ECONOMICS / AUSTRALIAN BUSINESS / $800 / Though Foster's is associated with beer, most of the company's assets are in Beringer Blass, a producer of this:wine
 BUSINESS & ECONOMICS / AUSTRALIAN BUSINESS / $1,000 / In 2004 this corp. whose holdings include 20th Century Fox, announced plans to reincorporate in the U.S.:News Corp.
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / When this product was first released in 1944, it carried a picture of an Indian chief & the slogan "Don't be a paleface":Coppertone
@@ -261,11 +261,11 @@ BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / This baby food company once 
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $300 / This package delivery firm was founded in 1907 as the American Messenger Company:UPS (United Parcel Service)
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / This winery in Modesto, California is the world's largest, & accounts for more than 25% of the U.S. market:Ernest & Julio Gallo
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $1,000 / In 1952 Kemmons Wilson opened the first motel in this chain, on the outskirts of Memphis:Holiday Inn
-BUSINESS & ECONOMICS / MONEY SUPERSTITIONS / $100 / When you give one of these to a man, a coin or bill should be in it so he'll never be out of money:a wallet
+BUSINESS & ECONOMICS / MONEY SUPERSTITIONS / $100 / When you give one of these to a man, a coin or bill should be in it so he'll never be out of money:a wallet|wallet
 BUSINESS & ECONOMICS / MONEY SUPERSTITIONS / $200 / If your left hand does this, money is coming:itches
-BUSINESS & ECONOMICS / MONEY SUPERSTITIONS / $300 / A groom may give a bride a penny to wear in this for good luck:a shoe
-BUSINESS & ECONOMICS / MONEY SUPERSTITIONS / $400 / Turn over a silver coin in your pocket when you see this heavenly body & your wish will come true:the Moon
-BUSINESS & ECONOMICS / MONEY SUPERSTITIONS / $500 / Carrying a coin with this year stamped on it is supposed to bring you good luck:the year of your birth
+BUSINESS & ECONOMICS / MONEY SUPERSTITIONS / $300 / A groom may give a bride a penny to wear in this for good luck:a shoe|shoe
+BUSINESS & ECONOMICS / MONEY SUPERSTITIONS / $400 / Turn over a silver coin in your pocket when you see this heavenly body & your wish will come true:the Moon|Moon
+BUSINESS & ECONOMICS / MONEY SUPERSTITIONS / $500 / Carrying a coin with this year stamped on it is supposed to bring you good luck:the year of your birth|year of your birth
 BUSINESS & ECONOMICS / OLD MONEY MEN / $200 / His first millions from Standard Oil came from oil mainly used in kerosene lamps:John D. Rockefeller
 BUSINESS & ECONOMICS / OLD MONEY MEN / $400 / Asked how his business acumen would affect the public, he said, "The public be damned!":Cornelius Vanderbilt
 BUSINESS & ECONOMICS / OLD MONEY MEN / $600 / When salaries were cut at his Homestead steel mill & workers struck, he was on vacation in Scotland:Andrew Carnegie
@@ -291,12 +291,12 @@ BUSINESS & ECONOMICS / MONEY MEN / $300 / The only dueling fatality on the front
 BUSINESS & ECONOMICS / MONEY MEN / $400 / This president seen on a bill lost all his money to swindler Ferdinand Ward in 1884:Ulysses S. Grant
 BUSINESS & ECONOMICS / MONEY MEN / $1,000 / Of people on the front of current U.S. bills, he was born the earliest:Benjamin Franklin
 BUSINESS & ECONOMICS / SHOW BUSINESS GROUPS / $400 / Founded in 1922, the international brotherhood of these people opposes revealing their trade secrets:magicians
-BUSINESS & ECONOMICS / SHOW BUSINESS GROUPS / $800 / (<a href="http—//www.j-archive.com/media/2005-02-17_DJ_27.jpg" target="_blank">Honorary Clue Crew member Dayna Devon from <i>Extra</i> reports from an awards show.</a>) The Golden Globe Awards are given by the HFPA, a group whose reporters hail from places like Argentina, Egypt & Taiwan:the Hollywood Foreign Press Association
+BUSINESS & ECONOMICS / SHOW BUSINESS GROUPS / $800 / (<a href="http—//www.j-archive.com/media/2005-02-17_DJ_27.jpg" target="_blank">Honorary Clue Crew member Dayna Devon from <i>Extra</i> reports from an awards show.</a>) The Golden Globe Awards are given by the HFPA, a group whose reporters hail from places like Argentina, Egypt & Taiwan:the Hollywood Foreign Press Association|Hollywood Foreign Press Association
 BUSINESS & ECONOMICS / SHOW BUSINESS GROUPS / $1,200 / Harold Arlen & Doc Pomus are members of these people's Hall of Fame & Johnny Mercer was a co-founder:songwriters
-BUSINESS & ECONOMICS / SHOW BUSINESS GROUPS / $1,500 / Head of the Motion Picture Association of America, 1966-2004, he created the current movie rating system:(Jack) Valenti
+BUSINESS & ECONOMICS / SHOW BUSINESS GROUPS / $1,500 / Head of the Motion Picture Association of America, 1966-2004, he created the current movie rating system:(Jack) Valenti|Valenti|Jack Valenti
 BUSINESS & ECONOMICS / SHOW BUSINESS GROUPS / $2,000 / Spanish for "we", this organization was founded by Ricardo Montalban to improve the image of Latinos on screen:Nosotros
 BUSINESS & ECONOMICS / BUSINESS JARGON / $400 / The show-buz newspaper Variety calls this studio "The Mouse":Walt Disney
-BUSINESS & ECONOMICS / BUSINESS JARGON / $800 / Type of winged being who backs a startup venture with much-needed cash:an angel
+BUSINESS & ECONOMICS / BUSINESS JARGON / $800 / Type of winged being who backs a startup venture with much-needed cash:an angel|angel
 BUSINESS & ECONOMICS / BUSINESS JARGON / $1,200 / The trucking industry hates deadheading, when trucks are driven this way:empty
 BUSINESS & ECONOMICS / BUSINESS JARGON / $2,000 / 8-letter anatomical plural meaning visitors viewing a website:eyeballs
 BUSINESS & ECONOMICS / BUSINESS JARGON / $2,000 / Major underwriters in this type of banking are the "bulge bracket":investment banking
@@ -330,9 +330,9 @@ BUSINESS & ECONOMICS / FINANCE / $500 / It's the Tokyo Stock Exchange's equivale
 BUSINESS & ECONOMICS / BUSINESS AS USUAL / $400 / In 1953 Marcel Bich formed a company to make these & wrote his name in business history:pens
 BUSINESS & ECONOMICS / BUSINESS AS USUAL / $800 / To target online consumers, this company hopes to combine data from its ESPN & ABC online units:Disney
 BUSINESS & ECONOMICS / BUSINESS AS USUAL / $1,200 / So as not to be gobbled up by Microsoft, Yahoo! offered a 20% stake to this company for MySpace:News Corp.
-BUSINESS & ECONOMICS / BUSINESS AS USUAL / $1,600 / This newspaper company also owns the Boston Globe & the International Herald Tribune:The New York Times Company
-BUSINESS & ECONOMICS / BUSINESS AS USUAL / $600 / Despite the name, not much has restricted the growth of this women's clothing company founded in Columbus, Ohio:The Limited
-BUSINESS & ECONOMICS / PERSONAL FINANCE / $200 / This department puts the "T" in T-bills:the Treasury Department
+BUSINESS & ECONOMICS / BUSINESS AS USUAL / $1,600 / This newspaper company also owns the Boston Globe & the International Herald Tribune:The New York Times Company|New York Times Company
+BUSINESS & ECONOMICS / BUSINESS AS USUAL / $600 / Despite the name, not much has restricted the growth of this women's clothing company founded in Columbus, Ohio:The Limited|Limited
+BUSINESS & ECONOMICS / PERSONAL FINANCE / $200 / This department puts the "T" in T-bills:the Treasury Department|Treasury Department
 BUSINESS & ECONOMICS / PERSONAL FINANCE / $400 / What the letters I.R.A. stand for:individual retirement account
 BUSINESS & ECONOMICS / PERSONAL FINANCE / $600 / The interest or dividends you get, or a sign saying you must give up the right-of-way:yield
 BUSINESS & ECONOMICS / PERSONAL FINANCE / $800 / This fidelity mutual fund shares its name with a Portuguese explorer:Magellan
@@ -356,7 +356,7 @@ BUSINESS & ECONOMICS / INTERNATIONAL BUSINESS / VALUE N/A / Still in existence, 
 BUSINESS & ECONOMICS / A STOCKPILE / $400 / Store some Nikes & Pumas in this company, FL:Foot Locker
 BUSINESS & ECONOMICS / A STOCKPILE / $800 / "X" marks the spot for this company spun off from USX in 2002:U.S. Steel
 BUSINESS & ECONOMICS / A STOCKPILE / $1,200 / You can't NOK this leading mobile phone & networks supplier:Nokia
-BUSINESS & ECONOMICS / A STOCKPILE / $1,600 / Cialis is a hit for this company, LLY:(Eli) Lilly
+BUSINESS & ECONOMICS / A STOCKPILE / $1,600 / Cialis is a hit for this company, LLY:(Eli) Lilly|Lilly|Eli Lilly
 BUSINESS & ECONOMICS / A STOCKPILE / $2,000 / People seem to go bananas over this company, CQB:Chiquita (Brands)
 BUSINESS & ECONOMICS / WE'VE GOT COMPANY / $200 / This company made the "Zoomer" before making the "Pilot":Palm
 BUSINESS & ECONOMICS / WE'VE GOT COMPANY / $400 / This worldwide record store chain began with one store in Sacramento in 1960:Tower Records
@@ -377,12 +377,12 @@ BUSINESS & ECONOMICS / BRAND NAMES / VALUE N/A / Benjamin Green's work with coco
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / VALUE N/A / This company's figures show about 7% of present U.S. work force got its start working for them:McDonald's
 BUSINESS & ECONOMICS / BRAND NAMES / $200 / A watch brand introduced in the 1950s with TV torture tests:Timex
 BUSINESS & ECONOMICS / BRAND NAMES / $400 / This brand of S.C. Johnson storage bags is indispensable to archaeologists in preserving small objects:Ziploc bags
-BUSINESS & ECONOMICS / BRAND NAMES / $1,000 / In the 1980s Royal Appliance Manufacturing colored its hand-held vacuum cleaner red & called it this:the Dirt Devil
+BUSINESS & ECONOMICS / BRAND NAMES / $1,000 / In the 1980s Royal Appliance Manufacturing colored its hand-held vacuum cleaner red & called it this:the Dirt Devil|Dirt Devil
 BUSINESS & ECONOMICS / BRAND NAMES / $800 / This brand of vodka, only around since 1992, comes in a blue bottle:Skyy
 BUSINESS & ECONOMICS / BRAND NAMES / $1,000 / The name of this brand, introduced in 1959, implies that its elastic waistband holds the pants up without help:Sansabelt
 BUSINESS & ECONOMICS / BRAND NAMES / VALUE N/A / This office supply product caught on in the Depression because it made worn & tattered items last longer:Scotch Tape
-BUSINESS & ECONOMICS / COMPANY SYMBOLS / $100 / This black-and-white flightless bird is the symbol of a British-American book company:a penguin
-BUSINESS & ECONOMICS / COMPANY SYMBOLS / $200 / McDonald's are "golden":the Arches
+BUSINESS & ECONOMICS / COMPANY SYMBOLS / $100 / This black-and-white flightless bird is the symbol of a British-American book company:a penguin|penguin
+BUSINESS & ECONOMICS / COMPANY SYMBOLS / $200 / McDonald's are "golden":the Arches|Arches
 BUSINESS & ECONOMICS / COMPANY SYMBOLS / $300 / The button fasteners on these jeans include the company name & S.F. Cal.:Levi's
 BUSINESS & ECONOMICS / COMPANY SYMBOLS / $400 / Audi's symbol is these, one fewer than the Olympics uses:4 (interlocking) rings
 BUSINESS & ECONOMICS / COMPANY SYMBOLS / $500 / This Swiss wristwatch company uses a white cross on a red square as its symbol:Swatch
@@ -403,27 +403,27 @@ BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / This company sells about 50%
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $300 / Founded by an Austrian in 1896, the name of this candy roll co. was taken from his daughter's nickname:Tootsie Roll
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / This retailing giant owns the Allstate Insurance group:Sears
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $500 / With sales of over $1 billion yearly, this brand of tortilla chips is Frito-Lay's top product:Doritos
-BUSINESS & ECONOMICS / BUSINESS / $400 / (<a href="http—//www.j-archive.com/media/2004-09-20_DJ_14.jpg" target="_blank">Hi, I'm Bill Rancic of <i>The Apprentice</i>.</a>) My prize involves helming the work of Mr. Trump's new Chicago hotel, planned for the site of this newspaper's old building:the Sun-Times
-BUSINESS & ECONOMICS / BUSINESS / $800 / Founded in 1930, Publix is the largest & fastest-growing employee-owned chain of this kind of store:a supermarket
+BUSINESS & ECONOMICS / BUSINESS / $400 / (<a href="http—//www.j-archive.com/media/2004-09-20_DJ_14.jpg" target="_blank">Hi, I'm Bill Rancic of <i>The Apprentice</i>.</a>) My prize involves helming the work of Mr. Trump's new Chicago hotel, planned for the site of this newspaper's old building:the Sun-Times|Sun-Times
+BUSINESS & ECONOMICS / BUSINESS / $800 / Founded in 1930, Publix is the largest & fastest-growing employee-owned chain of this kind of store:a supermarket|supermarket
 BUSINESS & ECONOMICS / BUSINESS / $1,200 / GEICO insurance & Fruit of the Loom are among the many subsidiaries of this Warren Buffett holding company:Berkshire Hathaway
 BUSINESS & ECONOMICS / BUSINESS / $1,600 / A broken printer ribbon on a holiday weekend compelled Tom Stemberg to found this office supply superstore:Staples
 BUSINESS & ECONOMICS / BUSINESS / $2,000 / An audio oscillator was the first product from this company, founded by 2 Stanford classmates in 1939:Hewlett-Packard
 BUSINESS & ECONOMICS / ON THE MONEY / $200 / In 2002 this neighbor's currency hit a low of 61.79 cents to the U.S. dollar:Canada
-BUSINESS & ECONOMICS / ON THE MONEY / $400 / To show peaceful intentions, you can hold up a dime as it has this branch on it:the olive branch
-BUSINESS & ECONOMICS / ON THE MONEY / $600 / A synonym for "monarch", it can also mean an old British gold coin:a sovereign (a crown accepted)
-BUSINESS & ECONOMICS / ON THE MONEY / $500 / There's a picture of the Bolshoi Theater on the note worth 100 of these:the ruble
+BUSINESS & ECONOMICS / ON THE MONEY / $400 / To show peaceful intentions, you can hold up a dime as it has this branch on it:the olive branch|olive branch
+BUSINESS & ECONOMICS / ON THE MONEY / $600 / A synonym for "monarch", it can also mean an old British gold coin:a sovereign (a crown accepted)|sovereign (a crown accepted)
+BUSINESS & ECONOMICS / ON THE MONEY / $500 / There's a picture of the Bolshoi Theater on the note worth 100 of these:the ruble|ruble
 BUSINESS & ECONOMICS / ON THE MONEY / $1,000 / (<a href="http—//www.j-archive.com/media/2008-11-11_J_21.wmv">Jimmy of the Clue Crew explains with an animated illustration on the monitor.</a>) The most common theory of the origin of the dollar sign is that instead of writing Ps as a plural, people started putting the S over the P; the P stood for this:peso
 BUSINESS & ECONOMICS / COMPANY SYMBOLS / $200 / In 1946 Chicago maitre d' Frank Brown posed for this rice brand's trademark picture:Uncle Ben's
-BUSINESS & ECONOMICS / COMPANY SYMBOLS / $400 / This mustachioed yachtsman not only founded a great tea company, he affixed his own portrait to the packages:(Sir Thomas) Lipton
+BUSINESS & ECONOMICS / COMPANY SYMBOLS / $400 / This mustachioed yachtsman not only founded a great tea company, he affixed his own portrait to the packages:(Sir Thomas) Lipton|Lipton|Sir Thomas Lipton
 BUSINESS & ECONOMICS / COMPANY SYMBOLS / $600 / In the '20s the Minnesota Cooperative Creameries Assn. added an Indian maiden to this butter brand logo:Land o' Lakes
 BUSINESS & ECONOMICS / COMPANY SYMBOLS / $2,500 / This polishing soap's baby chick was created in the late 1890s; it still "hasn't scratched yet":Bon Ami
 BUSINESS & ECONOMICS / COMPANY SYMBOLS / $1,000 / In the '30s Sinclair Oil used this Brontosaurus in its ads; inflatable toys & other promotions followed:Dino
 BUSINESS & ECONOMICS / BRAND NAMES / VALUE N/A / To feature its "Strong enough to stand on" product, in 1965 Shwayder Bros., Inc. changed its name to this:Samsonite luggage
-BUSINESS & ECONOMICS / U.S. MONEY / $100 / This denomination is the oldest coin still in circulation, having been first minted in 1793:the penny
+BUSINESS & ECONOMICS / U.S. MONEY / $100 / This denomination is the oldest coin still in circulation, having been first minted in 1793:the penny|penny
 BUSINESS & ECONOMICS / U.S. MONEY / $200 / Minted from 1979 to 1981, the coin featuring her was the first depicting a real woman that went into general circulation:Susan B. Anthony
 BUSINESS & ECONOMICS / U.S. MONEY / $300 / Congress honored this slain U.S. senator from New York on a 1997 commemorative silver dollar:Robert F. Kennedy
 BUSINESS & ECONOMICS / U.S. MONEY / $400 / Scheduled for release in 2008, the last of the commemorative state quarters will honor this state:Hawaii
-BUSINESS & ECONOMICS / U.S. MONEY / $2,600 / The 2 Federal Reserve notes now being issued that don't feature a president:the $10 bill & the $100 bill
+BUSINESS & ECONOMICS / U.S. MONEY / $2,600 / The 2 Federal Reserve notes now being issued that don't feature a president:the $10 bill & the $100 bill|$10 bill & the $100 bill
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / VALUE N/A / Automaker that introduced the alternator, power steering & electric ignition:Chrysler
 BUSINESS & ECONOMICS / COMPANY NAMES / VALUE N/A / This company was named for the sound made by its top product -- a slingshot hitting its target:Wham-O
 BUSINESS & ECONOMICS / BUSINESS SHOW / $400 / On this show, J.R. slept with his sister-in-law, who shot him; Bobby died but then didn't & both ran Ewing Oil:Dallas
@@ -433,8 +433,8 @@ BUSINESS & ECONOMICS / BUSINESS SHOW / $1,600 / Take a Blush Magazine quiz writt
 BUSINESS & ECONOMICS / BUSINESS SHOW / $2,000 / For Thanksgiving, this sitcom's radio station manager dropped turkeys from a helicopter, thinking they could fly:WKRP
 BUSINESS & ECONOMICS / MONEY / $100 / During WWII, these tobacco products were used as "money" in many prisoner-of-war camps:cigarettes
 BUSINESS & ECONOMICS / MONEY / $200 / U.S. dollar bills are 25% linen & 75% this fiber:cotton
-BUSINESS & ECONOMICS / MONEY / $300 / In 1986, Shelly Long & Tom Hanks found themselves caught in this:The Money Pit
-BUSINESS & ECONOMICS / MONEY / $400 / On the Kennedy half, it wears a shield; on the Susan B. Anthony dollar, it's landing on Moon:the eagle
+BUSINESS & ECONOMICS / MONEY / $300 / In 1986, Shelly Long & Tom Hanks found themselves caught in this:The Money Pit|Money Pit
+BUSINESS & ECONOMICS / MONEY / $400 / On the Kennedy half, it wears a shield; on the Susan B. Anthony dollar, it's landing on Moon:the eagle|eagle
 BUSINESS & ECONOMICS / MONEY / $500 / In 1909 he became the first U.S. president ever to appear on a coin:Lincoln
 BUSINESS & ECONOMICS / JAPANESE BUSINESS & INDUSTRY / $200 / In 1995 Kodak lodged a trade complaint that this company had an unfair advantage in Japan:Fuji Film
 BUSINESS & ECONOMICS / JAPANESE BUSINESS & INDUSTRY / $400 / In 1994 it made over a quarter of a million Camrys in U.S. plants:Toyota
@@ -452,7 +452,7 @@ BUSINESS & ECONOMICS / THE BUSINESS BOOKSHELF / VALUE N/A / F. Paul Pacult's "Am
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / This lemon-lime soft drink debuted in October 1929 in green 7-ounce bottles:7-Up
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / He made M'm! M'm! Good! when he joined a Camden, N.J. canning company in 1869; he later took it over:Joseph Campbell
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $600 / In 1930 Sears transferred this tire brand name to its insurance division:Allstate
-BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $1,200 / Entrepreneurs William Russell, Alexander Majors & William B. Waddell founded this in 1860; it lasted 18 months:the Pony Express
+BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $1,200 / Entrepreneurs William Russell, Alexander Majors & William B. Waddell founded this in 1860; it lasted 18 months:the Pony Express|Pony Express
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $1,000 / This athletic shoe company's internet store is located at catshack.com:Puma
 BUSINESS & ECONOMICS / AMERICAN BUSINESS / $200 / The first product sold door-to-door by this firm was its Little Dot perfume set:Avon (known then as the California Perfume Co.)
 BUSINESS & ECONOMICS / AMERICAN BUSINESS / $400 / In the mid-1950s, this company's ads read, "Hair color so natural, only her hairdresser knows for sure":Clairol
@@ -467,9 +467,9 @@ BUSINESS & ECONOMICS / STOCK CARS / $400 / TM:Toyota
 BUSINESS & ECONOMICS / STOCK CARS / $600 / HMC:Honda Motor Corporation
 BUSINESS & ECONOMICS / STOCK CARS / $800 / NSANY:Nissan
 BUSINESS & ECONOMICS / STOCK CARS / $1,000 / DCX:Daimler Chrysler
-BUSINESS & ECONOMICS / BRITISH BUSINESS / $400 / John Shepherd-Barron invented it & in 1967 Barclays Bank installed the world's first one:an ATM
+BUSINESS & ECONOMICS / BRITISH BUSINESS / $400 / John Shepherd-Barron invented it & in 1967 Barclays Bank installed the world's first one:an ATM|ATM
 BUSINESS & ECONOMICS / BRITISH BUSINESS / $800 / This art book publisher took its name from the rivers flowing through London & New York City:Thames & Hudson
-BUSINESS & ECONOMICS / BRITISH BUSINESS / $1,200 / In the early 1700s William Fortnum, a footman who sold Queen Anne's used candles, went into retail with this partner:(Hugh) Mason
+BUSINESS & ECONOMICS / BRITISH BUSINESS / $1,200 / In the early 1700s William Fortnum, a footman who sold Queen Anne's used candles, went into retail with this partner:(Hugh) Mason|Mason|Hugh Mason
 BUSINESS & ECONOMICS / BRITISH BUSINESS / $1,600 / Lea & Perrins of sauce fame both started their careers as these, meaning druggists or pharmacists:chemists
 BUSINESS & ECONOMICS / BRITISH BUSINESS / $2,000 / In 1986 inefficiency & strikes did in this auto brand known as BL:British Leyland
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $100 / Through a licensing agreement with this company, Sears has opened stores called McKids:McDonald's
@@ -491,7 +491,7 @@ BUSINESS & ECONOMICS / DUTCH BUSINESS & INDUSTRY / $2,000 / This company invente
 BUSINESS & ECONOMICS / BUSINESS NEWS / VALUE N/A / They were introduced in 1941, designated as just "Plain" in 1954 & rechristened as "Milk Chocolate" in 2000:M&M's
 BUSINESS & ECONOMICS / SO WHAT'D YOU DO WITH THE MONEY? / $400 / In 1988 he could've said, "You're hired!" to work at NYC's Plaza Hotel, which he bought for $390 million:Donald Trump
 BUSINESS & ECONOMICS / SO WHAT'D YOU DO WITH THE MONEY? / $800 / On Jan. 2, 2007 school was in at this TV icon's $40 million leadership academy in South Africa:Oprah Winfrey
-BUSINESS & ECONOMICS / SO WHAT'D YOU DO WITH THE MONEY? / $1,200 / G'day! In 2005 this News Corp. man jazzed up his MySpace account, buying the company for $580 million:(Rupert) Murdoch
+BUSINESS & ECONOMICS / SO WHAT'D YOU DO WITH THE MONEY? / $1,200 / G'day! In 2005 this News Corp. man jazzed up his MySpace account, buying the company for $580 million:(Rupert) Murdoch|Murdoch|Rupert Murdoch
 BUSINESS & ECONOMICS / SO WHAT'D YOU DO WITH THE MONEY? / $1,600 / On Nov. 26, 2007 the foundation of this couple gave $100 million to Rotary International to eradicate polio:Bill & Melinda Gates
 BUSINESS & ECONOMICS / SO WHAT'D YOU DO WITH THE MONEY? / $2,000 / His net worth was said to be $2 bil., so the $280 mil. he paid for the Dallas Mavericks was chump change!:Mark Cuban
 BUSINESS & ECONOMICS / STRICTLY BUSINESS / $200 / It's an itemized list of a firm's goods that have not yet been sold:Inventory
@@ -513,7 +513,7 @@ BUSINESS & ECONOMICS / BUSINESS / $400 / Valero Energy is tops in the U.S. in th
 BUSINESS & ECONOMICS / BUSINESS / $800 / Add 2 letters to the name of a soft drink to get this company that also owns Tropicana & Frito-Lay:PepsiCo
 BUSINESS & ECONOMICS / BUSINESS / $1,200 / Seen <a href="http—//www.j-archive.com/media/2008-09-23_DJ_23.jpg" target="_blank">here</a> is part of the logo of IP, short for International this:Paper
 BUSINESS & ECONOMICS / BUSINESS / $1,600 / Bigger than PETCO, this leash & litter-box retailer also operates "Doggie Day Camps":PetSmart
-BUSINESS & ECONOMICS / BUSINESS / $2,000 / (<a href="http—//www.j-archive.com/media/2008-09-23_DJ_25.jpg" target="_blank">Jimmy of the Clue Crew holds a vintage electronics product at Sony Headquarters in Tokyo, Japan.</a>) When it was launched in 1979, <a href="http—//www.j-archive.com/media/2008-09-23_DJ_25a.jpg" target="_blank">this</a> Sony product was to have a different name in each country, like the "Soundabout" in the U.S. & the "Stowaway" in England:the Walkman
+BUSINESS & ECONOMICS / BUSINESS / $2,000 / (<a href="http—//www.j-archive.com/media/2008-09-23_DJ_25.jpg" target="_blank">Jimmy of the Clue Crew holds a vintage electronics product at Sony Headquarters in Tokyo, Japan.</a>) When it was launched in 1979, <a href="http—//www.j-archive.com/media/2008-09-23_DJ_25a.jpg" target="_blank">this</a> Sony product was to have a different name in each country, like the "Soundabout" in the U.S. & the "Stowaway" in England:the Walkman|Walkman
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / These fig-filled items weren't named after a fruit-struck scientist but for a town near the factory:Fig Newtons
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / Tab was the leading diet cola before this soft drink was introduced in 1982:Diet Coke
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $600 / Though it owns them both, this company doesn't use a Fruit Loop filling for its Mrs. Smith's pies:Kellogg's
@@ -526,9 +526,9 @@ BUSINESS & ECONOMICS / BUSINESS PAIRINGS / $1,600 / You've probably used some of
 BUSINESS & ECONOMICS / BUSINESS PAIRINGS / $2,000 / You can clean up on this one</a> if you know it's the maker of the product <a href="http—//www.j-archive.com/media/2007-05-07_DJ_07.jpg" target="_blank">seen here</a>:Black & Decker
 BUSINESS & ECONOMICS / MONEY TALKS / $400 / Dating to the early 1900s & meaning "don't be duped" is the advice "don't take any" these:wooden nickels
 BUSINESS & ECONOMICS / MONEY TALKS / $800 / The rhythm associated with Bo Diddley is "Shave and a haircut," these (equal to one quarter):two bits
-BUSINESS & ECONOMICS / MONEY TALKS / $1,200 / The color of copper led to the Americanism "not worth" one of these:a red cent
-BUSINESS & ECONOMICS / MONEY TALKS / $1,600 / This phrase means things are so abundant that the value has decreased, perhaps for every 12?:a dime a dozen
-BUSINESS & ECONOMICS / MONEY TALKS / $2,000 / This other word for a sawhorse became slang for a $10 bill; the crossed legs brought to mind the Roman X:a sawbuck
+BUSINESS & ECONOMICS / MONEY TALKS / $1,200 / The color of copper led to the Americanism "not worth" one of these:a red cent|red cent
+BUSINESS & ECONOMICS / MONEY TALKS / $1,600 / This phrase means things are so abundant that the value has decreased, perhaps for every 12?:a dime a dozen|dime a dozen
+BUSINESS & ECONOMICS / MONEY TALKS / $2,000 / This other word for a sawhorse became slang for a $10 bill; the crossed legs brought to mind the Roman X:a sawbuck|sawbuck
 BUSINESS & ECONOMICS / MONEY / $200 / America's first of these opened in 1652 to make coins for the Massachusetts Bay colony:mint
 BUSINESS & ECONOMICS / MONEY / $400 / A fin is slang for this bill:$5
 BUSINESS & ECONOMICS / MONEY / $600 / In 1971 President Nixon ended the convertibility of U.S. currency into this metal:gold
@@ -571,7 +571,7 @@ BUSINESS & ECONOMICS / MONEY BEST PLACES TO LIVE / $1,200 / Mukilteo in this sta
 BUSINESS & ECONOMICS / MONEY BEST PLACES TO LIVE / $1,600 / The Cuyahoga County city of Solon in this state boasts its own orchestra, a large tax base & great schools:Ohio
 BUSINESS & ECONOMICS / MONEY BEST PLACES TO LIVE / $2,000 / Victorian homes line the New Hampshire hamlet of Hanover that benefits from its proximity to this Ivy League school:Dartmouth
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / VALUE N/A / In 1998 this 106-year-old company became the first in the U.S. to top $300 billion in market value:General Electric
-BUSINESS & ECONOMICS / COMPANY NAME ORIGINS / $400 / Benjamin Holt created a tractor that an onlooker said crawled like this worm-like larva:a caterpillar
+BUSINESS & ECONOMICS / COMPANY NAME ORIGINS / $400 / Benjamin Holt created a tractor that an onlooker said crawled like this worm-like larva:a caterpillar|caterpillar
 BUSINESS & ECONOMICS / COMPANY NAME ORIGINS / $800 / In 1936 this company started as Government Employees' Insurance Company, hence the name:GEICO
 BUSINESS & ECONOMICS / COMPANY NAME ORIGINS / $1,200 / As the people running it were inexperienced, this name was adopted by a mail order record business:Virgin
 BUSINESS & ECONOMICS / COMPANY NAME ORIGINS / $1,600 / James Church chose this name for his product because the symbols of the god Vulcan represented power:Arm & Hammer
@@ -592,10 +592,10 @@ BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $300 / Texas-raised Angora goats pr
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / In April 1987, Avia was bought by this major competitor:Reebok
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $500 / The Chicago Board of Trade is the world's largest of these:futures (or commodities) exchange
 BUSINESS & ECONOMICS / WE MEAN BUSINESS / $200 / In 1792 the NYSE was established when businessmen came to an agreement under a buttonwood tree on this street:Wall Street
-BUSINESS & ECONOMICS / WE MEAN BUSINESS / $400 / This informal term for someone who recruits personnel for a company sounds like a skull collector:a headhunter
+BUSINESS & ECONOMICS / WE MEAN BUSINESS / $400 / This informal term for someone who recruits personnel for a company sounds like a skull collector:a headhunter|headhunter
 BUSINESS & ECONOMICS / WE MEAN BUSINESS / $600 / In 1933 this man's mercantile agency merged with one run by competitor Robert Dun:Bradstreet
 BUSINESS & ECONOMICS / WE MEAN BUSINESS / $800 / In 1988 this company sponsored one of the largest cat shows in the U.S., with 814 entries:Purina
-BUSINESS & ECONOMICS / WE MEAN BUSINESS / $1,000 / In 1913 W.A. Heilig & this man opened a furniture store in Goldsboro North Carolina:(J.M.) Myers
+BUSINESS & ECONOMICS / WE MEAN BUSINESS / $1,000 / In 1913 W.A. Heilig & this man opened a furniture store in Goldsboro North Carolina:(J.M.) Myers|Myers|J.M. Myers
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $100 / Phillip Morris is the largest customer of Universal Corporation, the world's largest dealer in this commodity:Tobacco
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / This founder of Wal-Mart began his retail career as a J.C. Penney management trainee:Sam Walton
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $300 / The parent company of this railroad also operates U.P. Resources, a gas & oil exploration business:Union Pacific
@@ -603,7 +603,7 @@ BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / In 1988 this Swedish company
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $500 / Holly Farms & Tasty Bird are brand names of this Arkansas-based poultry producer:Tyson Foods
 BUSINESS & ECONOMICS / UNFINISHED BUSINESS / $200 / The story of this unfinished ziggurat was once used to explain the origin of languages:Tower of Babel
 BUSINESS & ECONOMICS / UNFINISHED BUSINESS / $400 / After his death, his final lines in the film "Giant" were dubbed by Nick Adams:James Dean
-BUSINESS & ECONOMICS / UNFINISHED BUSINESS / $600 / Despite its popular name, Schubert may not have planned it to have more than 2 movements:the "Unfinished Symphony"
+BUSINESS & ECONOMICS / UNFINISHED BUSINESS / $600 / Despite its popular name, Schubert may not have planned it to have more than 2 movements:the "Unfinished Symphony"|"Unfinished Symphony"
 BUSINESS & ECONOMICS / UNFINISHED BUSINESS / $800 / The biggest mystery in "The Mystery of Edwin Drood" is how this author planned to finish it:Charles Dickens
 BUSINESS & ECONOMICS / UNFINISHED BUSINESS / $1,000 / "A person on business from Porlock" kept Coleridge from finishing this opium-induced masterpiece:Kublai Khan
 BUSINESS & ECONOMICS / BUSINESS / $200 / This company introduced its Trac II twin-blade razor in 1971 & the good news disposable razor 5 years later:Gillette
@@ -614,7 +614,7 @@ BUSINESS & ECONOMICS / BUSINESS / $1,000 / In 1946 this brand came in as the fir
 BUSINESS & ECONOMICS / STARS' PRODUCTION COMPANIES / $400 / You can read a lot into the fact she named her production company Harpo:Oprah Winfrey
 BUSINESS & ECONOMICS / STARS' PRODUCTION COMPANIES / $800 / It's Irish dreamtime for this Steele, Remington Steele:Pierce Brosnan
 BUSINESS & ECONOMICS / STARS' PRODUCTION COMPANIES / $1,200 / This "Legally Blonde" star must be pretty intense; she called her prodction company Type A Films:Reese Witherspoon
-BUSINESS & ECONOMICS / STRICTLY BUSINESS / $400 / A discount is deducted from the price before purchase; this is money sent to the buyer after the purchase:a rebate
+BUSINESS & ECONOMICS / STRICTLY BUSINESS / $400 / A discount is deducted from the price before purchase; this is money sent to the buyer after the purchase:a rebate|rebate
 BUSINESS & ECONOMICS / STRICTLY BUSINESS / $1,200 / Collective term for the "costs" involved in transferring real estate from a seller to a buyer:closing costs
 BUSINESS & ECONOMICS / STRICTLY BUSINESS / $1,600 / Business people shouldn't infringe on patents, trademarks or these, covered by a 1952 universal convention:copyrights
 BUSINESS & ECONOMICS / STRICTLY BUSINESS / $2,000 / When businesses restructure following a bankruptcy they use this section of U.S. federal code:Chapter 11
@@ -627,12 +627,12 @@ BUSINESS & ECONOMICS / MONEY & FINANCE / $400 / In Civil War times, the U.S. had
 BUSINESS & ECONOMICS / MONEY & FINANCE / $800 / In 2001 the NYSE went from trading stocks in 16ths to this, also known as the Arabic system:decimal
 BUSINESS & ECONOMICS / MONEY & FINANCE / $1,200 / You might take investing tips from this network's "On the Money" or "The Call"; Jon Stewart probably doesn't:CNBC
 BUSINESS & ECONOMICS / MONEY & FINANCE / $1,600 / Take money out of your paycheck before taxes to pay for health & dependent care with an FSA, a flexible this:Spending Account
-BUSINESS & ECONOMICS / MONEY & FINANCE / $2,000 / To sell stock at the current price, investors use a market order; to specify a price, it's this type of order:a limit (or stop-loss) order
+BUSINESS & ECONOMICS / MONEY & FINANCE / $2,000 / To sell stock at the current price, investors use a market order; to specify a price, it's this type of order:a limit (or stop-loss) order|limit (or stop-loss) order
 BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $200 / In 1792 Congress passed the Coinage Act, which authorized construction of a mint in this city:Philadelphia
 BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $400 / He's the only Civil War general currently depicted on U.S. money:Grant
-BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $600 / Did you notice? In 2003 a new version of this note was introduced using background colors of green, blue & peach:the $20
+BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $600 / Did you notice? In 2003 a new version of this note was introduced using background colors of green, blue & peach:the $20|$20
 BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $800 / Discontinued in 1969, the $100,000 bill featured the portrait of this Democratic president:Woodrow Wilson
-BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $1,000 / In 2004 a new version of this coin depicted the peace medal Lewis & Clark gave to Indians during their exploration:a nickel
+BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $1,000 / In 2004 a new version of this coin depicted the peace medal Lewis & Clark gave to Indians during their exploration:a nickel|nickel
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / "Body-building" brand of bread from "the bakery people of IT&T":Wonder Bread
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / In 1978, this German co. became first foreign automaker to make cars here:Volkswagen
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $600 / This company owns the world's tallest building:Sears(-Roebuck)
@@ -661,7 +661,7 @@ BUSINESS & ECONOMICS / IT'S ALL ABOUT MONEY / $600 / The reverse of this state's
 BUSINESS & ECONOMICS / IT'S ALL ABOUT MONEY / $800 / This president began appearing on the half dollar coin in 1964:John F. Kennedy
 BUSINESS & ECONOMICS / IT'S ALL ABOUT MONEY / $1,000 / It has the smallest total dollar amount in circulation of any paper currency now issued:$2 bill
 BUSINESS & ECONOMICS / LET'S GET ECONOMICAL / $400 / Economists can define a recession as a period when unemployment rises & the GDP, which stands for this, declines:gross domestic product
-BUSINESS & ECONOMICS / LET'S GET ECONOMICAL / $800 / From the Arabic for "to make known", it's a tax nations impose to restrict trade on imports & exports:a tariff
+BUSINESS & ECONOMICS / LET'S GET ECONOMICAL / $800 / From the Arabic for "to make known", it's a tax nations impose to restrict trade on imports & exports:a tariff|tariff
 BUSINESS & ECONOMICS / LET'S GET ECONOMICAL / $1,200 / Born in Scotland in 1723, this economist concluded that people always act in their own best interests:Adam Smith
 BUSINESS & ECONOMICS / LET'S GET ECONOMICAL / $2,200 / In this 1867 work Karl Marx declared that free enterprise would lead to severe depressions:Das Kapital
 BUSINESS & ECONOMICS / LET'S GET ECONOMICAL / $2,000 / In 1976 this author of "A Monetary History of the United States, 1867-1960" won the Nobel Prize for Economics:Milton Friedman
@@ -670,7 +670,7 @@ BUSINESS & ECONOMICS / "TIVITY" & COMPANY / $400 / The quality of generating new
 BUSINESS & ECONOMICS / "TIVITY" & COMPANY / $600 / Amount of output per hour of work:productivity
 BUSINESS & ECONOMICS / "TIVITY" & COMPANY / $800 / Birth, particularly of Jesus:nativity
 BUSINESS & ECONOMICS / "TIVITY" & COMPANY / $1,000 / In 1987 this was combined with A.D.D. to create a diagnosis that's now applied to as many as 7% of U.S. schoolkids:hyperactivity
-BUSINESS & ECONOMICS / IT'S ONLY MONEY / $400 / Banks get new money from 2 Treasury bureaus— Engraving & Printing for bills, & this one for coins:the U.S. Mint
+BUSINESS & ECONOMICS / IT'S ONLY MONEY / $400 / Banks get new money from 2 Treasury bureaus— Engraving & Printing for bills, & this one for coins:the U.S. Mint|U.S. Mint
 BUSINESS & ECONOMICS / IT'S ONLY MONEY / $800 / The first of these monetary units was issued in 1360 by King Jean II, right after his release from English captivity:francs
 BUSINESS & ECONOMICS / IT'S ONLY MONEY / $1,200 / Government taxing & spending are part of this "policy", from the Latin for "basket" or "treasury":fiscal
 BUSINESS & ECONOMICS / IT'S ONLY MONEY / $1,600 / In options trading, to sell is to "put" & to buy is to do this:call
@@ -690,8 +690,8 @@ BUSINESS & ECONOMICS / SMALL BUSINESS / $300 / Common term for a store owned & r
 BUSINESS & ECONOMICS / SMALL BUSINESS / $400 / Many companies stay open 24 hours & take credit cards to provide this money for the just-jailed:Bail bonds
 BUSINESS & ECONOMICS / SMALL BUSINESS / $500 / There's nothing gained by this type of "capitalist" if he doesn't finance a start-up company:Venture capitalist
 BUSINESS & ECONOMICS / THE NEW YORK STOCK EXCHANGE / $400 / (<a href="http—//www.j-archive.com/media/2004-11-01_DJ_21.jpg" target="_blank">Hi, I'm Maria Bartiromo.</a>) Heard every day to end trading, it's also the title of an afternoon show I host on CNBC:closing bell
-BUSINESS & ECONOMICS / THE NEW YORK STOCK EXCHANGE / $800 / This piece of trading floor technology arrived in 1867 but is now a bit out of date:the ticker
-BUSINESS & ECONOMICS / THE NEW YORK STOCK EXCHANGE / $1,200 / (<a href="http—//www.j-archive.com/media/2004-11-01_DJ_23.jpg" target="_blank">Maria Bartiromo reads the clue.</a>) The first specific security the NYSE recommended buying was these, a symbol of "freedom", during World War I:(Liberty) war bonds
+BUSINESS & ECONOMICS / THE NEW YORK STOCK EXCHANGE / $800 / This piece of trading floor technology arrived in 1867 but is now a bit out of date:the ticker|ticker
+BUSINESS & ECONOMICS / THE NEW YORK STOCK EXCHANGE / $1,200 / (<a href="http—//www.j-archive.com/media/2004-11-01_DJ_23.jpg" target="_blank">Maria Bartiromo reads the clue.</a>) The first specific security the NYSE recommended buying was these, a symbol of "freedom", during World War I:(Liberty) war bonds|war bonds|Liberty war bonds
 BUSINESS & ECONOMICS / THE NEW YORK STOCK EXCHANGE / $1,600 / This company, symbol XOM, makes up about 20% of the weight of the NYSE energy stock index:ExxonMobil
 BUSINESS & ECONOMICS / THE NEW YORK STOCK EXCHANGE / $2,000 / (<a href="http—//www.j-archive.com/media/2004-11-01_DJ_26.jpg" target="_blank">Maria Bartiromo reads the clue.</a>) One standard for NYSE listing includes this, market cap to us pros, of a least half a billion dollars:market capitalization
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / VALUE N/A / The oldest U.S. food trademark still in use, a red devil, was granted to this company in 1870:Underwood
@@ -701,21 +701,21 @@ BUSINESS & ECONOMICS / STOCK SYMBOL-IC / $800 / BID is the winning symbol for th
 BUSINESS & ECONOMICS / STOCK SYMBOL-IC / $1,200 / CAKE is the delicious symbol for this restaurant chain, but there's a 45-minute wait to buy a share:Cheesecake Factory
 BUSINESS & ECONOMICS / STOCK SYMBOL-IC / $1,600 / PZZA is the symbol that made a lot of dough for John Schnatter & this company:Papa John's Pizza
 BUSINESS & ECONOMICS / STOCK SYMBOL-IC / $2,000 / LVB are the initials of Beethoven & the symbol for this company that sells a Ludwig-loving instrument:Steinway
-BUSINESS & ECONOMICS / THREE'S COMPANY / $400 / As of 2002, 1 of the 3 presidents who lived to the age of 90:(1 of 3) John Adams, Ronald Reagan or Herbert Hoover
+BUSINESS & ECONOMICS / THREE'S COMPANY / $400 / As of 2002, 1 of the 3 presidents who lived to the age of 90:(1 of 3) John Adams, Ronald Reagan or Herbert Hoover|John Adams, Ronald Reagan or Herbert Hoover|1 of 3 John Adams, Ronald Reagan or Herbert Hoover
 BUSINESS & ECONOMICS / THREE'S COMPANY / $1,000 / This word for fun little facts comes from the Latin for "The place where 3 roads meet":trivia
-BUSINESS & ECONOMICS / THREE'S COMPANY / $1,200 / The principal action of this 1844 novel involves the return of 12 diamond pendants to the queen of France:The Three Musketeers
+BUSINESS & ECONOMICS / THREE'S COMPANY / $1,200 / The principal action of this 1844 novel involves the return of 12 diamond pendants to the queen of France:The Three Musketeers|Three Musketeers
 BUSINESS & ECONOMICS / THREE'S COMPANY / $1,600 / The name of this Japanese company that produces Eclipses translates into English as "Three Diamonds":Mitsubishi
 BUSINESS & ECONOMICS / THREE'S COMPANY / $2,000 / This 3-cornered hat was introduced to men's fashion around 1690:tricorn
-BUSINESS & ECONOMICS / MONEY / $100 / The name of this monetary unit of the Netherlands is from the Dutch for golden:the guilder
+BUSINESS & ECONOMICS / MONEY / $100 / The name of this monetary unit of the Netherlands is from the Dutch for golden:the guilder|guilder
 BUSINESS & ECONOMICS / MONEY / $200 / No. of groschen in an Austrian shilling or no. of centime in a French franc:100
 BUSINESS & ECONOMICS / MONEY / $300 / Canada has issued a series of ten sterling coins marking this 1988 event in Calgary:Winter Olympic Games
-BUSINESS & ECONOMICS / MONEY / $400 / You'd use bills in this monetary unit to buy a tuba in Cuba or magazines in the Philippines:the peso
-BUSINESS & ECONOMICS / MONEY / $500 / It's the monetary unit of Greenland:the krona
+BUSINESS & ECONOMICS / MONEY / $400 / You'd use bills in this monetary unit to buy a tuba in Cuba or magazines in the Philippines:the peso|peso
+BUSINESS & ECONOMICS / MONEY / $500 / It's the monetary unit of Greenland:the krona|krona
 BUSINESS & ECONOMICS / YOU'VE GONE BANKRUPT / $200 / In June 2009 this car co. organized by William Durant in 1908 filed for bankruptcy; it emerged from Chapter 11 in July:General Motors
-BUSINESS & ECONOMICS / YOU'VE GONE BANKRUPT / $400 / A French company went bankrupt in 1889 after digging out 76 million cubic yards of earth to make this waterway:the Panama Canal
+BUSINESS & ECONOMICS / YOU'VE GONE BANKRUPT / $400 / A French company went bankrupt in 1889 after digging out 76 million cubic yards of earth to make this waterway:the Panama Canal|Panama Canal
 BUSINESS & ECONOMICS / YOU'VE GONE BANKRUPT / $600 / The 1836 bankruptcy of the dad of this "Peer Gynt" author disgraced the family:Ibsen
 BUSINESS & ECONOMICS / YOU'VE GONE BANKRUPT / $800 / Last name of the brothers whose "Steamer" company lost steam with the popularity of gas cars & went bankrupt in 1924:Stanley
-BUSINESS & ECONOMICS / YOU'VE GONE BANKRUPT / $1,000 / This "Moll Flanders" author started a business career but went bankrupt & turned to writing:(Daniel) Defoe
+BUSINESS & ECONOMICS / YOU'VE GONE BANKRUPT / $1,000 / This "Moll Flanders" author started a business career but went bankrupt & turned to writing:(Daniel) Defoe|Defoe|Daniel Defoe
 BUSINESS & ECONOMICS / CORPORATE SPONSORSHIP / $400 / In 1997 this television network's president called Exxon Mobil "our corporate Medici":PBS
 BUSINESS & ECONOMICS / CORPORATE SPONSORSHIP / $800 / Putting its name on Columbus' arena, this company insured that Ohioans would know it's "on your side":Nationwide
 BUSINESS & ECONOMICS / CORPORATE SPONSORSHIP / $1,200 / It has sponsored sports since 1927 when Mercedes Gleitze swam the Channel with its Oyster model on her wrist:Rolex
@@ -743,14 +743,14 @@ BUSINESS & ECONOMICS / NAME THE PARENT COMPANY / $1,200 / Scotch tape:3M
 BUSINESS & ECONOMICS / NAME THE PARENT COMPANY / $1,600 / Dutch Boy paints:Sherwin-Williams
 BUSINESS & ECONOMICS / NAME THE PARENT COMPANY / $2,000 / Hi-C & Minute Maid juices:Coca-Cola
 BUSINESS & ECONOMICS / ON THE MONEY / $200 / The current $2 bill features him on the front:Jefferson
-BUSINESS & ECONOMICS / ON THE MONEY / $400 / This building had to appear on a note--it's on the back of the $10 bill:the U.S. Treasury
-BUSINESS & ECONOMICS / ON THE MONEY / $600 / This man with a strong military background gazes out from the front of the $50 bill:(Ulysses) Grant
+BUSINESS & ECONOMICS / ON THE MONEY / $400 / This building had to appear on a note--it's on the back of the $10 bill:the U.S. Treasury|U.S. Treasury
+BUSINESS & ECONOMICS / ON THE MONEY / $600 / This man with a strong military background gazes out from the front of the $50 bill:(Ulysses) Grant|Grant|Ulysses Grant
 BUSINESS & ECONOMICS / ON THE MONEY / $2,600 / This Pennsylvania building graces the reverse of the $100 bill:Independence Hall
 BUSINESS & ECONOMICS / ON THE MONEY / $1,000 / The back of the $1 bill has the Latin phrases Annuit coeptis & Novus ordo seclorum, both from this Roman epic poet:Virgil
 BUSINESS & ECONOMICS / IT'S STRICTLY BUSINESS / $200 / Brands owned by this soup company include Prego sauces & V8 beverages:Campbell's
 BUSINESS & ECONOMICS / IT'S STRICTLY BUSINESS / $400 / This suntan cream's nat'l ads began in 1953 & featured a little girl & the slogan "Don't be a paleface":Coppertone
 BUSINESS & ECONOMICS / IT'S STRICTLY BUSINESS / $600 / Dean Witter & Sears introduced this credit card in 1986 & consumers have been "finding" things to charge ever since:Discover
-BUSINESS & ECONOMICS / IT'S STRICTLY BUSINESS / $800 / This stock exchange is known as "the Curb" because it once conducted business on the street:the American Stock Exchange
+BUSINESS & ECONOMICS / IT'S STRICTLY BUSINESS / $800 / This stock exchange is known as "the Curb" because it once conducted business on the street:the American Stock Exchange|American Stock Exchange
 BUSINESS & ECONOMICS / IT'S STRICTLY BUSINESS / $1,000 / This insurance company used an umbrella in its ads as early as 1870 & for more than 125 years after:Traveler's
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $100 / This Pittsburgh-based food entrepreneur was once known as the "Pickle King":H.J. Heinz
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / This company gets its name from the snappy carbonated apple juice it introduced in 1978:Snapple
@@ -764,9 +764,9 @@ BUSINESS & ECONOMICS / BUSINESS MEN / $300 / It shouldn't take you overnight to 
 BUSINESS & ECONOMICS / BUSINESS MEN / $400 / With a yardstick & a piece of plywood, Edwin Shoemaker felt inclined to design this recliner in 1928:La-Z-Boy
 BUSINESS & ECONOMICS / BUSINESS MEN / $500 / This inventor of vulcanization was sent to debtor's prison; maybe for bouncing checks?:Charles Goodyear
 BUSINESS & ECONOMICS / SHOW BUSINESS FAMILIES / VALUE N/A / The car company that sponsored the radio show for which his father worked inspired the middle name of this filmmaker:Francis Ford Coppola
-BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $200 / Ulysses S. Grant appears on this U.S. bill:the $50
-BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $400 / In 1970 this Japanese currency was at 360 to the dollar; today it's under 100:the yen
-BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $600 / Seen <a href="http—//www.j-archive.com/media/2011-10-10_J_05.jpg" target="_blank">here</a> is one of these currency units from a country that's in the zone:the euro
+BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $200 / Ulysses S. Grant appears on this U.S. bill:the $50|$50
+BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $400 / In 1970 this Japanese currency was at 360 to the dollar; today it's under 100:the yen|yen
+BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $600 / Seen <a href="http—//www.j-archive.com/media/2011-10-10_J_05.jpg" target="_blank">here</a> is one of these currency units from a country that's in the zone:the euro|euro
 BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $2,400 / Released by the U.S. Mint in January 1999, the first quarter honoring a state honored this one:Delaware
 BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $1,000 / The 50,000-rial note of this Middle East country is seen <a href="http—//www.j-archive.com/media/2011-10-10_J_14.jpg" target="_blank">here</a>:Iran
 BUSINESS & ECONOMICS / STOCK SYMBOLS / $200 / Oreos, Jell-O & Planters peanuts are treats from this company, KFT:Kraft
@@ -776,7 +776,7 @@ BUSINESS & ECONOMICS / STOCK SYMBOLS / $800 / Can you hear me now? VZ is this co
 BUSINESS & ECONOMICS / STOCK SYMBOLS / $1,000 / This energy company, XOM, gives me gas:Exxon Mobil
 BUSINESS & ECONOMICS / "BUR" BANK / $400 / On its southwest this nation borders the Bay of Bengal:Burma
 BUSINESS & ECONOMICS / "BUR" BANK / $800 / A plain-woven fabric of jute or hemp:burlap
-BUSINESS & ECONOMICS / "BUR" BANK / $1,200 / In this ordinal type of injury, only the epidermis is affected:a first-degree burn
+BUSINESS & ECONOMICS / "BUR" BANK / $1,200 / In this ordinal type of injury, only the epidermis is affected:a first-degree burn|first-degree burn
 BUSINESS & ECONOMICS / "BUR" BANK / $2,000 / This adventure author penned "Beyond The Farthest Star":Edgar Rice Burroughs
 BUSINESS & ECONOMICS / "BUR" BANK / $2,000 / He surrendered at Saratoga on October 17, 1777:John Burgoyne
 BUSINESS & ECONOMICS / THE BUSINESS WORLD / $200 / A merchant's return on sales is also referred to as this margin:Profit margin
@@ -794,11 +794,11 @@ BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / In 1957 the Leo Burnett adve
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $600 / It precedes "XM" in the name of an entertainment company--ooh, I love this song! Turn it up!:Sirius
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $800 / In 1926 a "beater bar" was added to this company's product; it tapped the carpet to loosen ground-in dirt:Hoover
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $2,400 / In 1907 9-year-old Michael Brady posed for this company's symbol wearing overalls, a cap & wooden shoes:Dutch Boy Paints
-BUSINESS & ECONOMICS / MONEY FOR NOTHING / $200 / This compound noun can refer to a leaflet given at a lecture or to food given to a hobo:a handout
+BUSINESS & ECONOMICS / MONEY FOR NOTHING / $200 / This compound noun can refer to a leaflet given at a lecture or to food given to a hobo:a handout|handout
 BUSINESS & ECONOMICS / MONEY FOR NOTHING / $400 / It's an 8-letter synonym for "insolvent":bankrupt
 BUSINESS & ECONOMICS / MONEY FOR NOTHING / $600 / Unexpected cash from the bossman; NBA teams can go "into" it once their foe has committed too many fouls:bonus
 BUSINESS & ECONOMICS / MONEY FOR NOTHING / $800 / Not someone who is enamored of U2's frontman, this Latin term is for something done for free for the public good:pro bono
-BUSINESS & ECONOMICS / MONEY FOR NOTHING / $1,000 / From the Latin for "support", they're government grants given to industry; billions have gone to U.S. farmers:a subsidy
+BUSINESS & ECONOMICS / MONEY FOR NOTHING / $1,000 / From the Latin for "support", they're government grants given to industry; billions have gone to U.S. farmers:a subsidy|subsidy
 BUSINESS & ECONOMICS / BUSINESS PEOPLE / $200 / Jill Barad, this company's president, has posed with Barbie in ads for Forbes magazine:Mattel
 BUSINESS & ECONOMICS / BUSINESS PEOPLE / $400 / Ian Schrager & Steve Rubell established this NYC club, the most famous of the disco era:Studio 54
 BUSINESS & ECONOMICS / BUSINESS PEOPLE / $2,800 / Ingevar Kamprad, a Swedish farmer's son, founded & put his initials in the name of this furniture store:IKEA
@@ -812,21 +812,21 @@ BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $800 / The first Japanese auto comp
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $1,000 / A color version of this toy was introduced in 1993 & it didn't use a stylus & aluminum powder:Etch A Sketch
 BUSINESS & ECONOMICS / BRAND NAMES / $200 / This brand of petroleum jelly was discovered as a byproduct in the 19th century:Vaseline
 BUSINESS & ECONOMICS / BRAND NAMES / $400 / In the 1950s Victor Mills used his grandkids as test subjects when he created this brand of disposable diapers:Pampers
-BUSINESS & ECONOMICS / BRAND NAMES / $600 / This shoe brand is named after a swift African gazelle:a reebok
+BUSINESS & ECONOMICS / BRAND NAMES / $600 / This shoe brand is named after a swift African gazelle:a reebok|reebok
 BUSINESS & ECONOMICS / BRAND NAMES / $800 / It's "the pfabulous pfaucet with the pfunny name":Price Pfister
 BUSINESS & ECONOMICS / BRAND NAMES / $1,000 / The Oyster has been a basic model of this Swiss watchmaker since the 1920s:Rolex
-BUSINESS & ECONOMICS / MONEY / $100 / All deposit-taking institutions in the UK must be recognized or licensed by this bank:the Bank of England
-BUSINESS & ECONOMICS / MONEY / $200 / In Burkina Faso, Mali, the Central African Republic & Switzerland, the monetary unit is called this:the franc
+BUSINESS & ECONOMICS / MONEY / $100 / All deposit-taking institutions in the UK must be recognized or licensed by this bank:the Bank of England|Bank of England
+BUSINESS & ECONOMICS / MONEY / $200 / In Burkina Faso, Mali, the Central African Republic & Switzerland, the monetary unit is called this:the franc|franc
 BUSINESS & ECONOMICS / MONEY / $300 / The current U.S. penny is made of this metal coated with copper:zinc
 BUSINESS & ECONOMICS / MONEY / $400 / Our dollar consists of 100 cents, while the Russian ruble consists of 100 of these:kopecks
-BUSINESS & ECONOMICS / MONEY / $500 / Historic act pictured on the obverse of the $2 bill:the signing of the Declaration of Independence
+BUSINESS & ECONOMICS / MONEY / $500 / Historic act pictured on the obverse of the $2 bill:the signing of the Declaration of Independence|signing of the Declaration of Independence
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / In Forbes magazine's 2007 list of billionaires, this Omahan was again ranked No. 2, behind Bill Gates:Warren Buffett
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / In 1990 United Brands changed its name to this to take advantage of its name recognition as a banana producer:Chiquita
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $600 / Legend has it that the design of this company's Monsieur Bibendum logo was inspired by a pile of rubber tires:Michelin
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $800 / Her red spoon logo was introduced in 1954 & now appears on more than 200 products:Betty Crocker
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $1,000 / In 1978 he was fired as the president of Ford, only to become the new president of Chrysler:Lee Iacocca
 BUSINESS & ECONOMICS / THE STOCK EXCHANGE / VALUE N/A / With over 20,000 stores worldwide, it began trading on the NYSE in July 2000 under the symbol SE:7-Eleven
-BUSINESS & ECONOMICS / ECONOMICS / $400 / In February 2002 this Argentine currency began floating, a sign the economy was sinking:the peso
+BUSINESS & ECONOMICS / ECONOMICS / $400 / In February 2002 this Argentine currency began floating, a sign the economy was sinking:the peso|peso
 BUSINESS & ECONOMICS / ECONOMICS / $800 / Personal income minus taxes is DPI, this type of personal income:disposable
 BUSINESS & ECONOMICS / ECONOMICS / $1,200 / Iain Macleod coined this term for a distressing situation of a stagnant economy yet with rising prices:stagflation
 BUSINESS & ECONOMICS / ECONOMICS / $1,600 / Failure to minimize costs is called "X-inefficiency" & is often caused by lack of this, as in a monopoly:competition
@@ -846,7 +846,7 @@ BUSINESS & ECONOMICS / OLD BUSINESS / $400 / In 1911 the Supreme Court ordered t
 BUSINESS & ECONOMICS / OLD BUSINESS / $600 / In 1916 Charlie Soderstrom joined this company & picked the brown for its trucks:UPS (United Parcel Service)
 BUSINESS & ECONOMICS / OLD BUSINESS / $1,100 / In 1922 George Mecherle founded this insurance company for those in agriculture:State Farm
 BUSINESS & ECONOMICS / OLD BUSINESS / $1,000 / You can be sure it was this man who paid Nikola Tesla a cool million for his AC patents:George Westinghouse
-BUSINESS & ECONOMICS / MAKING MONEY / $400 / (<a href="http—//www.j-archive.com/media/2008-10-09_DJ_11.jpg" target="_blank">Jimmy of the Clue Crew reads as he and Sarah hold an oversized bill at the Bureau of Engraving and Printing in Washington, D.C.</a>) One of the last things printed is the <a href="http—//www.j-archive.com/media/2008-10-09_DJ_11a.jpg" target="_blank">seal</a> of this department as it was first used under the Articles of Confederation--the seal is older than the federal government:the Treasury Department
+BUSINESS & ECONOMICS / MAKING MONEY / $400 / (<a href="http—//www.j-archive.com/media/2008-10-09_DJ_11.jpg" target="_blank">Jimmy of the Clue Crew reads as he and Sarah hold an oversized bill at the Bureau of Engraving and Printing in Washington, D.C.</a>) One of the last things printed is the <a href="http—//www.j-archive.com/media/2008-10-09_DJ_11a.jpg" target="_blank">seal</a> of this department as it was first used under the Articles of Confederation--the seal is older than the federal government:the Treasury Department|Treasury Department
 BUSINESS & ECONOMICS / MAKING MONEY / $800 / (<a href="http—//www.j-archive.com/media/2008-10-09_DJ_12.wmv">Sarah of the Clue Crew reads from a printing press at the Bureau of Engraving and Printing in Washington, D.C.</a>) The color of the first ink used in printing $1 bills & the part of the <a href="http—//www.j-archive.com/media/2008-10-09_DJ_12.jpg" target="_blank">sheet</a> it goes on gives us this word that dates from 1862:greenback
 BUSINESS & ECONOMICS / MAKING MONEY / $1,200 / (<a href="http—//www.j-archive.com/media/2008-10-09_DJ_13.jpg" target="_blank">Sarah of the Clue Crew reads from the Bureau of Engraving and Printing in Washington, D.C.</a>) To foil counterfeiters, <a href="http—//www.j-archive.com/media/2008-10-09_DJ_13a.jpg" target="_blank">these</a> security <a href="http—//www.j-archive.com/media/2008-10-09_DJ_13b.jpg" target="_blank">features</a> are visible in the light and on either side of bills, because they're part of the paper rather than printed:watermarks
 BUSINESS & ECONOMICS / MAKING MONEY / $1,600 / (<a href="http—//www.j-archive.com/media/2008-10-09_DJ_14.jpg" target="_blank">Sarah of the Clue Crew shows a press at the Bureau of Engraving and Printing in Washington, D.C.</a>) The Bureau of Engraving and Printing uses this indirect printing technique, but not like the corner print shop— its 72-ton <a href="http—//www.j-archive.com/media/2008-10-09_DJ_14a.jpg" target="_blank">presses</a> run 10,000 sheets per hour:offset
@@ -859,7 +859,7 @@ BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $1,000 / In April of 1995 this beve
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / This food company is named for a coffee blend made for a Monterey, Ca. hotel; it means "of the mountain" in Spanish:Del Monte
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / In 1963 Charles Tandy bought this nearly bankrupt electronics parts supplier & made it into a top retail chain:RadioShack
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $600 / This credit card company publishes travel & leisure & is the world's largest issuer of traveler's checks:American Express
-BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $800 / Big Brother could tell you this term for a corporation that controls another company, like AMR does for American Airlines:a parent (or holding) company
+BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $800 / Big Brother could tell you this term for a corporation that controls another company, like AMR does for American Airlines:a parent (or holding) company|parent (or holding) company
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $1,000 / This company began selling apple butter in 1900; it had to be good--a full line of jams & jellies followed:Smucker's
 BUSINESS & ECONOMICS / BRAND NAMES / VALUE N/A / A 1909 suit said this product must contain enough of the actual bean & leaf in order to claim its distinctive name:Coca-Cola
 BUSINESS & ECONOMICS / MONEY / $100 / The common U.S. coin that's named for the metal it contains:Nickel
@@ -878,11 +878,11 @@ BUSINESS & ECONOMICS / WE MAKE MONEY THE OLD-FASHIONED WAY / $1,200 / "Dude, you
 BUSINESS & ECONOMICS / WE MAKE MONEY THE OLD-FASHIONED WAY / $1,600 / This Conn. co. was No. 130 on the 2003 Fortune 500; this Conn. co. was No. 130 on the 2003 Fortune 500:Xerox
 BUSINESS & ECONOMICS / WE MAKE MONEY THE OLD-FASHIONED WAY / $2,000 / In 2003 this "Maine hunting shoe" company took more than 56,000 orders at its website in a single day:L.L. Bean
 BUSINESS & ECONOMICS / THERE'S NO BUSINESS LIKE BUSINESS BUSINESS / $200 / On its first night of continuous operation in 1973, this co. delivered 186 packages to 25 cities overnight using 14 jets:FedEx
-BUSINESS & ECONOMICS / THERE'S NO BUSINESS LIKE BUSINESS BUSINESS / $400 / The first Blockbuster Video store opened during this decade in Dallas, Texas:the '80s
+BUSINESS & ECONOMICS / THERE'S NO BUSINESS LIKE BUSINESS BUSINESS / $400 / The first Blockbuster Video store opened during this decade in Dallas, Texas:the '80s|'80s
 BUSINESS & ECONOMICS / THERE'S NO BUSINESS LIKE BUSINESS BUSINESS / $600 / Founded in Seattle's Pike Place Market, this company perks up about 33 million customers a week:Starbucks
 BUSINESS & ECONOMICS / THERE'S NO BUSINESS LIKE BUSINESS BUSINESS / $800 / Though Phil Knight didn't love the Swoosh logo, he hoped it would grow on him after paying $35 for it for this company:Nike
 BUSINESS & ECONOMICS / THERE'S NO BUSINESS LIKE BUSINESS BUSINESS / $1,000 / In 1963 the Tandy Corporation bought this company; in 1977 it marketed the TRS-80 personal computer:Radio Shack
-BUSINESS & ECONOMICS / BANKING / $400 / The largest of these savings institutions for people with a common bond is for U.S. Navy & Marine personnel:a credit union
+BUSINESS & ECONOMICS / BANKING / $400 / The largest of these savings institutions for people with a common bond is for U.S. Navy & Marine personnel:a credit union|credit union
 BUSINESS & ECONOMICS / BANKING / $800 / An account that goes to a designated person on the depositor's death is said to be "in" this for that person:trust
 BUSINESS & ECONOMICS / U.S. MONEY / $200 / This present U.S. coin has a torch on its reverse:Dime
 BUSINESS & ECONOMICS / U.S. MONEY / $400 / All U.S. dollar coins issued since 1794, except one, featured this animal:Eagle
@@ -894,21 +894,21 @@ BUSINESS & ECONOMICS / BUSINESS BIGGIES / $400 / Though it's named for a big sta
 BUSINESS & ECONOMICS / BUSINESS BIGGIES / $600 / (Kelly of the Clue Crew gives the clue from Microsoft's headquarters.) After Microsoft moved to Bellevue, Washington, this company asked them to write the operating system for their new PC; MS-DOS would soon become an industry standard:IBM
 BUSINESS & ECONOMICS / BUSINESS BIGGIES / $800 / This cell phone company made the radio that relayed the first words from the moon:Motorola
 BUSINESS & ECONOMICS / BUSINESS BIGGIES / $1,000 / A statue of the god Mercury inspired the <a href="http—//www.j-archive.com/media/2010-09-29_J_15.jpg" target="_blank">logo</a> of this tire company:Goodyear
-BUSINESS & ECONOMICS / MONEY MATTERS / $200 / Savings account deposits & withdrawals are recorded in this type of booklet:a passbook
-BUSINESS & ECONOMICS / MONEY MATTERS / $400 / Budget deficits cause this, the money owed by the U.S. government, to rise:the national debt
-BUSINESS & ECONOMICS / MONEY MATTERS / $600 / The International Bank for Reconstruction & Development is popularly called this:the World Bank
-BUSINESS & ECONOMICS / MONEY MATTERS / $800 / The Chicago Board of Trade is an example of this type of market where raw materials are traded:a commodity exchange
-BUSINESS & ECONOMICS / MONEY MATTERS / $1,000 / The "zero-coupon" type of this financial instrument pays nothing until maturity:a bond
+BUSINESS & ECONOMICS / MONEY MATTERS / $200 / Savings account deposits & withdrawals are recorded in this type of booklet:a passbook|passbook
+BUSINESS & ECONOMICS / MONEY MATTERS / $400 / Budget deficits cause this, the money owed by the U.S. government, to rise:the national debt|national debt
+BUSINESS & ECONOMICS / MONEY MATTERS / $600 / The International Bank for Reconstruction & Development is popularly called this:the World Bank|World Bank
+BUSINESS & ECONOMICS / MONEY MATTERS / $800 / The Chicago Board of Trade is an example of this type of market where raw materials are traded:a commodity exchange|commodity exchange
+BUSINESS & ECONOMICS / MONEY MATTERS / $1,000 / The "zero-coupon" type of this financial instrument pays nothing until maturity:a bond|bond
 BUSINESS & ECONOMICS / CORPORATE / $200 / The Southland Corporation might say "Oh, thank heaven" for this chain of 30,000 convenience stores:11-Jul
 BUSINESS & ECONOMICS / CORPORATE / $400 / In 1999 this shoe company named the largest building at its corporate headquarters after soccer great Mia Hamm:Nike
 BUSINESS & ECONOMICS / CORPORATE / $100 / This car-repair chain founded in 1956 shares its name with a king of ancient Phrygia:Midas
 BUSINESS & ECONOMICS / CORPORATE / $800 / Henry Ford called minority stockholders in his corporation these, like the ones that cause dysentery & malaria:parasites
 BUSINESS & ECONOMICS / CORPORATE / $1,000 / The discovery of oil in 1879 at Pico Canyon near Los Angeles was the start of what's now this petroleum corporation, stock symbol CVX:Chevron
-BUSINESS & ECONOMICS / FOLLOW THE MONEY / $400 / Barbados, Belize & Brunei all use a currency called this:the dollar
-BUSINESS & ECONOMICS / FOLLOW THE MONEY / $800 / (<a href="http—//www.j-archive.com/media/2008-07-02_DJ_19.jpg" target="_blank">Kelly of the Clue Crew shows us the money from Kyoto, Japan.</a>) The name of this Japanese currency means "round" because of the new round coins that replaced oval and other-shaped ones in the 1870s:the yen
-BUSINESS & ECONOMICS / FOLLOW THE MONEY / $1,200 / Turkey still uses a currency called this, though Italy no longer does:the lira
+BUSINESS & ECONOMICS / FOLLOW THE MONEY / $400 / Barbados, Belize & Brunei all use a currency called this:the dollar|dollar
+BUSINESS & ECONOMICS / FOLLOW THE MONEY / $800 / (<a href="http—//www.j-archive.com/media/2008-07-02_DJ_19.jpg" target="_blank">Kelly of the Clue Crew shows us the money from Kyoto, Japan.</a>) The name of this Japanese currency means "round" because of the new round coins that replaced oval and other-shaped ones in the 1870s:the yen|yen
+BUSINESS & ECONOMICS / FOLLOW THE MONEY / $1,200 / Turkey still uses a currency called this, though Italy no longer does:the lira|lira
 BUSINESS & ECONOMICS / FOLLOW THE MONEY / $1,600 / Nepal, Bhutan, India & this island nation off India all use the rupee as their currency:Sri Lanka
-BUSINESS & ECONOMICS / FOLLOW THE MONEY / $2,000 / Guatemala's national currency is named after this colorful bird, seen <a href="http—//www.j-archive.com/media/2008-07-02_DJ_22.jpg" target="_blank">here</a>:the quetzal
+BUSINESS & ECONOMICS / FOLLOW THE MONEY / $2,000 / Guatemala's national currency is named after this colorful bird, seen <a href="http—//www.j-archive.com/media/2008-07-02_DJ_22.jpg" target="_blank">here</a>:the quetzal|quetzal
 BUSINESS & ECONOMICS / GETTING DOWN TO BUSINESS / $200 / In 2001 this aerospace giant grew sleepless in Seattle & decided to move its headquarters to Chicago:Boeing
 BUSINESS & ECONOMICS / GETTING DOWN TO BUSINESS / $400 / It's the auto parts chain whose logo is seen here:Pep Boys
 BUSINESS & ECONOMICS / GETTING DOWN TO BUSINESS / $600 / He's CEO of both Apple Computer & Pixar Animation Studios:Steve Jobs
@@ -923,11 +923,11 @@ BUSINESS & ECONOMICS / ECONOMIC TERMS / $800 / It's the study of large-scale or 
 BUSINESS & ECONOMICS / STOCK ANSWERS / $200 / In October 1999 Fortune Magazine reported that this auction website's stock value had soared to $18 billion:eBay
 BUSINESS & ECONOMICS / STOCK ANSWERS / $400 / The Hang Seng Index is a measure of this city's stock exchange:Hong Kong
 BUSINESS & ECONOMICS / STOCK ANSWERS / $600 / BGG is the stock symbol of this big name in small gas engines:Briggs & Stratton
-BUSINESS & ECONOMICS / STOCK ANSWERS / $800 / 2-word term for an automatic trading halt during selling frenzies, or for an electrical safety device:a circuit breaker
+BUSINESS & ECONOMICS / STOCK ANSWERS / $800 / 2-word term for an automatic trading halt during selling frenzies, or for an electrical safety device:a circuit breaker|circuit breaker
 BUSINESS & ECONOMICS / STOCK ANSWERS / $1,000 / In 1958 this "I Love Lucy" production company went public & its stock rose from $10 to $29 a share:Desilu
 BUSINESS & ECONOMICS / ON THE MONEY / VALUE N/A / Of the 7 men pictured on the front of currently printed U.S. currency, the 3 who never lived in the White House:Benjamin Franklin, Alexander Hamilton & George Washington
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / VALUE N/A / 1 of the top 10 companies that operated food services in 1964, in 1994 its lunch counters ranked No. 264:Woolworth's
-BUSINESS & ECONOMICS / TECH COMPANIES? / $200 / Proverbially, one of these "a day" keeps the M.D. from your presence:an apple
+BUSINESS & ECONOMICS / TECH COMPANIES? / $200 / Proverbially, one of these "a day" keeps the M.D. from your presence:an apple|apple
 BUSINESS & ECONOMICS / TECH COMPANIES? / $400 / This female warrior of myth mainly dealt with men for 1 reason--procreation; use the singular, please:Amazon
 BUSINESS & ECONOMICS / TECH COMPANIES? / $600 / An ancient Greek wanting to know Zeus' will might consult this in a grove of oak trees in Dodona:oracle
 BUSINESS & ECONOMICS / TECH COMPANIES? / $800 / It precedes arch in St. Louis:gateway
@@ -943,9 +943,9 @@ BUSINESS & ECONOMICS / BIG BUSINESS / $1,500 / A real shell company, Shell Petro
 BUSINESS & ECONOMICS / BIG BUSINESS / $2,000 / This former head of Time Warner quit as CEO of AOL Time Warner saying, "I want the poetry back in my life":Gerald Levin
 BUSINESS & ECONOMICS / OUT OF BUSINESS / $200 / This political magazine founded by JFK Jr. published its last issue in 2001:George
 BUSINESS & ECONOMICS / OUT OF BUSINESS / $400 / Its beloved sock puppet couldn't keep this dot-com from closing in 2000:Pets.com
-BUSINESS & ECONOMICS / OUT OF BUSINESS / $600 / On Aug. 31, 2000 this old-time "inn" on the Las Vegas Strip closed its doors after 50 years:The Desert Inn
+BUSINESS & ECONOMICS / OUT OF BUSINESS / $600 / On Aug. 31, 2000 this old-time "inn" on the Las Vegas Strip closed its doors after 50 years:The Desert Inn|Desert Inn
 BUSINESS & ECONOMICS / OUT OF BUSINESS / $800 / This long-defunct auto company, one of whose models is seen here, was available on eBay in 2000:Packard
-BUSINESS & ECONOMICS / OUT OF BUSINESS / $1,000 / In 2000 First Union Corp. said it would cash out this home equity lending "store":The Money Store
+BUSINESS & ECONOMICS / OUT OF BUSINESS / $1,000 / In 2000 First Union Corp. said it would cash out this home equity lending "store":The Money Store|Money Store
 BUSINESS & ECONOMICS / BRAND NAMES / $200 / This brand of petroleum jelly was selling a jar a minute in the U.S. by the 1880s, & it's still a favorite:Vaseline
 BUSINESS & ECONOMICS / BRAND NAMES / $400 / The company that sold Nikkor lenses in the 1930s started selling cameras under this brand in 1946:Nikon
 BUSINESS & ECONOMICS / BRAND NAMES / $600 / Adjective before "Dog" in a brand line from Purina:Mighty
@@ -955,11 +955,11 @@ BUSINESS & ECONOMICS / THE ECONOMY / $200 / This 31st U.S. state is often cited 
 BUSINESS & ECONOMICS / THE ECONOMY / $400 / In a 1776 work he wrote, "Consumption is the sole end and purpose of all production":Adam Smith
 BUSINESS & ECONOMICS / THE ECONOMY / $600 / Ludwig Erhard is called "The Father of the Economic Miracle" for fixing this country's economy after WWII:West Germany
 BUSINESS & ECONOMICS / THE ECONOMY / $800 / From the French for "allow to do", it's the doctorine of governmental non-interference in commerce:laissez-faire
-BUSINESS & ECONOMICS / THE ECONOMY / $1,000 / This organization, abbreviated IMF, was created in 1944 at the Bretton Woods Conference:the International Monetary Fund
+BUSINESS & ECONOMICS / THE ECONOMY / $1,000 / This organization, abbreviated IMF, was created in 1944 at the Bretton Woods Conference:the International Monetary Fund|International Monetary Fund
 BUSINESS & ECONOMICS / CORPORATE SYMBOLS / $400 / This legume wears a top hat & monocle & leans on a cane:Mr. Peanut
 BUSINESS & ECONOMICS / CORPORATE SYMBOLS / $800 / A female figure reminiscent of the Statue of Liberty has been this film company's corporate insignia since 1936:Columbia Pictures
 BUSINESS & ECONOMICS / CORPORATE SYMBOLS / $1,200 / This hamburger chain's logo, a red-haired pigtailed girl, was based on the real-life daughter of its founder:Wendy's
-BUSINESS & ECONOMICS / CORPORATE SYMBOLS / $1,600 / Appropriately, Snapper Lawn Mowers uses a cartoon version of this reptile as its symbol:a snapping turtle
+BUSINESS & ECONOMICS / CORPORATE SYMBOLS / $1,600 / Appropriately, Snapper Lawn Mowers uses a cartoon version of this reptile as its symbol:a snapping turtle|snapping turtle
 BUSINESS & ECONOMICS / THE AUTO INDUSTRY / $100 / In 1908 William Durant founded this company that included Oldsmobile & Buick:General Motors
 BUSINESS & ECONOMICS / THE AUTO INDUSTRY / $200 / Built by Carl Benz in 1885, the first internal combustion car had this many wheels:3
 BUSINESS & ECONOMICS / THE AUTO INDUSTRY / $300 / The first true example of this automobile was introduced in 1906 & called the Silver Ghost:Rolls-Royce
@@ -970,7 +970,7 @@ BUSINESS & ECONOMICS / A BUSINESS IS BORN / $800 / This food chain began in 1980
 BUSINESS & ECONOMICS / A BUSINESS IS BORN / $1,200 / The first drug-store in this chain began operating out of a Chicago hotel in 1901; in 2009 the 7,000th store opened:Walgreens
 BUSINESS & ECONOMICS / A BUSINESS IS BORN / $1,600 / In 1998, after renaming their Backrub search engine, Larry Page & Sergey Brin incorporated under this name:Google
 BUSINESS & ECONOMICS / SNOW BUSINESS LIKE SHOW BUSINESS / $200 / A newsman's stuck in a snowy Penn. town in this 1993 film. A newsman's stuck in a snowy Penn. town in this 1993 film:Groundhog Day
-BUSINESS & ECONOMICS / SNOW BUSINESS LIKE SHOW BUSINESS / $400 / Heeeeere's Johnny! Jack Nicholson has crazy fun in a snow maze in this 1980 thriller:The Shining
+BUSINESS & ECONOMICS / SNOW BUSINESS LIKE SHOW BUSINESS / $400 / Heeeeere's Johnny! Jack Nicholson has crazy fun in a snow maze in this 1980 thriller:The Shining|Shining
 BUSINESS & ECONOMICS / SNOW BUSINESS LIKE SHOW BUSINESS / $600 / A man runs through the snowy streets of Bedford Falls shouting, "Merry Christmas!" in this 1946 classic:It's a Wonderful Life
 BUSINESS & ECONOMICS / SNOW BUSINESS LIKE SHOW BUSINESS / $800 / <a href="http—//www.j-archive.com/media/2006-03-20_J_04.mp3">Oh dontcha know, Sheriff Marge Gunderson checks out a body in da snow in this 1996 film</a>:Fargo
 BUSINESS & ECONOMICS / SNOW BUSINESS LIKE SHOW BUSINESS / $1,000 / "Why can't they call me the adorable snowman or the agreeable snowman... I'm a nice guy" is said in this 2001 Pixar film:Monsters, Inc.
@@ -991,8 +991,8 @@ BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / In 1982 this aluminum foil c
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $600 / In 1962 this chain opened its first budget motel, a 52-unit complex in Santa Barbara, California:Motel 6
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $800 / Despite its name, this Wooster, Ohio housewares company makes most of its products from plastic:Rubbermaid
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $1,000 / In 1922 it introduced the Gyrofoam, the first washing machine to clean with water action:Maytag
-BUSINESS & ECONOMICS / RIGHT ON THE MONEY / $200 / The current $2 bill features Thomas Jefferson on the front & the signing of this document on the back:the Declaration of Independence
-BUSINESS & ECONOMICS / RIGHT ON THE MONEY / $400 / The <a href="http—//www.j-archive.com/media/2008-02-13_J_27.jpg" target="_blank">2004 silver dollar</a> honoring Thomas Edison was inscribed on the reverse side, "125th anniversary of" this invention:the light bulb
+BUSINESS & ECONOMICS / RIGHT ON THE MONEY / $200 / The current $2 bill features Thomas Jefferson on the front & the signing of this document on the back:the Declaration of Independence|Declaration of Independence
+BUSINESS & ECONOMICS / RIGHT ON THE MONEY / $400 / The <a href="http—//www.j-archive.com/media/2008-02-13_J_27.jpg" target="_blank">2004 silver dollar</a> honoring Thomas Edison was inscribed on the reverse side, "125th anniversary of" this invention:the light bulb|light bulb
 BUSINESS & ECONOMICS / RIGHT ON THE MONEY / $600 / The front of the $10 bill unveiled in 2005 features these 1st 3 words of the Preamble to the Constition:"We the People"
 BUSINESS & ECONOMICS / RIGHT ON THE MONEY / $800 / Federal Reserve notes bear the statement "This note is legal tender for all" these, "public and private":debts
 BUSINESS & ECONOMICS / RIGHT ON THE MONEY / $1,000 / Bills printed in 2008 bear the signatures of Anna Cabral, U.S. Treasurer, & Henry Paulson, this official:Secretary of the Treasury
@@ -1054,10 +1054,10 @@ BUSINESS & ECONOMICS / TAKING STOCK / $600 / If you enjoy squeezing its Charmin,
 BUSINESS & ECONOMICS / TAKING STOCK / $800 / Don't "DIS" this company, though shareholders did just that when 43% voted against its CEO at the '04 annual meeting:Disney
 BUSINESS & ECONOMICS / TAKING STOCK / $1,000 / IBM (stock symbol IBM) is short for this:International Business Machines
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / VALUE N/A / In 1903 Morris Michtom of New York began marketing these with presidential permission:Teddy Bears (named after Theodore Roosevelt)
-BUSINESS & ECONOMICS / ECONOMICS / $400 / It's the central bank of the United States:the Federal Reserve
+BUSINESS & ECONOMICS / ECONOMICS / $400 / It's the central bank of the United States:the Federal Reserve|Federal Reserve
 BUSINESS & ECONOMICS / ECONOMICS / $800 / For a security or a coin, the market this & face this may be different:value
-BUSINESS & ECONOMICS / ECONOMICS / $1,200 / The cost of a fixed market basket of goods & services purchased by a household is used to calculate this, the CPI:the consumer price index
-BUSINESS & ECONOMICS / ECONOMICS / $2,000 / This act says, "Every person who shall monopolize... trade or commerce... shall be deemed guilty of a felony":the Sherman Antitrust Act
+BUSINESS & ECONOMICS / ECONOMICS / $1,200 / The cost of a fixed market basket of goods & services purchased by a household is used to calculate this, the CPI:the consumer price index|consumer price index
+BUSINESS & ECONOMICS / ECONOMICS / $2,000 / This act says, "Every person who shall monopolize... trade or commerce... shall be deemed guilty of a felony":the Sherman Antitrust Act|Sherman Antitrust Act
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / In May 1997 this cereal company introduced new Cocoa Frosted Flakes:Kellogg's
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / In 1989 Ruth M. Owades launched Calyx & Corolla, a mail order company that sells these:Flowers
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $600 / This leading textbook publisher was formed in 1864 as a partnership, Hurd & Houghton:Houghton Mifflin
@@ -1074,15 +1074,15 @@ BUSINESS & ECONOMICS / BACK TO BUSINESS / $600 / Spielberg, Katzenberg & Geffen 
 BUSINESS & ECONOMICS / BACK TO BUSINESS / $800 / No-contract & pay as you go plans are selling points of this cell phone company started by Sir Richard Branson:Virgin Mobile
 BUSINESS & ECONOMICS / BACK TO BUSINESS / $1,000 / The light bulb was one of the first products by this conglomerate that also has financial & media divisions:General Electric
 BUSINESS & ECONOMICS / USE A GOOD "STOCK" / $400 / 2-word term for a small gift given at Christmas:stocking stuffer
-BUSINESS & ECONOMICS / USE A GOOD "STOCK" / $800 / A person subjected to general ridicule:a laughingstock
+BUSINESS & ECONOMICS / USE A GOOD "STOCK" / $800 / A person subjected to general ridicule:a laughingstock|laughingstock
 BUSINESS & ECONOMICS / USE A GOOD "STOCK" / $1,200 / It became the capital of its country in 1634:Stockholm
-BUSINESS & ECONOMICS / USE A GOOD "STOCK" / $1,600 / Get a "lode" of this rich vein of gold & silver discovered in western Nevada in 1859:the Comstock Lode
+BUSINESS & ECONOMICS / USE A GOOD "STOCK" / $1,600 / Get a "lode" of this rich vein of gold & silver discovered in western Nevada in 1859:the Comstock Lode|Comstock Lode
 BUSINESS & ECONOMICS / USE A GOOD "STOCK" / $2,000 / Collective term for farm animals held as an asset:livestock
 BUSINESS & ECONOMICS / MONEY, NOT FROM THE MINT / $200 / A stock certificate is an example of this, also a word before a kid's "blanket":security
-BUSINESS & ECONOMICS / MONEY, NOT FROM THE MINT / $400 / A Visa check card is also called this card, from the left-hand side of an accounting ledger:a debit card
-BUSINESS & ECONOMICS / MONEY, NOT FROM THE MINT / $600 / The U.S. Postal Service & Big Ed's Check Cashing & Corn Dog Hut both offer these to send bucks through the mail:a money order
+BUSINESS & ECONOMICS / MONEY, NOT FROM THE MINT / $400 / A Visa check card is also called this card, from the left-hand side of an accounting ledger:a debit card|debit card
+BUSINESS & ECONOMICS / MONEY, NOT FROM THE MINT / $600 / The U.S. Postal Service & Big Ed's Check Cashing & Corn Dog Hut both offer these to send bucks through the mail:a money order|money order
 BUSINESS & ECONOMICS / MONEY, NOT FROM THE MINT / $800 / If you want to lend Atlanta money to fix its sewers, buy municipal these:bonds
-BUSINESS & ECONOMICS / MONEY, NOT FROM THE MINT / $1,000 / An agreement with a bank that it'll loan you a certain amount whenever you ask is called a line of this:a line of credit
+BUSINESS & ECONOMICS / MONEY, NOT FROM THE MINT / $1,000 / An agreement with a bank that it'll loan you a certain amount whenever you ask is called a line of this:a line of credit|line of credit
 BUSINESS & ECONOMICS / STOCK SYMBOL PRIMER / $200 / AMZN— They have a river of reading material:Amazon.com
 BUSINESS & ECONOMICS / STOCK SYMBOL PRIMER / $400 / HSY— They make candy:Hershey's
 BUSINESS & ECONOMICS / STOCK SYMBOL PRIMER / $600 / GM— Some of their models are Monte Carlo & Malibu:General Motors
@@ -1096,7 +1096,7 @@ BUSINESS & ECONOMICS / BUSINESS TALK / $2,000 / Abbreviated "MFN", it's the clau
 BUSINESS & ECONOMICS / COMPANIES NAMED AFTER PEOPLE / $400 / During WWI the U.S. government confiscated the assets of this German aspirin company & sold off the name:Bayer
 BUSINESS & ECONOMICS / COMPANIES NAMED AFTER PEOPLE / $800 / The name of this toy company that began by selling frames & doll furniture is a combination of the owners' names:Mattel
 BUSINESS & ECONOMICS / COMPANIES NAMED AFTER PEOPLE / $1,200 / In 2002 the company named for this moviemaker spun off its THX division:George Lucas
-BUSINESS & ECONOMICS / COMPANIES NAMED AFTER PEOPLE / $2,700 / A New York bank was named for this Secretary of the Treasury under Lincoln:(Salmon P.) Chase
+BUSINESS & ECONOMICS / COMPANIES NAMED AFTER PEOPLE / $2,700 / A New York bank was named for this Secretary of the Treasury under Lincoln:(Salmon P.) Chase|Chase|Salmon P. Chase
 BUSINESS & ECONOMICS / COMPANIES NAMED AFTER PEOPLE / $2,000 / In 1917 the son of an Illinois bookseller joined with a New York store & started this company:Barnes & Noble
 BUSINESS & ECONOMICS / COMPANY HISTORIES / $400 / In 1894 George Kinney began his chain of stores selling these:shoes
 BUSINESS & ECONOMICS / COMPANY HISTORIES / $800 / By 1845, with John Young & J.L. Ellis, this NYC jeweler switched from selling paste jewels to real:Charles Lewis Tiffany
@@ -1144,16 +1144,16 @@ BUSINESS & ECONOMICS / PBS' ELECTRIC COMPANY / $200 / He played Easy Reader & Me
 BUSINESS & ECONOMICS / PBS' ELECTRIC COMPANY / $400 / "Hey you guys!" Born Rosita Dolores Alverio, her acting resume goes from "West Side Story" to "E.C." to HBO's "Oz":Rita Moreno
 BUSINESS & ECONOMICS / PBS' ELECTRIC COMPANY / $600 / He played Al the Milkman in 1972 & 14 years later had the No. 1 TV show in America:Bill Cosby
 BUSINESS & ECONOMICS / PBS' ELECTRIC COMPANY / $800 / This composer of "Poisoning Pigeons In The Park" penned the songs "Silent E" and "L-Y" for the show:Tom Lehrer
-BUSINESS & ECONOMICS / PBS' ELECTRIC COMPANY / $1,000 / She's gonna live forever as an "E.C." short circus member & an Oscar winner for a song from "Flashdance":(Irene) Cara
+BUSINESS & ECONOMICS / PBS' ELECTRIC COMPANY / $1,000 / She's gonna live forever as an "E.C." short circus member & an Oscar winner for a song from "Flashdance":(Irene) Cara|Cara|Irene Cara
 BUSINESS & ECONOMICS / PEOPLE ON MONEY / $400 / Jesus affirmed this man's right to tribute because his image was on Roman coins:Caesar
 BUSINESS & ECONOMICS / PEOPLE ON MONEY / $600 / Recent Fr. coins commemorated this art form, with pictures of Gaumont, Renoir, Lumiere & Montand:Movie Making
 BUSINESS & ECONOMICS / PEOPLE ON MONEY / $800 / This man, president during 2 Black Friday financial panics, is on the $50 bill:Ulysses S. Grant
 BUSINESS & ECONOMICS / PEOPLE ON MONEY / $2,200 / (VIDEO DAILY DOUBLE)— That's Count Volta on a bill worth 10,000 of these monetary units—:Italian Lira
-BUSINESS & ECONOMICS / EVEN MONEY / $200 / Alexander Hamilton can be found gazing out from the front of this bill:the $10
-BUSINESS & ECONOMICS / EVEN MONEY / $400 / Big Bill McKinley was on this big bill last issued in 1945; it's worth 5 Franklins:the $500 bill
-BUSINESS & ECONOMICS / EVEN MONEY / $600 / "Walking Liberty" preceded ol' Ben on the obverse of these U.S. coins:the 50-cent piece
+BUSINESS & ECONOMICS / EVEN MONEY / $200 / Alexander Hamilton can be found gazing out from the front of this bill:the $10|$10
+BUSINESS & ECONOMICS / EVEN MONEY / $400 / Big Bill McKinley was on this big bill last issued in 1945; it's worth 5 Franklins:the $500 bill|$500 bill
+BUSINESS & ECONOMICS / EVEN MONEY / $600 / "Walking Liberty" preceded ol' Ben on the obverse of these U.S. coins:the 50-cent piece|50-cent piece
 BUSINESS & ECONOMICS / EVEN MONEY / $800 / Thomas Jefferson fans know that these were first issued in 1862 & last in 2003:$2 bills
-BUSINESS & ECONOMICS / EVEN MONEY / $1,000 / When this coin was redesigned in 1946, anticommunists alleged engraver John Sinnock's initials stood for "Joseph Stalin":the Roosevelt dime
+BUSINESS & ECONOMICS / EVEN MONEY / $1,000 / When this coin was redesigned in 1946, anticommunists alleged engraver John Sinnock's initials stood for "Joseph Stalin":the Roosevelt dime|Roosevelt dime
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / Every year this greeting card company produces 19,000 card designs in 20 languages:Hallmark
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / When its Beautyrest mattress was introduced in 1925, Henry Ford endorsed it in advertisements:Simmons
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $2,000 / Co-founder Frank Seiberling added the winged foot to this tire company's logo:Goodyear
@@ -1166,8 +1166,8 @@ BUSINESS & ECONOMICS / MIND YOUR BUSINESS / $800 / In 1903 James L. Kraft began 
 BUSINESS & ECONOMICS / MIND YOUR BUSINESS / $1,000 / The name of this fruit & vegetable canner came off a hotel in Monterey:Del Monte
 BUSINESS & ECONOMICS / FINANCE / $400 / 2006-07 saw many foreclosures on this type of loan, which despite its name has a higher-than-usual interest rate:sub-prime
 BUSINESS & ECONOMICS / FINANCE / $800 / Taxes on these are paid by the grantor, not the receiver, & there's a $12,000 per year exclusion:gifts
-BUSINESS & ECONOMICS / FINANCE / $1,200 / Traditionally, annuities were sold through this type of company:an insurance company
-BUSINESS & ECONOMICS / FINANCE / $1,600 / This alliterative type of account invests in short-term instruments for safe but piddly returns:a money market
+BUSINESS & ECONOMICS / FINANCE / $1,200 / Traditionally, annuities were sold through this type of company:an insurance company|insurance company
+BUSINESS & ECONOMICS / FINANCE / $1,600 / This alliterative type of account invests in short-term instruments for safe but piddly returns:a money market|money market
 BUSINESS & ECONOMICS / FINANCE / $5,000 / Reducing a loan with payments covering principal & interest is called this, from the Latin for "dead":ammortization
 BUSINESS & ECONOMICS / BUSINESS NEWS / $100 / Be the first to find one of these in a Netscape program & they may give you $1,000:Bug
 BUSINESS & ECONOMICS / BUSINESS NEWS / $200 / Doing a bit of "Moonlighting", he's lent his likeness to the Sony PlayStation game "Apocalypse":Bruce Willis
@@ -1176,10 +1176,10 @@ BUSINESS & ECONOMICS / BUSINESS NEWS / $400 / 1996 Miss Universe Alicia Machado 
 BUSINESS & ECONOMICS / BUSINESS NEWS / $500 / On June 19, 1997 it surpassed "A Chorus Line" as Broadway's longest-running show:Cats
 BUSINESS & ECONOMICS / WE'RE IN BUSINESS / $400 / AAmerican AAirlines offers this, the oldest frequent flyer program:AAdvantage
 BUSINESS & ECONOMICS / WE'RE IN BUSINESS / $800 / This van lines company moved Ronald Reagan to Washington & Elvis into Graceland:Allied Van Lines
-BUSINESS & ECONOMICS / WE'RE IN BUSINESS / $1,200 / For its U.S. HQ in Wake Forest, N.C. this socially conscious cosmetics company "recycled" an existing building:The Body Shop
+BUSINESS & ECONOMICS / WE'RE IN BUSINESS / $1,200 / For its U.S. HQ in Wake Forest, N.C. this socially conscious cosmetics company "recycled" an existing building:The Body Shop|Body Shop
 BUSINESS & ECONOMICS / WE'RE IN BUSINESS / $1,600 / This current Ford CEO has appeared in ads for the family business:Bill Ford (William Clay Ford, Jr.)
 BUSINESS & ECONOMICS / WE'RE IN BUSINESS / $2,000 / Starting as a New York Regents Exam tutor, he built an empire on standardized test preparation:Stanley Kaplan
-BUSINESS & ECONOMICS / WE MAKE MONEY / $200 / When created by Congress in 1792, the Mint was part of this department more concerned with foreign affairs:the State Department
+BUSINESS & ECONOMICS / WE MAKE MONEY / $200 / When created by Congress in 1792, the Mint was part of this department more concerned with foreign affairs:the State Department|State Department
 BUSINESS & ECONOMICS / WE MAKE MONEY / $400 / The first U.S. Mint building was in this city, then the nation's capital:Philadelphia
 BUSINESS & ECONOMICS / WE MAKE MONEY / $600 / The Mint maintains a bullion depository at this Kentucky location:Fort Knox
 BUSINESS & ECONOMICS / WE MAKE MONEY / $800 / The Mint's 3 main coin-producing facilities include the one begun in 1852 in this city to address a sudden "rush":San Francisco
@@ -1238,7 +1238,7 @@ BUSINESS & ECONOMICS / U.S. MONEY / $200 / Elvis Presley Enterprises is putting 
 BUSINESS & ECONOMICS / U.S. MONEY / $400 / Congress said no more live people could be depicted after bureau chief L.M. Clark put this man's portrait on the 5-cent note:He put his own portrait (of L.M. Clark)
 BUSINESS & ECONOMICS / U.S. MONEY / $600 / Legislation in 1955 ordered this phrase on all coins & currency; it was made the national motto in 1956:"In God We Trust"
 BUSINESS & ECONOMICS / U.S. MONEY / $800 / Of the $539 billion of U.S. currency in circulation worldwide in July 2000, over $364 billion was in this denomination:$100 bills
-BUSINESS & ECONOMICS / U.S. MONEY / $1,000 / Of the 6 current standard U.S. coin denominations, it's the one with 2 people on the front:the Sacajawea Dollar (because it has the baby & the papoose)
+BUSINESS & ECONOMICS / U.S. MONEY / $1,000 / Of the 6 current standard U.S. coin denominations, it's the one with 2 people on the front:the Sacajawea Dollar (because it has the baby & the papoose)|Sacajawea Dollar (because it has the baby & the papoose)
 BUSINESS & ECONOMICS / BUSINESS TRADEMARKS / VALUE N/A / Registered in 1893, this product's trademark is written in the Spencerian script of bookkeeper Frank Robinson:Coca-Cola
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $100 / A big name in computers, this company is known as HP for short:Hewlett-Packard
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / Ernie is the chief spokes-elf for this snack food company:Keebler
@@ -1247,12 +1247,12 @@ BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / According to its ads, this h
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $700 / This cruise line was launched in 1972 with just one ship, the Mardi Gras:Carnival Cruise Lines
 BUSINESS & ECONOMICS / THE NEW YORK TIMES BUSINESS / $200 / The Times reported on Mattel's 2007 apology to this country for harming its reputation with recalls:China
 BUSINESS & ECONOMICS / THE NEW YORK TIMES BUSINESS / $400 / The Times noted the first of these shops to open in Moscow, in 2007; a venti mocha went for 230 rubles, or $8.96:Starbucks Coffee
-BUSINESS & ECONOMICS / THE NEW YORK TIMES BUSINESS / $600 / The Times said in 2007 that August's ugly job market turn could be signaling one of these, the first since 2001:a recession
+BUSINESS & ECONOMICS / THE NEW YORK TIMES BUSINESS / $600 / The Times said in 2007 that August's ugly job market turn could be signaling one of these, the first since 2001:a recession|recession
 BUSINESS & ECONOMICS / THE NEW YORK TIMES BUSINESS / $800 / Times Business viewed skeptically Rep. John Dingell's proposed anti-global warming tax on this element:carbon
 BUSINESS & ECONOMICS / THE NEW YORK TIMES BUSINESS / $1,000 / In Oct. 2007 Times Business reported this British band would let fans name their price to download the new album:Radiohead
-BUSINESS & ECONOMICS / BUSINESS LEADERS / $200 / If you don't know that he said, "I like making deals, preferably big deals. That's how I get my kicks", you're fired!:(Donald) Trump
-BUSINESS & ECONOMICS / BUSINESS LEADERS / $400 / For 21 years of leadership & for putting "the magic back in Disney", Disney named its HQ building for him:(Michael) Eisner
-BUSINESS & ECONOMICS / BUSINESS LEADERS / $600 / This third-party pres. candidate of the 1990s became a billionaire after taking his Dallas-based EDS Company public in 1968:(Ross) Perot
+BUSINESS & ECONOMICS / BUSINESS LEADERS / $200 / If you don't know that he said, "I like making deals, preferably big deals. That's how I get my kicks", you're fired!:(Donald) Trump|Trump|Donald Trump
+BUSINESS & ECONOMICS / BUSINESS LEADERS / $400 / For 21 years of leadership & for putting "the magic back in Disney", Disney named its HQ building for him:(Michael) Eisner|Eisner|Michael Eisner
+BUSINESS & ECONOMICS / BUSINESS LEADERS / $600 / This third-party pres. candidate of the 1990s became a billionaire after taking his Dallas-based EDS Company public in 1968:(Ross) Perot|Perot|Ross Perot
 BUSINESS & ECONOMICS / BUSINESS LEADERS / $800 / After being elected mayor of Atlanta in 1916, Asa Candler gave control of this company to his children:Coca-Cola
 BUSINESS & ECONOMICS / BUSINESS LEADERS / $1,000 / In 1975 he launched what was regarded as the "Kmart of the stock brokerage industry":Charles Schwab
 BUSINESS & ECONOMICS / BUSINESS PAIRINGS / $400 / In the 1930s Owens-Illinois merged with this glass-making competitor:Corning
@@ -1260,19 +1260,19 @@ BUSINESS & ECONOMICS / BUSINESS PAIRINGS / $800 / The last name of aviator Glenn
 BUSINESS & ECONOMICS / BUSINESS PAIRINGS / $1,200 / In the annals of accountantcy, William Deloitte's name is paired with this man:George Touche
 BUSINESS & ECONOMICS / BUSINESS PAIRINGS / $1,600 / Peter Bang's partner in hi-fi's:Svend Olufsen
 BUSINESS & ECONOMICS / BANK SHOTS / $200 / From the Latin for "the back", it's to sign the back of a check to transfer rights:endorse
-BUSINESS & ECONOMICS / BANK SHOTS / $400 / An EFT stands for an "electronic" one of these:a funds transfer
-BUSINESS & ECONOMICS / BANK SHOTS / $600 / You don't get this type of CD from a music store, you get it from a bank:a certificate of deposit
+BUSINESS & ECONOMICS / BANK SHOTS / $400 / An EFT stands for an "electronic" one of these:a funds transfer|funds transfer
+BUSINESS & ECONOMICS / BANK SHOTS / $600 / You don't get this type of CD from a music store, you get it from a bank:a certificate of deposit|certificate of deposit
 BUSINESS & ECONOMICS / BANK SHOTS / $800 / In the U.S., the discount rate is the rate of interest on loans these banks make to commercial banks:Federal Reserve Banks
-BUSINESS & ECONOMICS / BANK SHOTS / $1,000 / Part of the 1968 Consumer Credit Protection Act, this law says banks must clearly state credit terms:the Truth in Lending Law
+BUSINESS & ECONOMICS / BANK SHOTS / $1,000 / Part of the 1968 Consumer Credit Protection Act, this law says banks must clearly state credit terms:the Truth in Lending Law|Truth in Lending Law
 BUSINESS & ECONOMICS / MONEY / $100 / West African country in whose mountains you could spend leones:Sierra Leone
 BUSINESS & ECONOMICS / MONEY / $200 / Besides the Balboa, this currency is also legal tender in Panama:U.S. Dollar
 BUSINESS & ECONOMICS / MONEY / $300 / In 1967 Marie Curie was honored on a 10 zlotych piece by this, her native country:Poland
 BUSINESS & ECONOMICS / MONEY / $400 / In 1926 he became the only living president to appear on a U.S. coin, a sesquicentennnial half dollar:Calvin Coolidge
 BUSINESS & ECONOMICS / MONEY / $500 / Term for paper currency issued for temporary use in an emergency:Scrip
-BUSINESS & ECONOMICS / LET'S BE ECONOMICAL / $400 / This "explosive" term refers to a period of rapid economic growth:a boom
+BUSINESS & ECONOMICS / LET'S BE ECONOMICAL / $400 / This "explosive" term refers to a period of rapid economic growth:a boom|boom
 BUSINESS & ECONOMICS / LET'S BE ECONOMICAL / $800 / Before becoming fed chairman in 2006, he served 6 months as chair of the president's Council of Economic Advisors:Bernanke
-BUSINESS & ECONOMICS / LET'S BE ECONOMICAL / $1,200 / Among the duties of the Bureau of Labor Statistics is to release monthly data on the CPI, which stands for this:the Consumer Price Index
-BUSINESS & ECONOMICS / LET'S BE ECONOMICAL / $1,600 / From the French for "undertake", it's an individual who undertakes a business venture with much risk:an entrepreneur
+BUSINESS & ECONOMICS / LET'S BE ECONOMICAL / $1,200 / Among the duties of the Bureau of Labor Statistics is to release monthly data on the CPI, which stands for this:the Consumer Price Index|Consumer Price Index
+BUSINESS & ECONOMICS / LET'S BE ECONOMICAL / $1,600 / From the French for "undertake", it's an individual who undertakes a business venture with much risk:an entrepreneur|entrepreneur
 BUSINESS & ECONOMICS / LET'S BE ECONOMICAL / $2,000 / In 1944 this British baron traveled to Bretton Woods, New Hampshire, where the IMF was created:John Maynard Keynes
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $100 / Kimberly-Clark first advertised these tissues as a disposable cold cream remover:Kleenex
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $700 / The original sketch of Ann Turner, seen in the following, is kept in this company's vault—:Gerber
@@ -1310,16 +1310,16 @@ BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / S.C. Johnson & Son, Inc. is 
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / The Brown Shoe Company debuted this comic strip spokesman in 1904:Buster Brown
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $600 / This company's washers and dryers come with an ol' lonely warranty:Maytag
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $800 / In August 1996 this chain, the world's largest retailer, opened its first outlets in China:Wal-Mart
-BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $1,000 / Brothers Tom & David Gardner started this America Online investment guide in 1994:The Motley Fool
+BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $1,000 / Brothers Tom & David Gardner started this America Online investment guide in 1994:The Motley Fool|Motley Fool
 BUSINESS & ECONOMICS / RHYMES WITH MONEY / $200 / It can mean strange as well as amusing:funny
 BUSINESS & ECONOMICS / RHYMES WITH MONEY / $400 / It's in the name of a kind of Cheerios:honey
 BUSINESS & ECONOMICS / RHYMES WITH MONEY / $600 / Type of nose for those with a cold:runny
-BUSINESS & ECONOMICS / RHYMES WITH MONEY / $800 / Skiing slope for beginners:the bunny slope
+BUSINESS & ECONOMICS / RHYMES WITH MONEY / $800 / Skiing slope for beginners:the bunny slope|bunny slope
 BUSINESS & ECONOMICS / RHYMES WITH MONEY / $1,000 / Sack material similar to burlap:gunny
 BUSINESS & ECONOMICS / INDUSTRY LEADERS / $400 / Nuaire is world's leading manufacturer" of equipment for this type of place, e.g. biological safety cabinets:laboratories
 BUSINESS & ECONOMICS / INDUSTRY LEADERS / $800 / Crown Cork & Seal makes 1/3 of these used for food in North America & 1/5 of them used for drinks worldwide:cans
 BUSINESS & ECONOMICS / INDUSTRY LEADERS / $1,200 / Baldor is the USA's leading maker of industrial electric ones:electric motors
-BUSINESS & ECONOMICS / INDUSTRY LEADERS / $1,600 / Look down at the little tab on this on your clothing--chances are it'll bear the name YKK:the zipper
+BUSINESS & ECONOMICS / INDUSTRY LEADERS / $1,600 / Look down at the little tab on this on your clothing--chances are it'll bear the name YKK:the zipper|zipper
 BUSINESS & ECONOMICS / INDUSTRY LEADERS / $2,000 / Wolverine, the world leader in the casual type of these, once had "tanning company" in its name:shoes or boots
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $100 / These organizations called BBBs protect consumers from unethical business practices:Better Business Bureaus
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / In 1906 this auto firm introduced its Silver Ghost model:Rolls-Royce
@@ -1344,7 +1344,7 @@ BUSINESS & ECONOMICS / STOCK SYMBOLS / $800 / This company that trades under AXP
 BUSINESS & ECONOMICS / STOCK SYMBOLS / $1,000 / This company with the symbol LIZ has designs on you:Liz Claiborne
 BUSINESS & ECONOMICS / MONKEY BUSINESS / $400 / The effort to save the golden monkey is this country's biggest species protection project since the panda:China
 BUSINESS & ECONOMICS / MONKEY BUSINESS / $800 / The Muriqui prize, named for a South American monkey, is given for helping preserve this country's forest:Brazil
-BUSINESS & ECONOMICS / MONKEY BUSINESS / $1,200 / <a href="http—//www.j-archive.com/media/2010-10-04_DJ_21.jpg" target="_blank">This</a> biggest type of New World monkey has a scream that can be heard even in tropical rainstorms:a howler monkey
+BUSINESS & ECONOMICS / MONKEY BUSINESS / $1,200 / <a href="http—//www.j-archive.com/media/2010-10-04_DJ_21.jpg" target="_blank">This</a> biggest type of New World monkey has a scream that can be heard even in tropical rainstorms:a howler monkey|howler monkey
 BUSINESS & ECONOMICS / MONKEY BUSINESS / $1,600 / Macaca mulatta is better known as this monkey that's helped in medical science, especially blood grouping:Rhesus
 BUSINESS & ECONOMICS / MONKEY BUSINESS / $2,000 / The Chacma & Anubis are 2 of the 5 species of these large, ground-dwelling African monkeys:baboons
 BUSINESS & ECONOMICS / PARENT COMPANIES / $200 / In 1961 Castle & Cooke, founded by Hawaiian missionaries, became the parent company of this fruit giant:Dole
@@ -1361,24 +1361,24 @@ BUSINESS & ECONOMICS / SHOW BUSINESS / VALUE N/A / Barrymore, Rathbone, Roger Mo
 BUSINESS & ECONOMICS / STOCK SYMBOLS / $200 / World leader in soft drink sales— KO:Coca-Cola
 BUSINESS & ECONOMICS / STOCK SYMBOLS / $400 / A health care conglomerate of over 190 companies— JNJ:Johnson & Johnson
 BUSINESS & ECONOMICS / STOCK SYMBOLS / $600 / Inventor of the traveler's check— AXP:American Express
-BUSINESS & ECONOMICS / STOCK SYMBOLS / $800 / Specialty retailer which includes Banana Republic— GPS:The Gap
-BUSINESS & ECONOMICS / STOCK SYMBOLS / $1,000 / Largest seller of consumer packaged goods, including Marlboro & Miller Beer— MO:the Philip Morris Company
+BUSINESS & ECONOMICS / STOCK SYMBOLS / $800 / Specialty retailer which includes Banana Republic— GPS:The Gap|Gap
+BUSINESS & ECONOMICS / STOCK SYMBOLS / $1,000 / Largest seller of consumer packaged goods, including Marlboro & Miller Beer— MO:the Philip Morris Company|Philip Morris Company
 BUSINESS & ECONOMICS / BUSINESS FIRSTS / VALUE N/A / On July 20, 1903 this company delivered its first product, purchased by a respected Detroiter:Ford
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $800 / An estimated 79% of sales revenues of this "fade cream" are spent on advertising:Porcelana
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $1,000 / This type of retail store sells more shampoo & makeup than any other:food stores (supermarkets)
-BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / On October 14, 1996 this stock index closed above 6,000 points for the first time:the Dow Jones Industrial Average
+BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / On October 14, 1996 this stock index closed above 6,000 points for the first time:the Dow Jones Industrial Average|Dow Jones Industrial Average
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / You could wash down some of this company's famous frozen cheesecake with its Douwe Egberts coffee:Sara Lee
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $600 / Kimberly-Clark makes these diapers, America's best-selling brand:Huggies
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $800 / This computer company's new Presario 4402 features an infrared remote control:Compaq
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $1,000 / The Tax Reform Act of 1986 set the tax on these, profits from sold assets, at the same rate as other income:capital gains
-BUSINESS & ECONOMICS / MONEY / $100 / This German unit of currency is abbreviated DM:a Deutsche Mark
+BUSINESS & ECONOMICS / MONEY / $100 / This German unit of currency is abbreviated DM:a Deutsche Mark|Deutsche Mark
 BUSINESS & ECONOMICS / MONEY / $200 / The first of these U.S. coins were struck in 1964:Kennedy half-dollars
-BUSINESS & ECONOMICS / MONEY / $300 / Of ding, dong or cong, the basic monetary unit of Vietnam:a dong
-BUSINESS & ECONOMICS / MONEY / $400 / The dirham, the main currency of the United Arab Emirates, derives its name from this Greek coin:a drachma
+BUSINESS & ECONOMICS / MONEY / $300 / Of ding, dong or cong, the basic monetary unit of Vietnam:a dong|dong
+BUSINESS & ECONOMICS / MONEY / $400 / The dirham, the main currency of the United Arab Emirates, derives its name from this Greek coin:a drachma|drachma
 BUSINESS & ECONOMICS / MONEY / $500 / In 1973 this country introduced coinage of the new Queen Margrethe II:Denmark
-BUSINESS & ECONOMICS / BEASTLY BUSINESS / $200 / Of the Gabbro, the goldendoodle, or the gadroon, the one that's a real breed of dog:the goldendoodle
+BUSINESS & ECONOMICS / BEASTLY BUSINESS / $200 / Of the Gabbro, the goldendoodle, or the gadroon, the one that's a real breed of dog:the goldendoodle|goldendoodle
 BUSINESS & ECONOMICS / BEASTLY BUSINESS / $400 / In a mental puzzle dating from the 9th century, a farmer, a goat, some cabbages & a wolf all have to do this:cross a river
-BUSINESS & ECONOMICS / BEASTLY BUSINESS / $600 / The burrowing wolf variety of this arthropod uses its fangs to poison insects that it ambushes:a spider
+BUSINESS & ECONOMICS / BEASTLY BUSINESS / $600 / The burrowing wolf variety of this arthropod uses its fangs to poison insects that it ambushes:a spider|spider
 BUSINESS & ECONOMICS / BEASTLY BUSINESS / $800 / Some female lobsters do it only once a year, male lobsters more often, & its name is from the Latin for "change":molt
 BUSINESS & ECONOMICS / BEASTLY BUSINESS / $1,000 / To blacken by burning, or a light-colored spotted trout:char
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / VALUE N/A / Bluelight.com is the internet shopping site of this retail chain:Kmart
@@ -1397,11 +1397,11 @@ BUSINESS & ECONOMICS / SYMBOLIC STOCKS / $400 / JNJ— You'll have no more tears
 BUSINESS & ECONOMICS / SYMBOLIC STOCKS / $600 / ERTS— The game is on for this company if you're "Madden" got the "Need for Speed":Electronic Arts
 BUSINESS & ECONOMICS / SYMBOLIC STOCKS / $800 / MVL— This company may be full of comics, but the X-Men are no joke:Marvel
 BUSINESS & ECONOMICS / SYMBOLIC STOCKS / $1,000 / WFMI— If you want to go organic, go to this supermarket:Whole Foods
-BUSINESS & ECONOMICS / MISSOURI LOVES COMPANY / $200 / You'll see lots of stars on the St. Louis Walk of Fame, including that of this "King of Ragtime":(Scott) Joplin
-BUSINESS & ECONOMICS / MISSOURI LOVES COMPANY / $400 / At Westminster College, there's a memorial & library honoring this man who gave his "iron curtain" speech on campus in 1946:(Winston) Churchill
+BUSINESS & ECONOMICS / MISSOURI LOVES COMPANY / $200 / You'll see lots of stars on the St. Louis Walk of Fame, including that of this "King of Ragtime":(Scott) Joplin|Joplin|Scott Joplin
+BUSINESS & ECONOMICS / MISSOURI LOVES COMPANY / $400 / At Westminster College, there's a memorial & library honoring this man who gave his "iron curtain" speech on campus in 1946:(Winston) Churchill|Churchill|Winston Churchill
 BUSINESS & ECONOMICS / MISSOURI LOVES COMPANY / $600 / With more than 40 theaters & 100 live shows, this city calls itself the "live music show capital of the world":Branson
 BUSINESS & ECONOMICS / MISSOURI LOVES COMPANY / $800 / A June 26, 2010 re-ride to celebrate the 150th anniv. of the Pony Express ended with a procession through this city:St. Joseph
-BUSINESS & ECONOMICS / MISSOURI LOVES COMPANY / $1,000 / A natl. monument near Diamond, Missouri preserves the birthplace of this "plant doctor" born a slave around 1864:(George Washington) Carver
+BUSINESS & ECONOMICS / MISSOURI LOVES COMPANY / $1,000 / A natl. monument near Diamond, Missouri preserves the birthplace of this "plant doctor" born a slave around 1864:(George Washington) Carver|Carver|George Washington Carver
 BUSINESS & ECONOMICS / AMERICAN BUSINESS / VALUE N/A / In the 1880s he developed Crystal A Caramels; a product under his own name came out in 1900:Hershey
 BUSINESS & ECONOMICS / STOCK SYMBOL SHOPPING / $200 / For electronics— RSH:RadioShack
 BUSINESS & ECONOMICS / STOCK SYMBOL SHOPPING / $400 / For kitchenware as well as sheets & towels— BBBY:Bed Bath & Beyond
@@ -1429,7 +1429,7 @@ BUSINESS & ECONOMICS / STOCK SYMBOL SHOPPING / $1,200 / For a good deal on elect
 BUSINESS & ECONOMICS / STOCK SYMBOL SHOPPING / $1,600 / For cookbooks, cookware, cutlery & more— WSM:Williams-Sonoma
 BUSINESS & ECONOMICS / STOCK SYMBOL SHOPPING / $2,000 / For incense, candles & home accents— PIR:Pier 1 Imports
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $100 / Eastman Chemical Company was spun off from this photo giant in 1993:Kodak
-BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / This fruit accounts for about 60% of Chiquita Brands International's income:the banana
+BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / This fruit accounts for about 60% of Chiquita Brands International's income:the banana|banana
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $300 / This company has been the world's top commercial aircraft maker for more than 30 years:Boeing
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / This second-largest U.S. long distance company acquired Western Union International in 1982:MCI
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $500 / This chain holds 29% of the seafood restaurant market:Red Lobster
@@ -1445,12 +1445,12 @@ BUSINESS & ECONOMICS / THE COMPANY HE KEPT / $800 / Roger B. Smith (& not me) ra
 BUSINESS & ECONOMICS / THE COMPANY HE KEPT / $1,000 / Over 60+ years, William Paley was pres., chairman of the board, founder chairman, acting chairman & chairman of this:CBS
 BUSINESS & ECONOMICS / INTERNET BUSINESS / VALUE N/A / A hot stock in 1999, this internet site began as a place to buy & sell Pez dispensers:eBay
 BUSINESS & ECONOMICS / BUSINESS PEOPLE / $200 / In 1901 James Dole founded a company in Hawaii to process this:pineapple
-BUSINESS & ECONOMICS / BUSINESS PEOPLE / $400 / In 2006 he pledged 85% of his shares in Berkshire Hathaway to the Bill & Melinda Gates Foundation:(Warren) Buffett
+BUSINESS & ECONOMICS / BUSINESS PEOPLE / $400 / In 2006 he pledged 85% of his shares in Berkshire Hathaway to the Bill & Melinda Gates Foundation:(Warren) Buffett|Buffett|Warren Buffett
 BUSINESS & ECONOMICS / BUSINESS PEOPLE / $600 / In 1982 this auto executive was tapped to head up a private-sector effort to restore the Statue of Liberty:Iacocca
-BUSINESS & ECONOMICS / BUSINESS PEOPLE / $800 / He started his company in 1984, building & selling computers out of his dorm at the University of Texas:(Michael) Dell
+BUSINESS & ECONOMICS / BUSINESS PEOPLE / $800 / He started his company in 1984, building & selling computers out of his dorm at the University of Texas:(Michael) Dell|Dell|Michael Dell
 BUSINESS & ECONOMICS / BUSINESS PEOPLE / $1,000 / Ty Warner worked for Dakin before starting his own company & introducing this line of small plush toys in 1993:Beanie Babies
 BUSINESS & ECONOMICS / FORTUNE 500 COMPANIES / $100 / A lot of investors are stuck on this company that markets Acuvue & baby shampoo:Johnson & Johnson
-BUSINESS & ECONOMICS / FORTUNE 500 COMPANIES / $200 / Fall into this retailer that also operates the Banana Republic & Old Navy stores:The Gap
+BUSINESS & ECONOMICS / FORTUNE 500 COMPANIES / $200 / Fall into this retailer that also operates the Banana Republic & Old Navy stores:The Gap|Gap
 BUSINESS & ECONOMICS / FORTUNE 500 COMPANIES / $800 / This Dallas-based maker of semiconductors got its start in the 1930s as an oil exploration company:Texas Instruments
 BUSINESS & ECONOMICS / FORTUNE 500 COMPANIES / $400 / In 1999 the Class A stock of this company headed by Warren Buffett reached a 52-week high of $81,000 a share:Berkshire Hathaway
 BUSINESS & ECONOMICS / FORTUNE 500 COMPANIES / $500 / Here's to your health & here's to this insurance group, whose service mark is seen here:CIGNA
@@ -1465,7 +1465,7 @@ BUSINESS & ECONOMICS / CORPORATE HISTORIES / $600 / The company at 610 Gateway S
 BUSINESS & ECONOMICS / CORPORATE HISTORIES / $800 / In the 1880s William & James, these brothers, started their soap business:Lever Brothers
 BUSINESS & ECONOMICS / CORPORATE HISTORIES / $1,000 / This comic book company emerged from bankruptcy in 1998 as part of Toy Biz, Inc.:Marvel
 BUSINESS & ECONOMICS / RIGHT ON THE MONEY / $200 / The Illinois commemorative quarter depicts the skyline of this, the state's largest city:Chicago
-BUSINESS & ECONOMICS / RIGHT ON THE MONEY / $400 / You're looking at the back of a U.S. bill; on its face, you'll see the face of this president:(Thomas) Jefferson
+BUSINESS & ECONOMICS / RIGHT ON THE MONEY / $400 / You're looking at the back of a U.S. bill; on its face, you'll see the face of this president:(Thomas) Jefferson|Jefferson|Thomas Jefferson
 BUSINESS & ECONOMICS / RIGHT ON THE MONEY / $600 / 1 of 2 non-presidents on the front of U.S. paper currency in general circulation:Ben Franklin or Alexander Hamilton
 BUSINESS & ECONOMICS / RIGHT ON THE MONEY / $800 / This cabinet department's seal appears on all U.S. paper currency:Treasury
 BUSINESS & ECONOMICS / RIGHT ON THE MONEY / $1,000 / A "D" on U.S. coins indicates the coin was minted in Denver; a "P", this city:Philadelphia
@@ -1481,7 +1481,7 @@ BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $800 / The largest grossing U.S. re
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $1,000 / True to his middle name, in his 1st "Golden Rule" store in Kemmerer, Wyo., he demanded "cash only":J.C. Penney
 BUSINESS & ECONOMICS / MIND YOUR BUSINESS / $400 / Since losing its light bulb patents, it has brought to life atomic reactors used to power submarines:General Electric
 BUSINESS & ECONOMICS / MIND YOUR BUSINESS / $800 / Sumner Redstone heads up this company whose properties include MTV, VH1, Nick & Paramount:Viacom
-BUSINESS & ECONOMICS / MIND YOUR BUSINESS / $1,200 / Jeno Paulucci founded this company in 1947 to sell cans of chicken chow mein:the Chun-King Company
+BUSINESS & ECONOMICS / MIND YOUR BUSINESS / $1,200 / Jeno Paulucci founded this company in 1947 to sell cans of chicken chow mein:the Chun-King Company|Chun-King Company
 BUSINESS & ECONOMICS / MIND YOUR BUSINESS / $1,600 / In 1908 Camillo Olivetti opened a plant in Italy to manufacture these:typewriters
 BUSINESS & ECONOMICS / MIND YOUR BUSINESS / $2,000 / In 1937 this French leather-goods maker produced its first silk scarf:Hermes
 BUSINESS & ECONOMICS / BUSINESS TERMS / $100 / Sensible consumers clip these to get cents off:Coupons
@@ -1504,10 +1504,10 @@ BUSINESS & ECONOMICS / ECONOMICS / $400 / Take note, it's the Central Bank of th
 BUSINESS & ECONOMICS / ECONOMICS / $600 / Tariffs & quotas are part of the ammunition used in these wars:Trade wars
 BUSINESS & ECONOMICS / ECONOMICS / $800 / Term for the stock of unsold finished goods held by a manufacturer:Inventory
 BUSINESS & ECONOMICS / ECONOMICS / $1,000 / He's considered the first of the classical economists:Adam Smith
-BUSINESS & ECONOMICS / MIND YOUR BUSINESS / $200 / In 1901 he joined with a machinist named Nickerson to make his safety razor:(King) Gillette
+BUSINESS & ECONOMICS / MIND YOUR BUSINESS / $200 / In 1901 he joined with a machinist named Nickerson to make his safety razor:(King) Gillette|Gillette|King Gillette
 BUSINESS & ECONOMICS / MIND YOUR BUSINESS / $400 / Based in Laufen, Switzerland, this company makes cough drops & breath mints from alpine herbs:Ricola
 BUSINESS & ECONOMICS / MIND YOUR BUSINESS / $600 / In 1903 James L. Kraft began a company to handle the wholesale distribution of this food:cheese
-BUSINESS & ECONOMICS / MIND YOUR BUSINESS / $2,000 / In 1959 the Ohio Art toy company got the rights to l'Ecran magique, the Magic Writer, & renamed it this:the Etch A Sketch
+BUSINESS & ECONOMICS / MIND YOUR BUSINESS / $2,000 / In 1959 the Ohio Art toy company got the rights to l'Ecran magique, the Magic Writer, & renamed it this:the Etch A Sketch|Etch A Sketch
 BUSINESS & ECONOMICS / MIND YOUR BUSINESS / $1,000 / The name of this fruit & vegetable canner came from a hotel in Monterey:Del Monte
 BUSINESS & ECONOMICS / BRAND NAMES / $400 / According to this brand of frozen foods, "Nothing comes closer to home":Stouffer's
 BUSINESS & ECONOMICS / BRAND NAMES / $800 / Like its other vitamins, this brand's Silver for adults 50 & over is "Always complete. From A to zinc":Centrum
@@ -1515,11 +1515,11 @@ BUSINESS & ECONOMICS / BRAND NAMES / $1,200 / This antibiotic ointment promises 
 BUSINESS & ECONOMICS / BRAND NAMES / $1,600 / It's the brand of activewear & dancewear for women, whose logo is seen <a href="http—//www.j-archive.com/media/2005-03-10_DJ_29.jpg" target="_blank">here</a>:Danskin
 BUSINESS & ECONOMICS / BRAND NAMES / $2,000 / Lands' End still has its own catalog, even though it was purchased by this retailer in 2002:Sears
 BUSINESS & ECONOMICS / MONEY / VALUE N/A / On July 27, 1971 Richard Nixon gave her the first of the new U.S. dollar coins:Mamie Eisenhower
-BUSINESS & ECONOMICS / THAT'S MY BUSINESS! / $400 / I work as one of these, carrying clubs around the Shinnecock Hills Golf Course:a caddie
+BUSINESS & ECONOMICS / THAT'S MY BUSINESS! / $400 / I work as one of these, carrying clubs around the Shinnecock Hills Golf Course:a caddie|caddie
 BUSINESS & ECONOMICS / THAT'S MY BUSINESS! / $800 / I dream up flavors like "Imagine Whirled Peace" for this "Vermont's Finest" ice cream company:Ben & Jerry's
 BUSINESS & ECONOMICS / THAT'S MY BUSINESS! / $1,200 / I'm the lifeguard at the Arlington, Texas Hurricane Harbor water park run by this "numerical" theme park chain:Six Flags
-BUSINESS & ECONOMICS / THAT'S MY BUSINESS! / $1,600 / I bus tables at Twin City Grill, one of the 50 restaurants in this Twin Cities shopping destination:the Mall of America
-BUSINESS & ECONOMICS / THAT'S MY BUSINESS! / $2,000 / I deliver this "All the News That's Fit to Print" newspaper on my Greenwich Village route:The New York Times
+BUSINESS & ECONOMICS / THAT'S MY BUSINESS! / $1,600 / I bus tables at Twin City Grill, one of the 50 restaurants in this Twin Cities shopping destination:the Mall of America|Mall of America
+BUSINESS & ECONOMICS / THAT'S MY BUSINESS! / $2,000 / I deliver this "All the News That's Fit to Print" newspaper on my Greenwich Village route:The New York Times|New York Times
 BUSINESS & ECONOMICS / ECONOMICS / $200 / In the U.S., the total of this type of debt has "charged" ahead to around $585 billion:Credit card debt
 BUSINESS & ECONOMICS / ECONOMICS / $400 / The CPI is the Consumer Price Index & the PPI is this:Producer Price Index
 BUSINESS & ECONOMICS / ECONOMICS / $600 / Rude term for the unfair trade practice of selling goods below cost in a foreign market:Dumping
@@ -1541,24 +1541,24 @@ BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $300 / In 1952 this company introdu
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / This toothpaste "with Flouristan" was advertised in the 1950's with special paintings by Norman Rockwell:Crest
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $500 / This spice company that owns Schilling is the largest producer of dehydrated garlic & onions:McCormick
 BUSINESS & ECONOMICS / ON OUR MONEY / $200 / A law passed in 1955 designated that this motto must appear on all U.S. coins & currency:In God we trust
-BUSINESS & ECONOMICS / ON OUR MONEY / $400 / Appropriately, this landmark is on the reverse of the $5 bill:The Lincoln Memorial
+BUSINESS & ECONOMICS / ON OUR MONEY / $400 / Appropriately, this landmark is on the reverse of the $5 bill:The Lincoln Memorial|Lincoln Memorial
 BUSINESS & ECONOMICS / ON OUR MONEY / $600 / $1 bills tell you which Federal Reserve bank issued the bill; "A" represents the district in this New England city:Boston
 BUSINESS & ECONOMICS / ON OUR MONEY / $800 / The seal of the Treasury Department, seen on bills, includes these, which represent justice:scales
 BUSINESS & ECONOMICS / ON OUR MONEY / $1,000 / It's printed on the bills— "This note is" this 2-word term "for all debts, public and private":legal tender
 BUSINESS & ECONOMICS / THE COLOR OF MONEY / $200 / China's 100-yuan banknote shows this guy's head in red:Mao
 BUSINESS & ECONOMICS / THE COLOR OF MONEY / $400 / Israel's 1968 5-lira banknote showed this scientist in green & white next to a blue & orange cloud of atoms:Einstein
-BUSINESS & ECONOMICS / THE COLOR OF MONEY / $600 / A dark blue image of this spooky ancient riddler stares out from Egypt's 10-piastre note:the Sphinx
-BUSINESS & ECONOMICS / THE COLOR OF MONEY / $800 / Ireland's 1999 10-pound note showed this author in green against the brown Wicklow Hills & blue Dublin Bay:(James) Joyce
+BUSINESS & ECONOMICS / THE COLOR OF MONEY / $600 / A dark blue image of this spooky ancient riddler stares out from Egypt's 10-piastre note:the Sphinx|Sphinx
+BUSINESS & ECONOMICS / THE COLOR OF MONEY / $800 / Ireland's 1999 10-pound note showed this author in green against the brown Wicklow Hills & blue Dublin Bay:(James) Joyce|Joyce|James Joyce
 BUSINESS & ECONOMICS / THE COLOR OF MONEY / $1,000 / In 1982, this country issued a 5,000-zloty note featuring a green Frederic Chopin:Poland
 BUSINESS & ECONOMICS / AMERICAN BUSINESS / $200 / Miles Labs is owned by this W. German co., but Sterling Drug makes the brand of aspirin:Bayer
 BUSINESS & ECONOMICS / AMERICAN BUSINESS / $400 / After taking over this company, Thomas Watson ordered "THINK" signs placed in every company room:IBM
-BUSINESS & ECONOMICS / AMERICAN BUSINESS / $600 / It's known as "the AMEX" for short:the American Stock Exchange
+BUSINESS & ECONOMICS / AMERICAN BUSINESS / $600 / It's known as "the AMEX" for short:the American Stock Exchange|American Stock Exchange
 BUSINESS & ECONOMICS / AMERICAN BUSINESS / $800 / If you buy Yuban, Sanka, Brim, Maxim, or Maxwell House, you're getting your coffee from this co.:General Foods
 BUSINESS & ECONOMICS / AMERICAN BUSINESS / $1,000 / In 1859, the world's 1st successful oil well was drilled just outside this Penn. town:Titusville
 BUSINESS & ECONOMICS / BUSINESS PEOPLE / $200 / "Nobody doesn't like" this food corporation of which Brenda Barnes became CEO in 2005:Sara Lee
 BUSINESS & ECONOMICS / BUSINESS PEOPLE / $400 / Thank you Akio Morita, who didn't take over the family sake biz but co-founded this electronics giant instead:Sony
-BUSINESS & ECONOMICS / BUSINESS PEOPLE / $600 / In 1985 this Aussie-born mogul became a U.S. citizen to meet requirements for owning TV stations:(Rupert) Murdoch
-BUSINESS & ECONOMICS / BUSINESS PEOPLE / $800 / In 2008 this Texas oilman introduced a plan promoting oil alternatives such as natural gas & wind power:(T. Boone) Pickens
+BUSINESS & ECONOMICS / BUSINESS PEOPLE / $600 / In 1985 this Aussie-born mogul became a U.S. citizen to meet requirements for owning TV stations:(Rupert) Murdoch|Murdoch|Rupert Murdoch
+BUSINESS & ECONOMICS / BUSINESS PEOPLE / $800 / In 2008 this Texas oilman introduced a plan promoting oil alternatives such as natural gas & wind power:(T. Boone) Pickens|Pickens|T. Boone Pickens
 BUSINESS & ECONOMICS / BUSINESS PEOPLE / $1,000 / In 1901 this Hartford-born man financed the creation of U.S. Steel, the first billion-dollar company:J.P. Morgan
 BUSINESS & ECONOMICS / THE COMMON MARKET / VALUE N/A / Only permanent Common Market member whose official language doesn't use the Latin alphabet:Greece
 BUSINESS & ECONOMICS / AMERICAN BUSINESS / VALUE N/A / On Sept. 29, 2008 every stock in the S&P 500 dropped except this maker of comforting food, founded in 1869:Campbell's
@@ -1574,8 +1574,8 @@ BUSINESS & ECONOMICS / MONEY / $1,500 / This South American country uses the gui
 BUSINESS & ECONOMICS / MONEY / $1,000 / When Washington was inaugurated, the French ecu, featuring this ruling monarch, was circulating in the U.S.:Louis XVI
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $100 / It's the "rock" in Prudential's ads:Gibraltar
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / A high recognition factor prompted Lever Bros. to bring back the "Ta-ta-ta-da" ad for this:Imperial Margarine
-BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $300 / TV rights to it in 1980 cost $87 million; in 1984, $225 million; & for 1988, $300 million:the Olympics
-BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / In March 1986, a Pittsburgh car dealer gave Cadillac buyers these Eastern European cars, free:the Yugo
+BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $300 / TV rights to it in 1980 cost $87 million; in 1984, $225 million; & for 1988, $300 million:the Olympics|Olympics
+BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / In March 1986, a Pittsburgh car dealer gave Cadillac buyers these Eastern European cars, free:the Yugo|Yugo
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $500 / For the past 3 years her cosmetic co. has topped the Savvy magazine list of businesses run by women:Estée Lauder
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / VALUE N/A / The Welch's Company has its corporate headquarters in this Mass. town:Concord
 BUSINESS & ECONOMICS / BIG BUSINESS / $400 / In 1988, this FedEx rival got its own airline, now among the USA's 10 largest:UPS
@@ -1610,10 +1610,10 @@ BUSINESS & ECONOMICS / CORPORATE SHENANIGANS / $1,600 / In 2002 this communicati
 BUSINESS & ECONOMICS / CORPORATE SHENANIGANS / $2,000 / In the 1890s the U.S. government went after a sugar-refining monopoly under this new law:Sherman Antitrust Act
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / VALUE N/A / A 60-foot steel likeness of a transistor stands at its Holmdel, N.J. office:Bell Labs
 BUSINESS & ECONOMICS / IT'S THE ECONOMY, STUPID! / $200 / Of $3.75, $5.15 or $7.25, the current federal minimum hourly wage:$5.15
-BUSINESS & ECONOMICS / IT'S THE ECONOMY, STUPID! / $400 / The value of all goods & services produced within a country during a year makes up this, the GDP:the gross domestic product
-BUSINESS & ECONOMICS / IT'S THE ECONOMY, STUPID! / $600 / Created in 1914, this agency issues cease & desist orders against firms engaging in unlawful practices:the Federal Trade Commission
-BUSINESS & ECONOMICS / IT'S THE ECONOMY, STUPID! / $800 / Its past chairmen have included Thomas McCabe, Arthur Burns & Paul Volcker:the Federal Reserve
-BUSINESS & ECONOMICS / IT'S THE ECONOMY, STUPID! / $1,000 / The full title of Adam Smith's monumental 1776 work is "An Inquiry into the Nature and Causes of" this:the Wealth of Nations
+BUSINESS & ECONOMICS / IT'S THE ECONOMY, STUPID! / $400 / The value of all goods & services produced within a country during a year makes up this, the GDP:the gross domestic product|gross domestic product
+BUSINESS & ECONOMICS / IT'S THE ECONOMY, STUPID! / $600 / Created in 1914, this agency issues cease & desist orders against firms engaging in unlawful practices:the Federal Trade Commission|Federal Trade Commission
+BUSINESS & ECONOMICS / IT'S THE ECONOMY, STUPID! / $800 / Its past chairmen have included Thomas McCabe, Arthur Burns & Paul Volcker:the Federal Reserve|Federal Reserve
+BUSINESS & ECONOMICS / IT'S THE ECONOMY, STUPID! / $1,000 / The full title of Adam Smith's monumental 1776 work is "An Inquiry into the Nature and Causes of" this:the Wealth of Nations|Wealth of Nations
 BUSINESS & ECONOMICS / CORPORATE BRANDS / $400 / You can rent Lincolns & Volvos at Hertz; all 3 are owned by this automaker:Ford
 BUSINESS & ECONOMICS / CORPORATE BRANDS / $800 / This brewer tapped O'Doul's as a brand:Anheuser-Busch
 BUSINESS & ECONOMICS / CORPORATE BRANDS / $1,200 / This Iowa company can send its repairmen to fix its Magic Chef & Admiral appliances & its Hoover vacuums:Maytag
@@ -1656,15 +1656,15 @@ BUSINESS & ECONOMICS / ECONOMICS / $800 / This German researched his 1859 "Criti
 BUSINESS & ECONOMICS / ECONOMICS / $1,000 / Professor of Economics at the University of Chicago 1948-1982, he won a 1976 Nobel Prize:Milton Friedman
 BUSINESS & ECONOMICS / WORLD MONEY / VALUE N/A / Amounts on the banknotes in this country, one of the world's 10 largest, are in 17 different official languages:India
 BUSINESS & ECONOMICS / STARTING A LEGAL HOME BUSINESS / $200 / You might want to start with the S.B.A., this government administration:Small Business Administration
-BUSINESS & ECONOMICS / STARTING A LEGAL HOME BUSINESS / $400 / When a great idea hits you, protect yourself by getting a copyright, a patent or one of these registered product symbols:a trademark
-BUSINESS & ECONOMICS / STARTING A LEGAL HOME BUSINESS / $600 / Instead of buying equipment, you can arrange this type of long-term rental & write some of it off on your taxes:a lease
-BUSINESS & ECONOMICS / STARTING A LEGAL HOME BUSINESS / $800 / From the Latin for "that which is found", it's a detailed list of all your goods in stock for sale:an inventory
+BUSINESS & ECONOMICS / STARTING A LEGAL HOME BUSINESS / $400 / When a great idea hits you, protect yourself by getting a copyright, a patent or one of these registered product symbols:a trademark|trademark
+BUSINESS & ECONOMICS / STARTING A LEGAL HOME BUSINESS / $600 / Instead of buying equipment, you can arrange this type of long-term rental & write some of it off on your taxes:a lease|lease
+BUSINESS & ECONOMICS / STARTING A LEGAL HOME BUSINESS / $800 / From the Latin for "that which is found", it's a detailed list of all your goods in stock for sale:an inventory|inventory
 BUSINESS & ECONOMICS / STARTING A LEGAL HOME BUSINESS / $1,000 / After you make your millions, do this "watery" act to your assets, meaning to convert them all to cash:liquidate
 BUSINESS & ECONOMICS / CORPORATE HISTORIES / $200 / Before greeting cards, Hallmark's Joyce Hall made his mark selling these mail items with pictures on them:Postcards
 BUSINESS & ECONOMICS / CORPORATE HISTORIES / $400 / This partner of Warner began marketing Listerine in St. Louis in 1884:Jordan W. Lambert
 BUSINESS & ECONOMICS / CORPORATE HISTORIES / $600 / In 1984 Standard Oil of California changed its name & its stripes to this:Chevron
 BUSINESS & ECONOMICS / CORPORATE HISTORIES / $800 / Its May 1998 issue featured its new design— a full cover photo & the table of contents moved inside:Reader's Digest
-BUSINESS & ECONOMICS / CORPORATE HISTORIES / $1,000 / This Chicago newspaper company made the decision to light Wrigley Field for night games:The Tribune Company
+BUSINESS & ECONOMICS / CORPORATE HISTORIES / $1,000 / This Chicago newspaper company made the decision to light Wrigley Field for night games:The Tribune Company|Tribune Company
 BUSINESS & ECONOMICS / STOCK & TRADE / $200 / For everything else, there's MA, this company:MasterCard
 BUSINESS & ECONOMICS / STOCK & TRADE / $400 / If you want to snowboard or ski, go freestyle with KTO, this sporty company:K2
 BUSINESS & ECONOMICS / STOCK & TRADE / $600 / You can really clean up with this company, WHR:Whirlpool
@@ -1683,13 +1683,13 @@ BUSINESS & ECONOMICS / MONEY / $400 / 1996 Nobel Prizes carried monetary awards 
 BUSINESS & ECONOMICS / MONEY / $500 / 100 centimos make up one unit of this Spanish currency:Peseta
 BUSINESS & ECONOMICS / THE ECONOMY / $200 / Theories that try to explain this steady rise of prices include cost-push & demand-pull:inflation
 BUSINESS & ECONOMICS / THE ECONOMY / $400 / From the Latin for "support", it's a benefit given by the government to individuals in the form of cash or a tax reduction:subsidy
-BUSINESS & ECONOMICS / THE ECONOMY / $600 / (<a href="http—//www.j-archive.com/media/2011-12-21_J_24.jpg" target="_blank">Kelly of the Clue Crew shows a graph on the monitor.</a>) Enacted in 1917 for World War I bonds, the limit known as this has been raised by Congress many times, yet when reached in 2011, its need to be increased caused quite a stir:the debt ceiling
+BUSINESS & ECONOMICS / THE ECONOMY / $600 / (<a href="http—//www.j-archive.com/media/2011-12-21_J_24.jpg" target="_blank">Kelly of the Clue Crew shows a graph on the monitor.</a>) Enacted in 1917 for World War I bonds, the limit known as this has been raised by Congress many times, yet when reached in 2011, its need to be increased caused quite a stir:the debt ceiling|debt ceiling
 BUSINESS & ECONOMICS / THE ECONOMY / $800 / In May 1953 the average rate of this was only 2.5%, in Sept. 2011, it was 9.1%:unemployment
-BUSINESS & ECONOMICS / THE ECONOMY / $1,000 / In a May 2011 interview, Steve Forbes called for a return to this to stabilize the value of the dollar:the gold standard
-BUSINESS & ECONOMICS / MONEY MATTERS / $200 / Hey big spender--set aside a few bucks for the future in one of these, an IRA for short:an individual retirement account
+BUSINESS & ECONOMICS / THE ECONOMY / $1,000 / In a May 2011 interview, Steve Forbes called for a return to this to stabilize the value of the dollar:the gold standard|gold standard
+BUSINESS & ECONOMICS / MONEY MATTERS / $200 / Hey big spender--set aside a few bucks for the future in one of these, an IRA for short:an individual retirement account|individual retirement account
 BUSINESS & ECONOMICS / MONEY MATTERS / $400 / In 1976 Bank Americard got this new name with an international flavor:Visa
 BUSINESS & ECONOMICS / MONEY MATTERS / $600 / If a stock symbol has more than 3 letters, like MSFT, this company, it's probably on the NASDAQ, not the NYSE:Microsoft
-BUSINESS & ECONOMICS / MONEY MATTERS / $800 / Applying for college? Consider going for one of these $4,000 grants, named for a Rhode Island senator in 1980:a Pell grant
+BUSINESS & ECONOMICS / MONEY MATTERS / $800 / Applying for college? Consider going for one of these $4,000 grants, named for a Rhode Island senator in 1980:a Pell grant|Pell grant
 BUSINESS & ECONOMICS / MONEY MATTERS / $1,000 / The bonds issued by over 95% of U.S. companies are noninvestment grade, less respectfully called these:junk
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / Although the NYSE is considered to be on this street, its main building is actually located on Broad Street:Wall Street
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $800 / In 1943 the son of this Wisconsin-born architect sold the rights to his creation Lincoln Logs to Playskool:Frank Lloyd Wright
@@ -1706,26 +1706,26 @@ BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $100 / This No. 1 U.S. bleach compa
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / When this soda company jokingly offered a Harrier jet for 7 million points, John Leonard tried to claim it:Pepsi
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $300 / In 1993 Louis V. Gerstner became the first outsider to head this computer giant:IBM
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / Delta Airlines moved its headquarters from Monroe, La. to this city in 1941:Atlanta, Georgia
-BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $500 / This 825,000 acre Texas ranch introduced the Santa Cruz, a new breed of beef cattle, in 1995:The King Ranch
+BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $500 / This 825,000 acre Texas ranch introduced the Santa Cruz, a new breed of beef cattle, in 1995:The King Ranch|King Ranch
 BUSINESS & ECONOMICS / FINANCE WITH DAVID FABER / $200 / (<a href="http—//www.j-archive.com/media/2011-12-06_J_30.jpg" target="_blank">David Faber gives the clue from the set of <i>The Faber Report</i>.</a>) The large, deferred payment due at the end of a type of low-interest mortgage loan is known as this "inflatable" term:balloon
-BUSINESS & ECONOMICS / FINANCE WITH DAVID FABER / $400 / (<a href="http—//www.j-archive.com/media/2011-12-06_J_28.jpg" target="_blank">David Faber gives the clue from the set of <i>The Faber Report</i>.</a>) Payment in the form of additional shares in a company is a stock this; unlike a cash one, it's usually not taxed until sold:a dividend
+BUSINESS & ECONOMICS / FINANCE WITH DAVID FABER / $400 / (<a href="http—//www.j-archive.com/media/2011-12-06_J_28.jpg" target="_blank">David Faber gives the clue from the set of <i>The Faber Report</i>.</a>) Payment in the form of additional shares in a company is a stock this; unlike a cash one, it's usually not taxed until sold:a dividend|dividend
 BUSINESS & ECONOMICS / FINANCE WITH DAVID FABER / $600 / (<a href="http—//www.j-archive.com/media/2011-12-06_J_27.jpg" target="_blank">David Faber gives the clue from the set of <i>The Faber Report</i>.</a>) In May 2007 I broke the news that an unsolicited $60 a share offer for Dow Jones was made by News Corp., controlled by this man:Rupert Murdoch
 BUSINESS & ECONOMICS / FINANCE WITH DAVID FABER / $1,000 / (<a href="http—//www.j-archive.com/media/2011-12-06_J_26.jpg" target="_blank">David Faber gives the clue from the set of <i>The Faber Report</i>.</a>) These funds get their name from the practice of balancing long and short positions to reduce risk; today, with minimum investments often as much as $1 million, they're more aggressive:hedge funds
 BUSINESS & ECONOMICS / FINANCE WITH DAVID FABER / $1,000 / (<a href="http—//www.j-archive.com/media/2011-12-06_J_25.jpg" target="_blank">David Faber gives the clue from the set of <i>The Faber Report</i>.</a>) As of 2011 this 2-word tax on profits from the sale of an asset such as a stock generally maxed out at 15%; D.C. loves to fight about it:capital gains
 BUSINESS & ECONOMICS / MONEY / VALUE N/A / The first of a series of 50 new U.S. quarters, released in January 1999, honored this state:Delaware
 BUSINESS & ECONOMICS / THERE'S NO BUSINESS / $200 / The power went out on this Houston company when it declared bankruptcy in December 2001:Enron
-BUSINESS & ECONOMICS / LIKE SHOW BUSINESS / $200 / In the '70s Jon Landau wrote he saw rock & roll's future & its name was this Jersey guy; guess he was right:(Bruce) Springsteen
+BUSINESS & ECONOMICS / LIKE SHOW BUSINESS / $200 / In the '70s Jon Landau wrote he saw rock & roll's future & its name was this Jersey guy; guess he was right:(Bruce) Springsteen|Springsteen|Bruce Springsteen
 BUSINESS & ECONOMICS / THERE'S NO BUSINESS / $400 / This airline's "Friendly Skies" were darkened by its Dec. 2002 bankruptcy:United Airlines
 BUSINESS & ECONOMICS / LIKE SHOW BUSINESS / $400 / 1930's "Anna Christie" was advertised with the line "Garbo" does this:talks
 BUSINESS & ECONOMICS / THERE'S NO BUSINESS / $600 / In Jan. 2002 this undersea fiber optic telecom co. founded by Gary Winnick sank beneath the bankruptcy waves:Global Crossing
-BUSINESS & ECONOMICS / LIKE SHOW BUSINESS / $600 / Opening at No. 1 at the box office in 2004, a prequel to this 1973 horror flick really "turned some heads":The Exorcist
+BUSINESS & ECONOMICS / LIKE SHOW BUSINESS / $600 / Opening at No. 1 at the box office in 2004, a prequel to this 1973 horror flick really "turned some heads":The Exorcist|Exorcist
 BUSINESS & ECONOMICS / THERE'S NO BUSINESS / $800 / $11 billion in alleged fraud might've played a tiny part in this long-distance co.'s July 2002 bankruptcy:WorldCom
 BUSINESS & ECONOMICS / LIKE SHOW BUSINESS / $800 / Imitation gruel & "Non-Toxic Kologne" are endorsed by this "Simpsons" "k"lown:Krusty
 BUSINESS & ECONOMICS / THERE'S NO BUSINESS / $1,000 / Conspiracy & fraud led to a June 2002 "reorganization" of this cable co. led by the Rigas family:Adelphia
 BUSINESS & ECONOMICS / LIKE SHOW BUSINESS / $1,000 / In 1992 Rene Echevarria wrote the classic "I, Borg" episode of this Patrick Stewart series:Star Trek— The Next Generation
 BUSINESS & ECONOMICS / BUSINESS / $200 / The Kirin & Asahi brewing companies are headquartered in this city:Tokyo
 BUSINESS & ECONOMICS / BUSINESS / $400 / In 1983 this elevator company moved its operations out of Yonkers after 130 years there:Otis
-BUSINESS & ECONOMICS / BUSINESS / $600 / He might have rotated in his grave when the company he founded was sold to Bridgestone in the 1980s:(Harvey) Firestone
+BUSINESS & ECONOMICS / BUSINESS / $600 / He might have rotated in his grave when the company he founded was sold to Bridgestone in the 1980s:(Harvey) Firestone|Firestone|Harvey Firestone
 BUSINESS & ECONOMICS / BUSINESS / $800 / Future Michigan governor George Romney headed this merger-created car company from 1954 to 1962:American Motors
 BUSINESS & ECONOMICS / BUSINESS / $1,000 / HCA, co-founded by Bill Frist's father, Thomas, stands for this "corporation of America":Hospital
 BUSINESS & ECONOMICS / ECONOMICS / $400 / This Georgian succeeded Alan Greenspan as Chairman of the Fed:Ben Bernanke
@@ -1766,7 +1766,7 @@ BUSINESS & ECONOMICS / A HEAD FOR BUSINESS / $400 / Idaho billionaire J.R. Simpl
 BUSINESS & ECONOMICS / A HEAD FOR BUSINESS / $800 / A pregnant Ethel Gant, unable to fit into girdle or garter, gave her textile-executive husband the idea for this garment:panty hose
 BUSINESS & ECONOMICS / A HEAD FOR BUSINESS / $1,200 / Hilton is a last name; this brand now on Regency Hotels was the first name of Mr. Von Dehn:Hyatt
 BUSINESS & ECONOMICS / A HEAD FOR BUSINESS / $1,000 / Paul Galvin started making car radios -- motorized Victrolas, you might say -- under this name:Motorola
-BUSINESS & ECONOMICS / A HEAD FOR BUSINESS / $2,000 / These brothers ran a movie theater before going into production with Miramax:the Weinsteins
+BUSINESS & ECONOMICS / A HEAD FOR BUSINESS / $2,000 / These brothers ran a movie theater before going into production with Miramax:the Weinsteins|Weinsteins
 BUSINESS & ECONOMICS / MONKEY BUSINESS / $200 / This title character of classic children's stories lived in Africa until he met the man with the yellow hat:Curious George
 BUSINESS & ECONOMICS / MONKEY BUSINESS / $400 / Ben & Jerry's Chunky Monkey is this flavor ice cream with fudge chunks & walnuts:banana
 BUSINESS & ECONOMICS / MONKEY BUSINESS / $600 / The Powerpuff Girls battle this megalomaniacal monkey with a rhyming name:Mojo Jojo
@@ -1789,19 +1789,19 @@ BUSINESS & ECONOMICS / BROTHERS IN BUSINESS / $600 / Last name of little ole win
 BUSINESS & ECONOMICS / BROTHERS IN BUSINESS / $800 / Last name of Walter & Arthur, who partnered up with William Harley in 1903:Davidson
 BUSINESS & ECONOMICS / BROTHERS IN BUSINESS / $1,000 / Under this name the Hassenfeld brothers branched out into the toy business in the 1940s:Hasbro
 BUSINESS & ECONOMICS / MIND YOUR OWN BUSINESS / $200 / This motorcycle manufacturer sponsors an owners group called H.O.G.:Harley-Davidson
-BUSINESS & ECONOMICS / MIND YOUR OWN BUSINESS / $400 / XJ6 & XKE are models of this car:the Jaguar
+BUSINESS & ECONOMICS / MIND YOUR OWN BUSINESS / $400 / XJ6 & XKE are models of this car:the Jaguar|Jaguar
 BUSINESS & ECONOMICS / MIND YOUR OWN BUSINESS / $1,000 / This fast-food chain got its name from a character in "The French Connection":Popeyes
 BUSINESS & ECONOMICS / MIND YOUR OWN BUSINESS / $800 / This chain owned by The Gap began selling its dog supply line of canine fashions, accessories & toys in 2001:Old Navy
 BUSINESS & ECONOMICS / MIND YOUR OWN BUSINESS / $1,000 / Based in Laufen, Switzerland, this company makes cough drops & breath mints from Alpine herbs:Ricola
-BUSINESS & ECONOMICS / YOU CAN BANK ON IT / $400 / Making a "jumbo" one of these can be risky; banks have reserves to cover losses on bad ones:a loan
+BUSINESS & ECONOMICS / YOU CAN BANK ON IT / $400 / Making a "jumbo" one of these can be risky; banks have reserves to cover losses on bad ones:a loan|loan
 BUSINESS & ECONOMICS / YOU CAN BANK ON IT / $800 / A 1987 law says you can only sign for this purpose on the top 1 1/2 inches of the back of a check:endorsing it
 BUSINESS & ECONOMICS / YOU CAN BANK ON IT / $1,200 / This word for a bank officer in charge of assets can also mean "to fire":cashier
 BUSINESS & ECONOMICS / YOU CAN BANK ON IT / $1,600 / In its "pursuit" of assets, this historic banking name is now combined with the name of J.P. Morgan:Chase
 BUSINESS & ECONOMICS / YOU CAN BANK ON IT / $2,000 / (<a href="http—//www.j-archive.com/media/2006-05-29_DJ_25.jpg" target="_blank">Jimmy of the Clue Crew "checks" in with a little something for Brad Rutter.</a>) These numbers which allow the U.S. to process 40 billion checks a year are part of a 50 year-old system called <a href="http—//www.j-archive.com/media/2006-05-29_DJ_25a.jpg" target="_blank">MICR</a>, or "magnetic ink" this:character recognition
-BUSINESS & ECONOMICS / STOCK LINGO / $400 / A distribution of earnings to shareholders is called this; "Father" had a "little" one:a dividend
-BUSINESS & ECONOMICS / STOCK LINGO / $800 / Dickens title adjective for a fund operated by an investment company, with stocks, bonds & other interests:a mutual fund
+BUSINESS & ECONOMICS / STOCK LINGO / $400 / A distribution of earnings to shareholders is called this; "Father" had a "little" one:a dividend|dividend
+BUSINESS & ECONOMICS / STOCK LINGO / $800 / Dickens title adjective for a fund operated by an investment company, with stocks, bonds & other interests:a mutual fund|mutual fund
 BUSINESS & ECONOMICS / STOCK LINGO / $1,200 / This Greek letter measures how much a stock has risen or fallen over a one-year period:alpha
-BUSINESS & ECONOMICS / STOCK LINGO / $1,600 / This type of account allows an investor to buy securities on credit provided by the broker:the margin account
+BUSINESS & ECONOMICS / STOCK LINGO / $1,600 / This type of account allows an investor to buy securities on credit provided by the broker:the margin account|margin account
 BUSINESS & ECONOMICS / STOCK LINGO / $2,000 / Selling a security that you borrow rather than own, hoping the price drops, is this "selling" often frowned upon:selling short
 BUSINESS & ECONOMICS / MONEY & FINANCE / $200 / In most cases, these payments made to a former spouse stop when the spouse remarries:alimony
 BUSINESS & ECONOMICS / MONEY & FINANCE / $400 / Fixed or liquid, it's anything of value you own:asset
@@ -1814,15 +1814,15 @@ BUSINESS & ECONOMICS / BRAND NAMES / $800 / We don't know the first name of this
 BUSINESS & ECONOMICS / BRAND NAMES / $1,200 / Still available today, a shampoo brand that was popular in the '70s is called "Gee, Your Hair Smells" this:Terrific
 BUSINESS & ECONOMICS / BRAND NAMES / $2,200 / In the 1830s these 2 druggists in Worcester made a sauce & put their names on it:Lea & Perrins
 BUSINESS & ECONOMICS / BRAND NAMES / $2,000 / The name of this decaf coffee is a contraction of the French words for "without caffeine":Sanka
-BUSINESS & ECONOMICS / BRAND NAMES / $200 / It "takes a licking and keeps on ticking":a Timex
+BUSINESS & ECONOMICS / BRAND NAMES / $200 / It "takes a licking and keeps on ticking":a Timex|Timex
 BUSINESS & ECONOMICS / BRAND NAMES / $400 / When Anheuser-Busch introduced this beer in the 1870's, it was fermented twice & pasteurized:Budweiser
 BUSINESS & ECONOMICS / BRAND NAMES / $600 / Kraft makes hot cereals called Cream of Rice & Cream of this:Wheat
 BUSINESS & ECONOMICS / BRAND NAMES / $800 / Founded in 1914, the American Pop Corn Company makes this "happy" brand of popcorn, America's first:Jolly Time
 BUSINESS & ECONOMICS / BRAND NAMES / $1,000 / This fruit drink brand tells you to "unleash the power of the sun":Sunny Delight
 BUSINESS & ECONOMICS / BUSINESS NAMES / $600 / In 1920 Walter Bowes might have said "After You!" to this man when they made America's first postage meters:Arthur Pitney
 BUSINESS & ECONOMICS / BUSINESS NAMES / $1,000 / This CEO is the "Apple" of Pixar Animation Studios' eye, along with its hit "Toy Story":Steve Jobs
-BUSINESS & ECONOMICS / ECONOMICS / $400 / In some countries you may get more for your dollar than the official exchange rate in this "colorful" arena:the black market
-BUSINESS & ECONOMICS / ECONOMICS / $800 / The corporate, financial & personal sectors make up this sector of the economy:the private sector
+BUSINESS & ECONOMICS / ECONOMICS / $400 / In some countries you may get more for your dollar than the official exchange rate in this "colorful" arena:the black market|black market
+BUSINESS & ECONOMICS / ECONOMICS / $800 / The corporate, financial & personal sectors make up this sector of the economy:the private sector|private sector
 BUSINESS & ECONOMICS / ECONOMICS / $1,200 / Around 600 B.C. the island of Aegina introduced these items to Greek economic life:coins
 BUSINESS & ECONOMICS / ECONOMICS / $8,000 / This 2-word labor level has been the goal of many; a 1978 Act of Congress named for it actually settles for 96%:full employment
 BUSINESS & ECONOMICS / ECONOMICS / $2,000 / In 2005 Americans didn't put money away but spent all they earned & more, for the 1st negative rate of this since 1933:savings
@@ -1840,7 +1840,7 @@ BUSINESS & ECONOMICS / LAWYERS, GUNS & MONEY / $400 / It's a malt liquor, a gun 
 BUSINESS & ECONOMICS / LAWYERS, GUNS & MONEY / $800 / This lawyer went to high school with Dustin Hoffman, repped Michael Jackson &, from time to time, indulges in rhyme:Johnnie Cochran
 BUSINESS & ECONOMICS / LAWYERS, GUNS & MONEY / $1,200 / This movie cop said, "This is a .44 Magnum, the most powerful handgun in the world and would blow your head clean off":Dirty Harry
 BUSINESS & ECONOMICS / LAWYERS, GUNS & MONEY / $1,600 / This lawyer & author seen here clerked for Supreme Court justice Arthur Goldberg in 1963:Alan Dershowitz
-BUSINESS & ECONOMICS / LAWYERS, GUNS & MONEY / $2,000 / Taking a bullet for the chief exec isn't enough; this Treasury Dept. division also goes after counterfeiters:the Secret Service
+BUSINESS & ECONOMICS / LAWYERS, GUNS & MONEY / $2,000 / Taking a bullet for the chief exec isn't enough; this Treasury Dept. division also goes after counterfeiters:the Secret Service|Secret Service
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / U.S. pioneers in this industry include Little, Brown & Co., 1837 & Houghton Mifflin Co., 1832:Publishing
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / Nestle became "contented" when it acquired this company in 1985:Carnation
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $600 / These new Nabisco animal cookies were almost called "Grrrrahams":Teddy Grahams
@@ -1850,14 +1850,14 @@ BUSINESS & ECONOMICS / THE NEW YORK TIMES BUSINESS / $200 / The N.Y. Times quest
 BUSINESS & ECONOMICS / THE NEW YORK TIMES BUSINESS / $400 / This 185-nation agency agreed to lend $100 billion to healthy countries that are having trouble borrowing money:IMF (the International Monetary Fund)
 BUSINESS & ECONOMICS / THE NEW YORK TIMES BUSINESS / $600 / The Times said that with stocks, the price-to-this ratio should average about 16; it was at 27 as of 2007:earnings
 BUSINESS & ECONOMICS / THE NEW YORK TIMES BUSINESS / $1,000 / This N.Y. attorney general, son of a former governor, warned against bonuses for bankers who took federal funds:Andrew Cuomo
-BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / VALUE N/A / It's the biggest single customer of the domestic airline industry, using about 15,000 flights a day:the US Postal Service
+BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / VALUE N/A / It's the biggest single customer of the domestic airline industry, using about 15,000 flights a day:the US Postal Service|US Postal Service
 BUSINESS & ECONOMICS / COMPANY NAME ORIGINS / $200 / The "Al" in Alcoa stands for this:aluminum
 BUSINESS & ECONOMICS / COMPANY NAME ORIGINS / $400 / Mitch Kapor named this computer software company after the yoga position also known as the padmasana:Lotus
 BUSINESS & ECONOMICS / COMPANY NAME ORIGINS / $600 / This TV production company's name is its TV host owner's first name backwards:Harpo
 BUSINESS & ECONOMICS / COMPANY NAME ORIGINS / $2,000 / This stolen vehicle recovery company's name is a play on a word meaning to steal a vehicle:LoJack
 BUSINESS & ECONOMICS / COMPANY NAME ORIGINS / $1,000 / South Korea's second-largest auto manufacturer, its 3-letter name means "rising from Asia":Kia
 BUSINESS & ECONOMICS / BUSINESS PAIRINGS / VALUE N/A / The names of 2 men, 1 born in Germany in 1834 & 1 in Kansas in 1875, were joined in this company name lasting 1998-2007:Daimler-Chrysler
-BUSINESS & ECONOMICS / WORLD BUSINESS / VALUE N/A / The offices of N.M. Rothschild in London fix this twice every weekday, at 10—30 A.M. & 3 P.M.:the price of gold
+BUSINESS & ECONOMICS / WORLD BUSINESS / VALUE N/A / The offices of N.M. Rothschild in London fix this twice every weekday, at 10—30 A.M. & 3 P.M.:the price of gold|price of gold
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $200 / This company serving about 30 million customers features the following in its ads ((actor walking across the <i>Jeopardy!</i> stage) <i>Can you hear me now? Good! Can you hear me now? Good!</i>):Verizon Wireless
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $400 / It was once described as 2 "beautifully embossed, choc. flavored wafers with a rich cream filling":Oreo cookies
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $600 / This Australian-born moguls's first U.S. newspaper acquisition was the San Antonio Express & News:Rupert Murdoch
@@ -1865,19 +1865,19 @@ BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $800 / The "K" in K-Mart's name sta
 BUSINESS & ECONOMICS / BUSINESS & INDUSTRY / $1,000 / The lion on this French auto company's logo was adopted from Belfort, the city where an early model was made:Peugeot
 BUSINESS & ECONOMICS / WE NEED THE MONEY / $400 / When these 2 countries were reunited, the ostmark was eliminated:East & West Germany
 BUSINESS & ECONOMICS / WE NEED THE MONEY / $800 / Before the euro, the money seen <a href="http—//www.j-archive.com/media/2006-09-28_DJ_12.jpg" target="_blank">here</a> was the currency of this country:Greece
-BUSINESS & ECONOMICS / WE NEED THE MONEY / $1,200 / When shopping in Cairo, it's important to know that 100 piastres make up this unit of Egyptian currency:the Egyptian pound
-BUSINESS & ECONOMICS / WE NEED THE MONEY / $1,600 / It's the unit of currency of the bill seen <a href="http—//www.j-archive.com/media/2006-09-28_DJ_14.jpg" target="_blank">here</a>:a ruble
-BUSINESS & ECONOMICS / WE NEED THE MONEY / $2,000 / Like its much larger neighbor Saudi Arabia, Qatar uses the currency called this:the rial
+BUSINESS & ECONOMICS / WE NEED THE MONEY / $1,200 / When shopping in Cairo, it's important to know that 100 piastres make up this unit of Egyptian currency:the Egyptian pound|Egyptian pound
+BUSINESS & ECONOMICS / WE NEED THE MONEY / $1,600 / It's the unit of currency of the bill seen <a href="http—//www.j-archive.com/media/2006-09-28_DJ_14.jpg" target="_blank">here</a>:a ruble|ruble
+BUSINESS & ECONOMICS / WE NEED THE MONEY / $2,000 / Like its much larger neighbor Saudi Arabia, Qatar uses the currency called this:the rial|rial
 BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $200 / Before the Euro, 100 groschen in Austria made one of these, abbreviated S or SCH:shilling
 BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $400 / In 1994 a portrait of this author whose father went to debtor's prison was put on the British 10-pound note:Charles Dickens
 BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $600 / Norfolk Island & the Republic of Kiribati use this country's dollar:Australia
 BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $800 / This tiny country, whose capital is Vaduz, uses the Swiss franc as capital:Liechtenstein
 BUSINESS & ECONOMICS / MONEY, MONEY, MONEY / $1,000 / Unit of currency used by the greatest number of Arab countries:dinar
-BUSINESS & ECONOMICS / WAYS TO LOSE MONEY / $200 / It rhymes with dwindle, & your money will dwindle if you fall for one:a swindle
+BUSINESS & ECONOMICS / WAYS TO LOSE MONEY / $200 / It rhymes with dwindle, & your money will dwindle if you fall for one:a swindle|swindle
 BUSINESS & ECONOMICS / WAYS TO LOSE MONEY / $400 / A proverbial mistake is buying swampland in this state, maybe around Sunniland:Florida
 BUSINESS & ECONOMICS / WAYS TO LOSE MONEY / $600 / Add "D" to a word for sheep's wool & you've been this, meaning taken:fleeced
-BUSINESS & ECONOMICS / WAYS TO LOSE MONEY / $800 / This sensory word follows "soft"' to mean someone easy to take advantage of:a soft touch
-BUSINESS & ECONOMICS / WAYS TO LOSE MONEY / $1,000 / This phrase for a house that keeps needing costly repairs is also the name of a home improvement radio show:a money pit
+BUSINESS & ECONOMICS / WAYS TO LOSE MONEY / $800 / This sensory word follows "soft"' to mean someone easy to take advantage of:a soft touch|soft touch
+BUSINESS & ECONOMICS / WAYS TO LOSE MONEY / $1,000 / This phrase for a house that keeps needing costly repairs is also the name of a home improvement radio show:a money pit|money pit
 BUSINESS & ECONOMICS / THE NEW YORK TIMES BUSINESS / $200 / Union Pacific, HP & this Atlanta-based beverage company voted to impose limits on executive severance packages:Coca-Cola
 BUSINESS & ECONOMICS / THE NEW YORK TIMES BUSINESS / $400 / This retailer's stock went up when it merged with Kmart, but it has room to improve operationally:Sears
 BUSINESS & ECONOMICS / THE NEW YORK TIMES BUSINESS / $600 / Wal-Mart has been compared to this early grocery chain whose name goes back to 2 oceans:A&P

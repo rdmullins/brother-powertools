@@ -10,7 +10,7 @@
 - [x] Launch bwbasic
 - [ ] Clean up library menus - couple of dead links for card generation
 - [ ] Add 'Research' menu with databases (JStor, ProQuest, Newspapers.com, Scribd)
-- [ ] Add options to Internet menu - Gopher, Databases, Text Archives
+- [x] Add options to Internet menu - Gopher, Databases, Text Archives
 - [ ] Is Usenet still around?
 - [ ] Custom interface for H-Net
 - [x] Wiktionary
@@ -27,5 +27,5 @@
 - [x] Expose Linux connection for wifi modem use
 - [x] Add read-on-screen (and search) to Gutenberg books
 - [ ] Email Infokat record
-- [ ] Refactor Wikipedia module to allow search
-- [ ] Build additional Jeopardy! quiz modules
+- [x] Refactor Wikipedia module to allow search
+- [x] Build additional Jeopardy! quiz modules
