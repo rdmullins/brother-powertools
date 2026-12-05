@@ -274,9 +274,11 @@ static void display_directory(GopherEntry entries[],
     }
 
     printf("\n");
-    printf("+-------------------------------------------+\n");
-    printf("|                 GOPHER                    |\n");
-    printf("+-------------------------------------------+\n");
+    printf("===========================================\n");
+    printf("           brother PowerTools\n");
+    printf("                 Gopher\n");
+    printf("===========================================\n");
+
 
     if (count == 0) {
         printf("| No menu entries found.                    |\n");
@@ -299,15 +301,15 @@ static void display_directory(GopherEntry entries[],
                entries[i].display);
     }
 
-    printf("+-------------------------------------------+\n");
+    printf("==========================================\n");
 
     if (end < count) {
-        printf("| N. Next page                              |\n");
+        printf(" N. Next page\n");
     }
 
-    printf("| B. Back                                   |\n");
-    printf("| Q. Quit Gopher                            |\n");
-    printf("+-------------------------------------------+\n");
+    printf(" B. Back\n");
+    printf(" Q. Quit Gopher\n");
+    printf("==========================================\n");
 }
 
 
@@ -387,9 +389,10 @@ void gopher_menu(void)
          */
         if (strchr(response, '\t') == NULL) {
             printf("\n");
-            printf("+-------------------------------------------+\n");
-            printf("|                 GOPHER                    |\n");
-            printf("+-------------------------------------------+\n\n");
+            printf("==========================================\n");
+            printf("           brother PowerTools\n");
+            printf("                 Gopher                    \n");
+            printf("==========================================\n\n");
 
             display_text(response);
 
@@ -464,9 +467,10 @@ void gopher_menu(void)
                 }
 
                 printf("\n");
-                printf("+-------------------------------------------+\n");
-                printf("|                 GOPHER                    |\n");
-                printf("+-------------------------------------------+\n\n");
+                printf("==========================================\n");
+                printf("           brother PowerTools\n");
+                printf("                 Gopher                    \n");
+                printf("==========================================\n\n");
 
                 display_text(text);
 
