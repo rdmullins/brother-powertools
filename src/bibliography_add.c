@@ -89,18 +89,20 @@ static int bibliography_edit_field(BibliographyRecord *record)
 
     for (;;) {
         printf("\n");
-        printf("EDIT BIBLIOGRAPHY ENTRY\n");
-        printf("-----------------------\n");
-
-        display_edit_value("1. Type:", record->type);
-        display_edit_value("2. Author:", record->author);
-        display_edit_value("3. Title:", record->title);
-        display_edit_value("4. Journal:", record->journal);
-        display_edit_value("5. Place:", record->place);
-        display_edit_value("6. Publisher:", record->publisher);
-        display_edit_value("7. Institution:", record->institution);
-        display_edit_value("8. Report No.:", record->report_number);
-        display_edit_value("9. Division:", record->division);
+        printf("========================================\n");
+        printf("             brother PowerTools         \n");
+        printf("             Edit Bibliography          \n");
+        printf("========================================\n");
+        
+        display_edit_value(" 1. Type:", record->type);
+        display_edit_value(" 2. Author:", record->author);
+        display_edit_value(" 3. Title:", record->title);
+        display_edit_value(" 4. Journal:", record->journal);
+        display_edit_value(" 5. Place:", record->place);
+        display_edit_value(" 6. Publisher:", record->publisher);
+        display_edit_value(" 7. Institution:", record->institution);
+        display_edit_value( "8. Report No.:", record->report_number);
+        display_edit_value( "9. Division:", record->division);
         display_edit_value("10. Volume:", record->volume);
         display_edit_value("11. Issue:", record->issue);
         display_edit_value("12. Date:", record->date);
@@ -240,9 +242,11 @@ void bibliography_add_from_catalog(void)
     memset(&record, 0, sizeof(record));
 
     printf("\n");
-    printf("Add from Catalog\n");
-    printf("----------------\n");
-
+    printf("========================================\n");
+    printf("           brother PowerTools           \n");
+    printf("   Add Bibliography Entry from Catalog  \n");
+    printf("========================================\n");
+    printf("\n");
     printf("Search catalog: ");
 
     if (fgets(query, sizeof(query), stdin) == NULL) {
@@ -271,8 +275,10 @@ void bibliography_add_from_catalog(void)
         return;
     }
 
-    printf("\nCATALOG RESULTS\n");
-    printf("----------------\n");
+    printf("=========================================\n");
+    printf("           brother PowerTools            \n");
+    printf("            Catalog Results\n");
+    printf("=========================================\n");
 
     for (int i = 0; i < count; i++) {
         display_catalog_result(&results[i], i + 1);
@@ -379,10 +385,11 @@ if (citation_generate(&record,
     printf("\nUnable to generate citation.\n");
     return;
 }
-
-    printf("\nBibliography Record\n");
-    printf("-------------------\n");
-
+    printf("=========================================\n");
+    printf("           brother PowerTools            \n");
+    printf("          Bibliography Record            \n");
+    printf("=========================================\n");
+    
     bibliography_display(&record);
 
     printf("\nAdd this entry? (y/n): ");

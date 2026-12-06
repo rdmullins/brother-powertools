@@ -50,9 +50,10 @@ static int catalog_add_select_subjects(const OpenLibraryBook *book,
         printf("\nNo subjects were returned by Open Library.\n");
         return 0;
     }
-
-    printf("\nSubjects found\n");
-    printf("--------------\n");
+    printf("========================================\n");
+    printf("           brother PowerTools           \n");
+    printf("             Subjects Found             \n");
+    printf("========================================\n");
 
     for (int i = 0; i < book->subject_count; i++) {
         printf("%2d. %s\n",
@@ -107,8 +108,11 @@ static void catalog_add_by_isbn(void)
     char answer;
 
     printf("\n");
-    printf("Add Book by ISBN\n");
-    printf("----------------\n");
+    printf("========================================\n");
+    printf("           brother PowerTools           \n");
+    printf("            Add Book by ISBN            \n");
+    printf("========================================\n");
+    printf("\n");
     printf("ISBN: ");
 
     if (scanf("%31s", isbn) != 1) {
@@ -123,8 +127,11 @@ static void catalog_add_by_isbn(void)
         return;
     }
 
-    printf("\nBook Found\n");
-    printf("----------\n");
+    printf("========================================\n");
+    printf("           brother PowerTools           \n");
+    printf("               Book Found               \n");
+    printf("========================================\n");
+    printf("\n");
     printf("ISBN:      %s\n", book.isbn);
     printf("Author:    %s\n", book.author);
     printf("Title:     %s\n", book.title);
@@ -191,8 +198,11 @@ static void catalog_add_by_isbn(void)
 
     record.location[sizeof(record.location) - 1] = '\0';
 
-    printf("\nCatalog Record\n");
-    printf("--------------\n");
+    printf("========================================\n");
+    printf("           brother PowerTools           \n");
+    printf("             Catalog Record             \n");
+    printf("========================================\n");
+    printf("\n");
     catalog_display(&record);
 
     printf("\nSave this record? (y/n): ");
@@ -225,9 +235,11 @@ static void catalog_add_manual(void)
     memset(&record, 0, sizeof(record));
 
     printf("\n");
-    printf("Add Book Manually\n");
-    printf("-----------------\n");
-
+    printf("========================================\n");
+    printf("           brother PowerTools           \n");
+    printf("           Add Book Manually            \n");
+    printf("========================================\n");
+    
     /*
      * catalog_add_menu() entered this function via scanf(),
      * so consume its trailing newline before using fgets().
@@ -284,8 +296,11 @@ static void catalog_add_manual(void)
 
     record.id[sizeof(record.id) - 1] = '\0';
 
-    printf("\nCatalog Record\n");
-    printf("--------------\n");
+    printf("========================================\n");
+    printf("           brother PowerTools           \n");
+    printf("             Catalog Record             \n");
+    printf("========================================\n");
+    printf("\n");
 
     catalog_display(&record);
 
@@ -316,11 +331,14 @@ void catalog_add_menu(void)
 
     do {
         printf("\n");
-        printf("Add Book\n");
-        printf("--------\n");
-        printf("1. By ISBN\n");
-        printf("2. Enter Manually\n");
-        printf("3. Back\n");
+        printf("========================================\n");
+        printf("           brother PowerTools           \n");
+        printf("               Add Book                \n");
+        printf("========================================\n");
+        printf("\n");
+        printf(" 1. By ISBN\n");
+        printf(" 2. Enter Manually\n");
+        printf(" 3. Back\n");
         printf("\n");
         printf("Select: ");
 

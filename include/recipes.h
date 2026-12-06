@@ -28,16 +28,24 @@ int recipes_search_title(const char *query,
                          size_t max_results,
                          size_t offset);
 
+int recipes_search_keyword(const char *query,
+                           RecipeSummary *results,
+                           size_t max_results,
+                           size_t offset);
+
 int recipes_search_category(const char *category,
                             RecipeSummary *results,
-                            size_t max_results);
+                            size_t max_results,
+                            size_t offset);
 
 int recipes_search_ingredient(const char *ingredient,
                               RecipeSummary *results,
                               size_t max_results);
 
 /* Category and ingredient browsing */
-int recipes_get_categories(char **names, size_t max_results);
+int recipes_get_categories(char **names,
+                           size_t max_results,
+                           size_t offset);
 int recipes_get_popular_ingredients(char **names, size_t max_results);
 #define RECIPE_INGREDIENT_MAX 256
 #define RECIPE_UNIT_MAX 8
@@ -57,6 +65,13 @@ int recipes_get_ingredients(int recipe_id,
 
 #define RECIPE_SECTION_MAX 128
 
+typedef enum {
+    RECIPE_SEARCH_ALL = 0,
+    RECIPE_SEARCH_TITLE,
+    RECIPE_SEARCH_INGREDIENTS,
+    RECIPE_SEARCH_INSTRUCTIONS
+} RecipeSearchScope;
+
 typedef struct {
     int line;
     char title[RECIPE_SECTION_MAX];
@@ -72,6 +87,12 @@ typedef struct {
     int line;
     char text[RECIPE_INSTRUCTION_MAX];
 } RecipeInstruction;
+
+int recipes_search_scoped(const char *query,
+                          RecipeSearchScope scope,
+                          RecipeSummary *results,
+                          size_t max_results,
+                          size_t offset);
 
 int recipes_get_instructions(int recipe_id,
                              RecipeInstruction *results,

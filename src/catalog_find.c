@@ -62,8 +62,11 @@ void catalog_find_menu(void)
     int choice;
 
     printf("\n");
-    printf("Find Book\n");
-    printf("---------\n");
+    printf("========================================\n");
+    printf("           brother PowerTools           \n");
+    printf("              Find Book                 \n");
+    printf("========================================\n");
+    printf("\n");
     printf("Search: ");
 
     if (scanf(" %255[^\n]", query) != 1) {
@@ -86,8 +89,11 @@ void catalog_find_menu(void)
         return;
     }
 
-    printf("\nMatches\n");
-    printf("-------\n");
+    printf("========================================\n");
+    printf("           brother PowerTools           \n");
+    printf("              Find Book                 \n");
+    printf("========================================\n");   
+    printf("\n");
 
     for (int i = 0; i < count; i++) {
         display_result_summary(&results[i], i + 1);
@@ -114,16 +120,18 @@ CatalogRecord *record = &results[choice - 1];
 int action;
 
 do {
+    printf("========================================\n");
+    printf("           brother PowerTools           \n");
+    printf("             Catalog Record             \n");
+    printf("========================================\n");
     printf("\n");
-    printf("Catalog Record\n");
-    printf("--------------\n");
 
     catalog_display(record);
 
     printf("\n");
-    printf("1. View Record\n");
-    printf("2. Write Catalog Cards\n");
-    printf("3. Back\n");
+    printf(" 1. View Record\n");
+    printf(" 2. Write Catalog Cards\n");
+    printf(" 3. Back\n");
     printf("\n");
     printf("Select: ");
 

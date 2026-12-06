@@ -8,7 +8,7 @@
 - [ ] Parse .wpt header
 - [x] Export to plain text
 - [x] Launch bwbasic
-- [ ] Clean up library menus - couple of dead links for card generation
+- [x] Clean up library menus - couple of dead links for card generation
 - [ ] Add 'Research' menu with databases (JStor, ProQuest, Newspapers.com, Scribd)
 - [x] Add options to Internet menu - Gopher, Databases, Text Archives
 - [ ] Is Usenet still around?
@@ -29,3 +29,9 @@
 - [ ] Email Infokat record
 - [x] Refactor Wikipedia module to allow search
 - [x] Build additional Jeopardy! quiz modules
+- [ ] Reddit Reader
+- [ ] Hackernews Conversation Tracker
+- [ ] Other Infocom games?
+- [x] AI Chatbot
+- [ ] Substack reader
+- [ ] Substack editor

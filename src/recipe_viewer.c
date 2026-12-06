@@ -437,18 +437,14 @@ static int recipe_read_key(void)
 }
 
 static int display_recipe_pages(const RecipeSummary *recipe,
-                                const RecipeDisplay *display,
-                                const char *section_title)
+                                const RecipeDisplay *ingredients,
+                                const RecipeDisplay *instructions)
 {
-    int total_pages =
-        (display->count + RECIPE_PAGE_LINES - 1) /
-        RECIPE_PAGE_LINES;
+    const RecipeDisplay *display = ingredients;
+    const char *section_title = "INGREDIENTS";
 
     int page = 0;
     int key;
-
-    if (total_pages == 0)
-        total_pages = 1;
 
     if (recipe_enable_raw_mode() != 0)
     {
@@ -458,41 +454,68 @@ static int display_recipe_pages(const RecipeSummary *recipe,
 
     while (1)
     {
-        int start = page * RECIPE_PAGE_LINES;
-        int end = start + RECIPE_PAGE_LINES;
-        int i;
+        int total_pages =
+            (display->count + RECIPE_PAGE_LINES - 1) /
+            RECIPE_PAGE_LINES;
+
+        int start;
+        int end;
+
+        if (total_pages == 0)
+            total_pages = 1;
+
+        if (page >= total_pages)
+            page = total_pages - 1;
+
+        start = page * RECIPE_PAGE_LINES;
+        end = start + RECIPE_PAGE_LINES;
 
         if (end > display->count)
             end = display->count;
 
-        printf("%s\n", recipe->title);
+        printf("\n%s\n", recipe->title);
         printf("%d %s\n\n",
                recipe->servings,
                recipe->servings_unit);
 
-printf("%s\n", section_title);
+        printf("%s\n", section_title);
         printf("----------------------------------------"
                "---------------------------------------\n");
 
-        for (i = start; i < end; i++)
+        for (int i = start; i < end; i++)
             printf("%s\n", display->lines[i]);
 
         printf("\nPAGE %d OF %d  "
-               "SPACE = Next  B = Back  Q = Quit\n",
+               "SPACE=Next P=Previous G=Ingredients "
+               "I=Instructions B=Back\n",
                page + 1, total_pages);
 
         fflush(stdout);
 
         key = recipe_read_key();
 
-        if (key == EOF || tolower((unsigned char)key) == 'q')
+        if (key == EOF || tolower((unsigned char)key) == 'b')
             break;
 
         if (key == ' ' && page + 1 < total_pages)
             page++;
 
-        if (tolower((unsigned char)key) == 'b' && page > 0)
+        if (tolower((unsigned char)key) == 'p' && page > 0)
             page--;
+
+        if (tolower((unsigned char)key) == 'g')
+        {
+            display = ingredients;
+            section_title = "INGREDIENTS";
+            page = 0;
+        }
+
+        if (tolower((unsigned char)key) == 'i')
+        {
+            display = instructions;
+            section_title = "INSTRUCTIONS";
+            page = 0;
+        }
     }
 
     recipe_disable_raw_mode();
@@ -509,7 +532,9 @@ int recipe_viewer_show(int recipe_id)
     RecipeSection sections[SECTION_LIMIT];
     RecipeInstruction instructions[256];
     RecipeSection instruction_sections[SECTION_LIMIT];
-    RecipeDisplay display;
+
+    RecipeDisplay ingredient_display;
+    RecipeDisplay instruction_display;
 
     int count;
     int section_count;
@@ -522,9 +547,8 @@ int recipe_viewer_show(int recipe_id)
         return -1;
     }
 
-    count = recipes_get_ingredients(recipe_id,
-                                    ingredients,
-                                    INGREDIENT_LIMIT);
+    count = recipes_get_ingredients(
+        recipe_id, ingredients, INGREDIENT_LIMIT);
 
     if (count < 0)
     {
@@ -559,30 +583,24 @@ int recipe_viewer_show(int recipe_id)
         return -1;
     }
 
-    /* Render and display ingredients. */
-    if (render_ingredients(ingredients, count,
-                           sections, section_count,
-                           &display) != 0)
+    if (render_ingredients(
+            ingredients, count,
+            sections, section_count,
+            &ingredient_display) != 0)
     {
         printf("Unable to render recipe ingredients.\n");
         return -1;
     }
 
-    if (display_recipe_pages(&recipe, &display, "INGREDIENTS") != 0)
-        return -1;
-
-    /* Render and display instructions. */
-    if (render_instructions(instructions, instruction_count,
-                            instruction_sections,
-                            instruction_section_count,
-                            &display) != 0)
+    if (render_instructions(
+            instructions, instruction_count,
+            instruction_sections, instruction_section_count,
+            &instruction_display) != 0)
     {
         printf("Unable to render recipe instructions.\n");
         return -1;
     }
 
-    if (display_recipe_pages(&recipe, &display, "INSTRUCTIONS") != 0)
-        return -1;
-
-    return 0;
+    return display_recipe_pages(
+        &recipe, &ingredient_display, &instruction_display);
 }

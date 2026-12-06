@@ -11,13 +11,14 @@ void library_menu(void)
 
     do {
         printf("\n");
-        printf("Library\n");
-        printf("-------\n");
-        printf("1. Catalog\n");
-        printf("2. Bibliography\n");
-        printf("3. Research Notes\n");
-        printf("4. Print Cards\n");
-        printf("5. Back\n");
+        printf("====================================\n");
+        printf("         brother PowerTools         \n");
+        printf("             Library Menu           \n");
+        printf("====================================\n");
+        printf("  1. Catalog\n");
+        printf("  2. Bibliography\n");
+        printf("  3. Research Notes\n");
+        printf("  4. Back\n");
         printf("\n");
         printf("Select: ");
 
@@ -53,10 +54,6 @@ void library_menu(void)
             break;
 
         case 4:
-            printf("\nCard printing functionality coming soon.\n");
-            break;
-
-        case 5:
             break;
 
         default:
@@ -64,5 +61,5 @@ void library_menu(void)
             break;
         }
 
-    } while (choice != 5);
+    } while (choice != 4);
 }

@@ -17,8 +17,9 @@ void applications_menu(void)
             "|              Applications             |\n"
             "+---------------------------------------+\n"
             "|  1. Transfer                           |\n"
-            "|  2. Recipes                            |\n"
-            "|  3. Return to Main Menu                |\n"
+            "|  2. Search Recipes                     |\n"
+            "|  3. Browse Categories                  |\n"
+            "|  4. Return to Main Menu                |\n"
             "+---------------------------------------+\n"
             "\n"
             "Enter your choice: "
@@ -42,20 +43,11 @@ void applications_menu(void)
         }
 
         switch (choice) {
-            case 1:
-                transfer_menu();
-                break;
-
-            case 2:
-                recipe_search_menu();
-                break;
-
-            case 3:
-                return;
-
-            default:
-                printf("Invalid option. Please try again.\n");
-                break;
+            case 1: transfer_menu(); break;
+            case 2: recipe_search_menu(); break;
+            case 3: recipe_category_menu(); break;
+            case 4: return;
+            default: printf("Invalid option. Please try again.\n"); break;
         }
     }
 }

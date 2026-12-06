@@ -11,12 +11,15 @@ void catalog_menu(void)
 
     do {
         printf("\n");
-        printf("Catalog\n");
-        printf("-------\n");
-        printf("1. Add Book\n");
-        printf("2. Find Book\n");
-        printf("3. Print Catalog Cards\n");
-        printf("4. Back\n");
+    printf("========================================\n");
+    printf("           brother PowerTools           \n");
+    printf("                Catalog                 \n");
+    printf("========================================\n");
+        printf("\n");
+        printf(" 1. Add Book\n");
+        printf(" 2. Find Book\n");
+        printf(" 3. Print Catalog Cards\n");
+        printf(" 4. Back\n");
         printf("\n");
         printf("Select: ");
 

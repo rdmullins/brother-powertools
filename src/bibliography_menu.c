@@ -53,8 +53,10 @@ static void view_notes(const char *bib_id)
         return;
     }
 
-    printf("\nRESEARCH NOTES\n");
-    printf("--------------\n");
+    printf("=======================================\n");
+    printf("           brother PowerTools          \n");
+    printf("          Research Notes Menu          \n");
+    printf("=======================================\n");
 
     if (count == 0) {
         printf("\nNo notes found for this source.\n");
@@ -98,8 +100,11 @@ static void view_notes(const char *bib_id)
         NoteRecord *record = &results[choice - 1];
 
         printf("\n");
-        printf("RESEARCH NOTE\n");
-        printf("-------------\n");
+        printf("========================================\n");
+        printf("           brother PowerTools           \n");
+        printf("          Research Note Details         \n");
+        printf("========================================\n");
+        printf("\n");
         printf("ID:      %s\n", record->id);
         printf("Source:  %s\n", record->bib_id);
         printf("Title:   %s\n", record->title);
@@ -191,8 +196,10 @@ static void bibliography_search_menu(void)
         return;
     }
 
-    printf("\nBIBLIOGRAPHY RESULTS\n");
-    printf("--------------------\n");
+    printf("========================================\n");
+    printf("           brother PowerTools          \n");
+    printf("          Bibliography Results         \n");
+    printf("========================================\n");
 
     for (int i = 0; i < result_count; i++) {
         display_search_result(&results[i], i + 1);
@@ -271,11 +278,14 @@ void bibliography_menu(void)
 
     for (;;) {
         printf("\n");
-        printf("Bibliography\n");
-        printf("------------\n");
-        printf("1. Search\n");
-        printf("2. Add from Catalog\n");
-        printf("3. Back\n");
+        printf("========================================\n");
+        printf("            brother PowerTools          \n");
+        printf("            Bibliography Menu           \n");
+        printf("========================================\n");
+        printf("\n");
+        printf(" 1. Search\n");
+        printf(" 2. Add from Catalog\n");
+        printf(" 3. Back\n");
         printf("\n");
         printf("Select: ");
 
