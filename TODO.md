@@ -26,7 +26,8 @@
 - [x] Build wifi modem
 - [x] Expose Linux connection for wifi modem use
 - [x] Add read-on-screen (and search) to Gutenberg books
-- [ ] Email Infokat record
+- [ ] Email Infokat record - export to Email attachments folder
+- [ ] Email Wikipedia article? - export to Email attachments folder
 - [x] Refactor Wikipedia module to allow search
 - [x] Build additional Jeopardy! quiz modules
 - [ ] Reddit Reader
@@ -35,3 +36,8 @@
 - [x] AI Chatbot
 - [ ] Substack reader
 - [ ] Substack editor
+- [ ] Email - Backspace doesn't work in comp program
+- [ ] Email - Need a way to navigate back to an older draft
+- [ ] Email - If you navigate back to a draft, make sure you have the option of attaching
+- [ ] Email - Successful delivery of a multi-part MIME message
+- [ ] Email - Add ability to select certain messages for archive [*] like in attachments

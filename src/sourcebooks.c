@@ -318,7 +318,11 @@ void sourcebooks_lookup(void)
     int i;
     int choice;
 
-    printf("\nInternet History Sourcebooks\n\n");
+    printf("========================================\n");
+    printf("           brother PowerTools\n");
+    printf("        Internet History Sourcebooks\n");
+    printf("========================================\n");
+    printf("\n");
     printf("Search for: ");
 
     if (fgets(query, sizeof(query), stdin) == NULL) {

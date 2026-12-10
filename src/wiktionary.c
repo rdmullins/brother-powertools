@@ -470,9 +470,10 @@ void wiktionary_lookup(void)
     char part_filename[512];
 
     printf("\n");
-    printf("+---------------------------------------------+\n");
-    printf("|                 Wiktionary                  |\n");
-    printf("+---------------------------------------------+\n");
+    printf("========================================\n");
+    printf("           brother PowerTools\n");
+    printf("               Wiktionary             \n");
+    printf("========================================\n");
     printf("\n");
 
     printf("Enter word:\n");
@@ -582,9 +583,9 @@ void wiktionary_lookup(void)
 printf("\n");
 printf("What would you like to do?\n");
 printf("\n");
-printf("1. Read on screen\n");
-printf("2. Send to PowerNote\n");
-printf("3. Back\n");
+printf(" 1. Read on screen\n");
+printf(" 2. Send to PowerNote\n");
+printf(" 3. Back\n");
 printf("\n");
 printf("Enter your choice: ");
 
@@ -685,17 +686,17 @@ switch (choice)
             }
 
             printf("\n");
-            printf("+---------------------------------------------+\n");
-            printf("|              brother PowerTools             |\n");
-            printf("|             Wiktionary Transfer             |\n");
-            printf("+---------------------------------------------+\n");
-            printf("| Part %d of %d complete.                      |\n",
+            printf("========================================\n");
+            printf("           brother PowerTools\n");
+            printf("           Wiktionary Transfer             \n");
+            printf("========================================\n");
+            printf(" Part %d of %d complete.                 \n",
                    current_part,
                    parts);
-            printf("|                                             |\n");
-            printf("| 1. Send next part                          |\n");
-            printf("| 2. Cancel transfer                         |\n");
-            printf("+---------------------------------------------+\n");
+            printf("========================================\n");
+            printf(" 1. Send next part                      \n");
+            printf(" 2. Cancel transfer                     \n");
+            printf("========================================\n");
             printf("\n");
             printf("Enter your choice: ");
 

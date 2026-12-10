@@ -3,6 +3,9 @@
 
 #include "mail_browser.h"
 #include "mail.h"
+#include "send_attachment.h"
+#include "mail_compose.h"
+#include "mail_drafts.h"
 
 void mail_menu(void)
 {
@@ -17,7 +20,9 @@ void mail_menu(void)
             "========================================\n"
             "  1. Check Email                        \n"
             "  2. Compose Email                      \n"
-            "  3. Back                               \n"
+            "  3. Send Attachment                    \n"
+            "  4. Drafts                             \n"
+            "  5. Exit                               \n"
             "========================================\n"
             "\n"
             "Enter your choice: "
@@ -50,10 +55,18 @@ void mail_menu(void)
                 break;
 
             case 2:
-                system("comp");
+                mail_compose();
                 break;
 
             case 3:
+                send_attachment();
+                break;
+
+            case 4:
+                mail_drafts_menu();
+                break;
+
+            case 5:
                 return;
 
             default:

@@ -38,13 +38,16 @@ void recipe_search_menu(void)
     RecipeSearchScope scope;
 
     /* Select search scope */
-    printf("\nRECIPE SEARCH\n");
-    printf("------------------------\n");
-    printf("1. All fields\n");
-    printf("2. Titles\n");
-    printf("3. Ingredients\n");
-    printf("4. Instructions\n");
-    printf("B. Back\n");
+    printf("========================================\n");
+    printf("           brother PowerTools\n");
+    printf("             Recipe Search\n");
+    printf("========================================\n");
+    printf("\n");
+    printf(" 1. All fields\n");
+    printf(" 2. Titles\n");
+    printf(" 3. Ingredients\n");
+    printf(" 4. Instructions\n");
+    printf(" B. Back\n");
     printf("\nSelect search scope: ");
 
     if (fgets(input, sizeof(input), stdin) == NULL)
@@ -301,9 +304,12 @@ void recipe_category_menu(void)
         if (displayed > RECIPE_CATEGORY_PAGE_SIZE)
             displayed = RECIPE_CATEGORY_PAGE_SIZE;
 
-        printf("\nRECIPE CATEGORIES\n");
-        printf("----------------------------------------\n");
-
+        printf("========================================\n");
+        printf("           brother PowerTools\n");
+        printf("           Recipe Categories\n");
+        printf("========================================\n");
+        printf("\n");
+        
         for (int i = 0; i < displayed; i++)
             printf("%2d. %s\n", i + 1, categories[i]);
 

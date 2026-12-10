@@ -12,3 +12,5 @@
 |X|Catalog|catalog_menu.c|13-21|Just a list|
 |X|Bibliography|bibliography_menu.c|273-280|Just a list|
 |X|Research Notes|notes_menu.c|104-111|Just a list|
+| |NPR News|npr.c||Needs header|
+| |Recipe Search|recipe_search.c||Needs standard menu

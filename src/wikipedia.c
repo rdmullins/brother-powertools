@@ -828,9 +828,10 @@ static void wikipedia_browse_links(const char *article)
         }
 
         printf("\n");
-        printf("+---------------------------------------------+\n");
-        printf("|              Wikipedia Links                |\n");
-        printf("+---------------------------------------------+\n");
+        printf("========================================\n");
+        printf("           brother PowerTools\n");
+        printf("             Wikipedia Links\n");
+        printf("========================================\n");
         printf("\n");
 
         for (int i = start; i < end; i++) {
@@ -935,13 +936,14 @@ void wikipedia_lookup(void)
     while (!article_selected)
     {
         printf("\n");
-        printf("+---------------------------------------------+\n");
-        printf("|                  Wikipedia                  |\n");
-        printf("+---------------------------------------------+\n");
+        printf("========================================\n");
+        printf("           brother PowerTools\n");
+        printf("                Wikipedia             \n");
+        printf("========================================\n");
         printf("\n");
-        printf("1. Search Wikipedia\n");
-        printf("2. Enter article title\n");
-        printf("3. Back\n");
+        printf(" 1. Search Wikipedia\n");
+        printf(" 2. Enter article title\n");
+        printf(" 3. Back\n");
         printf("\n");
         printf("Enter your choice: ");
 
@@ -996,9 +998,10 @@ void wikipedia_lookup(void)
                         end = result_count;
 
                     printf("\n");
-                    printf("+---------------------------------------------+\n");
-                    printf("|              Wikipedia Results              |\n");
-                    printf("+---------------------------------------------+\n");
+                    printf("========================================\n");
+                    printf("           brother PowerTools\n");
+                    printf("            Wikipedia Results\n");
+                    printf("========================================\n");
                     printf("\n");
 
                     for (int i = start; i < end; i++)
@@ -1126,10 +1129,10 @@ printf("\n");
 printf("Article retrieved successfully.\n");
 printf("Article size: %ld bytes\n", article_size);
 printf("\n");
-printf("1. Read on screen\n");
-printf("2. Browse links\n");
-printf("3. Send article to PowerNote\n");
-printf("4. Back\n");
+printf(" 1. Read on screen\n");
+printf(" 2. Browse links\n");
+printf(" 3. Send article to PowerNote\n");
+printf(" 4. Back\n");
 printf("\n");
 printf("Enter your choice: ");
 
@@ -1226,17 +1229,17 @@ transfer.total_parts = parts;
             }
 
             printf("\n");
-            printf("+---------------------------------------------+\n");
-            printf("|              brother PowerTools             |\n");
-            printf("|              Wikipedia Transfer             |\n");
-            printf("+---------------------------------------------+\n");
-            printf("| Part %d of %d complete.                      |\n",
+            printf("========================================\n");
+            printf("           brother PowerTools\n");
+            printf("           Wikipedia Transfer           \n");
+            printf("========================================\n");
+            printf(" Part %d of %d complete.                 \n",
                    transfer.current_part,
                    transfer.total_parts);
-            printf("|                                             |\n");
-            printf("| 1. Send next part                           |\n");
-            printf("| 2. Cancel transfer                          |\n");
-            printf("+---------------------------------------------+\n");
+            printf("========================================\n");
+            printf(" 1. Send next part                      \n");
+            printf(" 2. Cancel transfer                     \n");
+            printf("========================================\n");
             printf("\n");
             printf("Enter your choice: ");
 
