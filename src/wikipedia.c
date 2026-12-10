@@ -4,11 +4,13 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <stdint.h>
 #include <json-c/json.h>
 
 #include "wikipedia.h"
 #include "transfer.h"
 #include "viewer.h"
+#include "email_attachment.h"
 
 #define WIKIPEDIA_API_URL \
     "https://en.wikipedia.org/w/api.php?action=query" \
@@ -377,6 +379,89 @@ int wikipedia_fetch_article(const char *article)
         return -1;
 
     return 0;
+}
+
+
+/*
+ * Read the fetched article and add a title/source header for email export.
+ * The returned buffer belongs to the caller.
+ */
+static char *wikipedia_load_attachment_content(const char *article)
+{
+    FILE *file;
+    long file_size;
+    size_t bytes_read;
+    char *article_text = NULL;
+    char *content = NULL;
+    char encoded_article[768];
+    int header_length;
+
+    file = fopen(WIKIPEDIA_TEXT_FILE, "rb");
+    if (file == NULL) {
+        perror("Unable to open Wikipedia article");
+        return NULL;
+    }
+
+    if (fseek(file, 0, SEEK_END) != 0 ||
+        (file_size = ftell(file)) < 0 ||
+        fseek(file, 0, SEEK_SET) != 0) {
+        fprintf(stderr, "Unable to determine Wikipedia article size.\n");
+        fclose(file);
+        return NULL;
+    }
+
+    if ((unsigned long)file_size > (unsigned long)SIZE_MAX - 1) {
+        fprintf(stderr, "Wikipedia article is too large to export.\n");
+        fclose(file);
+        return NULL;
+    }
+
+    article_text = malloc((size_t)file_size + 1);
+    if (article_text == NULL) {
+        perror("Unable to allocate article buffer");
+        fclose(file);
+        return NULL;
+    }
+
+    bytes_read = fread(article_text, 1, (size_t)file_size, file);
+    if (bytes_read != (size_t)file_size || ferror(file)) {
+        fprintf(stderr, "Unable to read complete Wikipedia article.\n");
+        free(article_text);
+        fclose(file);
+        return NULL;
+    }
+    article_text[bytes_read] = '\0';
+    fclose(file);
+
+    wikipedia_url_encode(article, encoded_article, sizeof(encoded_article));
+
+    header_length = snprintf(
+        NULL, 0,
+        "Wikipedia article: %s\n"
+        "Source: https://en.wikipedia.org/wiki/%s\n\n",
+        article, encoded_article);
+    if (header_length < 0 ||
+        (size_t)header_length > SIZE_MAX - bytes_read - 1) {
+        fprintf(stderr, "Unable to format Wikipedia attachment.\n");
+        free(article_text);
+        return NULL;
+    }
+
+    content = malloc((size_t)header_length + bytes_read + 1);
+    if (content == NULL) {
+        perror("Unable to allocate Wikipedia attachment");
+        free(article_text);
+        return NULL;
+    }
+
+    snprintf(content, (size_t)header_length + 1,
+             "Wikipedia article: %s\n"
+             "Source: https://en.wikipedia.org/wiki/%s\n\n",
+             article, encoded_article);
+    memcpy(content + header_length, article_text, bytes_read + 1);
+
+    free(article_text);
+    return content;
 }
 
 
@@ -1132,7 +1217,8 @@ printf("\n");
 printf(" 1. Read on screen\n");
 printf(" 2. Browse links\n");
 printf(" 3. Send article to PowerNote\n");
-printf(" 4. Back\n");
+printf(" 4. Save as Email Attachment\n");
+printf(" 5. Back\n");
 printf("\n");
 printf("Enter your choice: ");
 
@@ -1267,7 +1353,20 @@ transfer.total_parts = parts;
         break;
     }
 
-    case 4:
+    case 4: {
+        char *content = wikipedia_load_attachment_content(article);
+
+        if (content == NULL) {
+            printf("\nUnable to prepare Wikipedia attachment.\n");
+            break;
+        }
+
+        (void)save_email_attachment("wiki", article, content);
+        free(content);
+        break;
+    }
+
+    case 5:
         return;
 
     default:

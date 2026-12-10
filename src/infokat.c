@@ -9,6 +9,7 @@
 #include <strings.h>
 
 #include "infokat.h"
+#include "email_attachment.h"
 
 #define INFOKAT_ENDPOINT "https://saalck-uky.primo.exlibrisgroup.com/primaws/rest/pub/pnxs"
 #define INFOKAT_PAGE_SIZE 8
@@ -188,13 +189,14 @@ static const char *first_value(struct json_object *object, const char *key)
     return NULL;
 }
 
-static void print_field(const char *label, const char *value)
+static void print_field(FILE *out, const char *label, const char *value)
 {
     if (value != NULL && value[0] != '\0')
-        printf("%-13s %s\n", label, value);
+        fprintf(out, "%-13s %s\n", label, value);
 }
 
-static void print_record(struct json_object *doc)
+/* Build one complete, untruncated text representation of a catalog record. */
+static char *format_record(struct json_object *doc)
 {
     struct json_object *pnx = member(doc, "pnx");
     struct json_object *display = member(pnx, "display");
@@ -202,48 +204,96 @@ static void print_record(struct json_object *doc)
     struct json_object *delivery = member(doc, "delivery");
     struct json_object *location = member(delivery, "bestlocation");
     struct json_object *subjects = member(display, "subject");
+    const char *title = first_value(display, "title");
+    char *text = NULL;
+    size_t length = 0;
+    FILE *out = open_memstream(&text, &length);
     size_t i;
 
-    printf("\n");
-    printf("+------------------------------------------------------------------------------+\n");
-    printf("|                              INFO KAT RECORD                                 |\n");
-    printf("+------------------------------------------------------------------------------+\n");
+    if (out == NULL)
+        return NULL;
 
-    print_field("Title:", first_value(display, "title"));
-    print_field("Author:", first_value(addata, "au"));
-    print_field("Year:", first_value(addata, "date"));
-    print_field("Publisher:", first_value(addata, "pub"));
-    print_field("Place:", first_value(addata, "cop"));
-    print_field("Type:", first_value(display, "type"));
-    print_field("Description:", first_value(display, "format"));
+    fprintf(out, "INFO KAT RECORD\n");
+    fprintf(out, "University of Kentucky Libraries\n");
+    fprintf(out, "================================\n\n");
+
+    print_field(out, "Title:", title);
+    print_field(out, "Author:", first_value(addata, "au"));
+    print_field(out, "Year:", first_value(addata, "date"));
+    print_field(out, "Publisher:", first_value(addata, "pub"));
+    print_field(out, "Place:", first_value(addata, "cop"));
+    print_field(out, "Type:", first_value(display, "type"));
+    print_field(out, "Description:", first_value(display, "format"));
 
     if (subjects != NULL && json_object_is_type(subjects, json_type_array)) {
-        printf("\nSubjects:\n");
+        fprintf(out, "\nSubjects:\n");
         for (i = 0; i < json_object_array_length(subjects); i++) {
             struct json_object *subject = json_object_array_get_idx(subjects, i);
-            const char *text = subject ? json_object_get_string(subject) : NULL;
-            if (text != NULL)
-                printf("  %.76s\n", text);
+            const char *value = subject ? json_object_get_string(subject) : NULL;
+            if (value != NULL)
+                fprintf(out, "  %s\n", value);
         }
     }
 
-    printf("\nUK Libraries:\n");
+    fprintf(out, "\nUK Libraries:\n");
     if (location != NULL) {
-        print_field("Status:", first_value(location, "availabilityStatus"));
-        print_field("Library:", first_value(location, "mainLocation"));
-        print_field("Collection:", first_value(location, "subLocation"));
-        print_field("Call number:", first_value(location, "callNumber"));
+        print_field(out, "Status:", first_value(location, "availabilityStatus"));
+        print_field(out, "Library:", first_value(location, "mainLocation"));
+        print_field(out, "Collection:", first_value(location, "subLocation"));
+        print_field(out, "Call number:", first_value(location, "callNumber"));
     } else {
-        printf("  No local holding details supplied for this result.\n");
+        fprintf(out, "  No local holding details supplied for this result.\n");
     }
 
-    print_field("OCLC:", first_value(addata, "oclcid"));
-    print_field("UK Record:", first_value(display, "mms"));
+    print_field(out, "OCLC:", first_value(addata, "oclcid"));
+    print_field(out, "UK Record:", first_value(display, "mms"));
 
-    printf("\nPress Enter to return to results...");
-    while (getchar() != '\n' && !feof(stdin)) {
-        /* consume input */
+    if (fclose(out) != 0) {
+        free(text);
+        return NULL;
     }
+
+    /* Keep the title available to the caller even if the record is untitled. */
+    (void)title;
+    return text;
+}
+
+static void print_record(struct json_object *doc)
+{
+    struct json_object *pnx = member(doc, "pnx");
+    struct json_object *display = member(pnx, "display");
+    const char *title = first_value(display, "title");
+    char *record_text = format_record(doc);
+    char input[32];
+
+    if (record_text == NULL) {
+        printf("\nUnable to format this catalog record.\n");
+        printf("Press Enter to return to results...");
+        (void)fgets(input, sizeof(input), stdin);
+        return;
+    }
+
+    printf("\n+------------------------------------------------------------------------------+\n");
+    printf("|                              INFO KAT RECORD                                 |\n");
+    printf("+------------------------------------------------------------------------------+\n");
+    fputs(record_text, stdout);
+    printf("\nA = Save as Email Attachment | Enter = Return to results\n> ");
+    fflush(stdout);
+
+    if (fgets(input, sizeof(input), stdin) != NULL) {
+        input[strcspn(input, "\r\n")] = '\0';
+        if (strcasecmp(input, "a") == 0) {
+            int result = save_email_attachment("book",
+                                               title ? title : "untitled",
+                                               record_text);
+            if (result == 1)
+                printf("\nYou can find it in Email > Compose Email > Attachments.\n");
+            else if (result < 0)
+                printf("\nThe attachment could not be saved.\n");
+        }
+    }
+
+    free(record_text);
 }
 
 /*

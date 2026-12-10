@@ -17,8 +17,8 @@
 - [x] Internet History Sourcebook
 - [ ] Are there any libraries that still have text-only catalog lookup?
 - [x] How to add text-only web sites like NPR and BBC news
-- [ ] Email attachments (at least text)
-- [ ] Email signature file
+- [x] Email attachments (at least text)
+- [x] Email signature file
 - [ ] Is it possible to reverse engineer the disk apps that came with the brother?
 - [ ] Any government databases? Congressional record, etc.?
 - [x] Could we make a weather widget?
@@ -26,8 +26,8 @@
 - [x] Build wifi modem
 - [x] Expose Linux connection for wifi modem use
 - [x] Add read-on-screen (and search) to Gutenberg books
-- [ ] Email Infokat record - export to Email attachments folder
-- [ ] Email Wikipedia article? - export to Email attachments folder
+- [x] Email Infokat record - export to Email attachments folder
+- [x] Email Wikipedia article? - export to Email attachments folder
 - [x] Refactor Wikipedia module to allow search
 - [x] Build additional Jeopardy! quiz modules
 - [ ] Reddit Reader
@@ -37,7 +37,7 @@
 - [ ] Substack reader
 - [ ] Substack editor
 - [ ] Email - Backspace doesn't work in comp program
-- [ ] Email - Need a way to navigate back to an older draft
-- [ ] Email - If you navigate back to a draft, make sure you have the option of attaching
-- [ ] Email - Successful delivery of a multi-part MIME message
+- [x] Email - Need a way to navigate back to an older draft
+- [x] Email - If you navigate back to a draft, make sure you have the option of attaching
+- [x] Email - Successful delivery of a multi-part MIME message
 - [ ] Email - Add ability to select certain messages for archive [*] like in attachments

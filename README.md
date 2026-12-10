@@ -93,6 +93,8 @@ Launches a full BASIC interpreter. Simple commands can be run in immediate mode 
 # Email
 Custom-built email client tailored to the brother's display and workflow. Utilizes POP email access to Gmail.
 
+NOTE There is some discrepancy between the -help information provided by nmh (the mail handler) and its actual behavior. Natively, 'Backspace' on the Brother PowerNote renders a literal ^H on the mail screen, rather than erasing the character to the immediate left. This is due to the environmental variable accepting a decimal, rather than hexidecimal, code. At the bottom of your .mh_profile file, add prompter: -erase \8 to fix backspacing.
+
 # Library
 Functional tracking of books, articles, and other sources both on the collection level and for research use. 
 
