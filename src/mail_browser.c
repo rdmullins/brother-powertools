@@ -56,6 +56,141 @@ static void archive_messages(int messages[], int count)
     }
 }
 
+
+
+#define ARCHIVE_PAGE_SIZE 10
+
+/*
+ * Let the user select individual inbox messages for archiving.
+ * Selection is tracked by scan-list position; MH message numbers
+ * may contain gaps and are passed to refile only after confirmation.
+ */
+static void archive_selected_messages(
+    const int messages[],
+    const char display_lines[][256],
+    int message_count
+)
+{
+    int selected[MAX_MESSAGES] = {0};
+    int page = 0;
+    char input[32];
+    int c;
+
+    /* Discard the newline left by the archive-menu scanf(). */
+    while ((c = getchar()) != '\n' && c != EOF) {
+        /* discard */
+    }
+
+    while (1) {
+        int start = page * ARCHIVE_PAGE_SIZE;
+        int end = start + ARCHIVE_PAGE_SIZE;
+        int selected_count = 0;
+
+        if (end > message_count)
+            end = message_count;
+
+        for (int i = 0; i < message_count; i++) {
+            if (selected[i])
+                selected_count++;
+        }
+
+        printf("\n========================================\n");
+        printf("          Select Messages to Archive\n");
+        printf("========================================\n\n");
+
+        for (int i = start; i < end; i++) {
+            printf("%2d. [%c] %s",
+                   i - start + 1,
+                   selected[i] ? '*' : ' ',
+                   display_lines[i]);
+        }
+
+        printf("\nSelected: %d\n", selected_count);
+        if (message_count > ARCHIVE_PAGE_SIZE)
+            printf("N = Next page   P = Previous page\n");
+        printf("# = Toggle selection\n");
+        printf("A = Archive selected   Q = Cancel\n");
+        printf("> ");
+        fflush(stdout);
+
+        if (fgets(input, sizeof(input), stdin) == NULL)
+            return;
+
+        input[strcspn(input, "\r\n")] = '\0';
+
+        if (input[0] == '\0')
+            continue;
+
+        if (input[1] == '\0' &&
+            (input[0] == 'n' || input[0] == 'N')) {
+            if (end < message_count)
+                page++;
+            else
+                printf("\nAlready on the last page.\n");
+            continue;
+        }
+
+        if (input[1] == '\0' &&
+            (input[0] == 'p' || input[0] == 'P')) {
+            if (page > 0)
+                page--;
+            else
+                printf("\nAlready on the first page.\n");
+            continue;
+        }
+
+        if (input[1] == '\0' &&
+            (input[0] == 'q' || input[0] == 'Q')) {
+            printf("\nArchive selection cancelled.\n");
+            return;
+        }
+
+        if (input[1] == '\0' &&
+            (input[0] == 'a' || input[0] == 'A')) {
+            int archive_list[MAX_MESSAGES];
+            int out = 0;
+            char confirm;
+
+            if (selected_count == 0) {
+                printf("\nSelect at least one message first.\n");
+                continue;
+            }
+
+            printf("\nArchive %d selected message%s? [y/N]: ",
+                   selected_count,
+                   selected_count == 1 ? "" : "s");
+            fflush(stdout);
+
+            if (scanf(" %c", &confirm) != 1 ||
+                (confirm != 'y' && confirm != 'Y')) {
+                printf("\nMessages not archived.\n");
+                return;
+            }
+
+            for (int i = 0; i < message_count; i++) {
+                if (selected[i])
+                    archive_list[out++] = messages[i];
+            }
+
+            archive_messages(archive_list, out);
+            return;
+        }
+
+        {
+            char *endptr;
+            long choice = strtol(input, &endptr, 10);
+
+            if (*endptr == '\0' && choice >= 1 &&
+                choice <= end - start) {
+                int index = start + (int)choice - 1;
+                selected[index] = !selected[index];
+            } else {
+                printf("\nInvalid selection.\n");
+            }
+        }
+    }
+}
+
 /*
  * Determine whether a message with an MM/DD date is older than
  * the requested number of days.
@@ -113,6 +248,7 @@ void mail_browser(void)
     char command;
     int message_number;
     int messages[MAX_MESSAGES];
+    char display_lines[MAX_MESSAGES][256];
     int message_month[MAX_MESSAGES];
     int message_day[MAX_MESSAGES];
     int message_count = 0;
@@ -168,6 +304,9 @@ void mail_browser(void)
                 messages[message_count] = msg;
                 message_month[message_count] = month;
                 message_day[message_count] = day;
+                snprintf(display_lines[message_count],
+                         sizeof(display_lines[message_count]),
+                         "%s", line);
                 message_count++;
             }
         }
@@ -377,7 +516,8 @@ void mail_browser(void)
                 "  2. Range                                                                     \n"
                 "  3. Older than...                                                             \n"
                 "  4. All messages                                                              \n"
-                "  5. Cancel                                                                    \n"
+                "  5. Select individual messages                                                \n"
+                "  6. Cancel                                                                    \n"
             );
 
             printf("\nChoice: ");
@@ -618,9 +758,20 @@ void mail_browser(void)
             }
 
             /*
-             * CANCEL
+             * SELECT INDIVIDUAL MESSAGES
              */
             else if (archive_choice == 5) {
+                archive_selected_messages(
+                    messages,
+                    display_lines,
+                    message_count
+                );
+            }
+
+            /*
+             * CANCEL
+             */
+            else if (archive_choice == 6) {
                 printf("\nArchive cancelled.\n");
             }
 
